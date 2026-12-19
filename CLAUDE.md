@@ -4,8 +4,16 @@ Project guidance for Claude Code (CLI, IDE, and the GitHub Action). The same con
 
 ## Project context
 
-`qwt` (Quarto Website Template) is a template repository for [Quarto](https://quarto.org/) websites maintained by the Morrison Lab.
-Downstream repos are created from this template via the GitHub "Use this template" button, so changes here propagate to new books.
+`csci481` is the course logistics site for CSCI 481/581, Deep Learning, at Western Washington University:
+the syllabus and the calendar, published at <https://morrison-lab.github.io/csci481/>.
+As of 2026-12-19 the course is stacked: CSCI 481 (undergraduate) and CSCI 581 (graduate) meet together.
+The lecture notes are in [`Morrison-Lab/dds`](https://github.com/Morrison-Lab/dds), and these pages link to them by absolute URL.
+These pages moved here from dds in [dds#100](https://github.com/Morrison-Lab/dds/issues/100).
+data571 and csci201 split their logistics out of their notes repositories the same way.
+Graded material (homework, exams, solutions) lives in the private `Morrison-Lab/dlg`,
+and nothing here may reveal an answer to a graded item.
+The repository was made from the `Morrison-Lab/qwt` template on 2026-12-19, so the layout below is qwt's.
+`filters/rule-table-rows.lua` (PDF only, copied from dds) rules the rows of the calendar's `.ruled-rows` table.
 
 Authoritative style guides:
 
