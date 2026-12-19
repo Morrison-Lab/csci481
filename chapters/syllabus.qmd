@@ -84,7 +84,7 @@ The application of deep learning to domains such as natural language, speech, an
 
 # Course Outcomes {.unnumbered}
 
-On completion of CSCI 481, students will demonstrate:
+On completion of CSCI 481 or CSCI 581, students will demonstrate:
 
 - An understanding of machine learning fundamentals.
 - A thorough understanding of deep feedforward neural networks.
@@ -152,7 +152,8 @@ The course materials include the notes, handouts, assignments,
 and anything I say or show in class, including my slides.
 I will make mistakes, and so will the other authors of the materials.
 
-Do not assume that you are the confused one when the material might be wrong.
+Do not assume that you are the confused one
+when the material might be wrong.
 [Richard Feynman](https://en.wikipedia.org/wiki/Richard_Feynman) told a room of science teachers that
 "science is the belief in the ignorance of experts" [@feynman1969science],
 and in this course I am (supposedly) one of the experts.
@@ -317,7 +318,8 @@ Test each component as you introduce it,
 and try to break your program in testing.
 
 **Clarity.**
-The easier it is to read your code, the easier it is to find and remove bugs.
+The easier it is to read your code,
+the easier it is to find and remove bugs.
 Design your program thoughtfully and modularly,
 and replace two blocks of code that do the same work with one function called from both places.
 
