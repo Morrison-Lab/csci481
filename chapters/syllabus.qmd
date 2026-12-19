@@ -186,7 +186,7 @@ As Brian Hutchinson highlights
 from wearable-sensor studies of electrodermal activity [@poh2010wearable]
 and his lecture presentation [@hutchinson2024data471],
 traditional passive lectures produce low sympathetic nervous system arousal and attention---comparable to watching television and sleeping.
-Active problem-solving, formative assessment, and peer discussion elevate engagement and learning.
+Active problem-solving, formative assessment, and peer discussion raise engagement and learning.
 
 Furthermore, cognitive science shows that "the less effort it takes to learn something, the less durable that learning is" [@brown2014makeitstick].
 This course is intentionally challenging for the right reasons,
@@ -328,7 +328,7 @@ and take advantage of the optimizations built into the libraries we use.
 
 # Academic Honesty {.unnumbered}
 
-As a future professional, your integrity is crucial.
+As a future professional, your integrity matters.
 It is your responsibility to read and be familiar with the university's academic dishonesty policy,
 found in Appendix D of the Western Washington University Course Catalog.
 
