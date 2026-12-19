@@ -57,6 +57,9 @@ jobs:
       markdown-base-ref: ${{ github.event.pull_request.base.sha || github.event.before || github.sha }}
       # PR screenshots are linked from PR bodies by URL, not from source files.
       orphaned-images-paths-ignore: 'assets/pr-screenshots/**'
+      # Books the syllabus cites that have no DOI in Crossref
+      # (data571 and dds skip the same kind of entry).
+      bib-exclude-keys: 'brown2014makeitstick goodfellow2016deep murphy2022pml raschka2022mlpytorch'
       # lint-qmd's defaults (80-column lines, one H1 per file) contradict
       # semantic line breaks and Quarto page structure, and the suite has
       # no per-check fail input to make it warn-only; off until gha has one.
