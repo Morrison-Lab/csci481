@@ -12,4 +12,5 @@ as taught in Spring Quarter 2027
 at [Western Washington University](https://www.wwu.edu/)
 by [Douglas Ezra Morrison](https://d-morrison.github.io/).
 
+- The [syllabus](chapters/syllabus.qmd) gives the course policies and grading.
 - The lecture notes are on the [Deep Learning notes site](https://morrison-lab.github.io/dds/).
