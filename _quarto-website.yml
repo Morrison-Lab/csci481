@@ -53,7 +53,7 @@ website:
         href: chapters/syllabus.qmd
       - text: "Calendar"
         href: chapters/calendar.qmd
-      - text: "Self-Test"
+      - text: "Prerequisite Self-Test"
         href: chapters/prerequisite-self-test.qmd
       - text: "Lecture Notes"
         href: https://morrison-lab.github.io/dds/
