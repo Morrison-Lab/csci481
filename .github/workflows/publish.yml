@@ -24,12 +24,15 @@ jobs:
     with:
       setup-r: true
       # downlit and xml2 are for `code-link: true`; without them every page warns.
+      # reticulate runs the prerequisite self-test's Python (NumPy) chunks,
+      # provisioning Python itself from the page's py_require() call.
       r-packages: |
         any::knitr
         any::rmarkdown
         any::tibble
         any::downlit
         any::xml2
+        any::reticulate
       tinytex: true
       # One bare `quarto render` of every declared format, as before.
       formats: ''
