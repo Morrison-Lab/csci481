@@ -9,7 +9,8 @@ $$
 \lossf{z} = -\outvar \lnf{\sigmoidf{z}} - (1 - \outvar) \lnf{1 - \sigmoidf{z}}.
 $$ {#eq-prereq-logistic-loss}
 
-Show that $\dif{\lossf{z}}{z} = \sigmoidf{z} - \outvar$.
 You may use the [derivative](https://morrison-lab.github.io/mds/calculus-derivatives.html#def-derivative) of the [logistic function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-logistic-function) from @exr-prereq-sigmoid-slope.
+
+Show that $\dif{\lossf{z}}{z} = \sigmoidf{z} - \outvar$.
 
 :::

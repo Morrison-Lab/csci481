@@ -1,7 +1,7 @@
 # Prerequisite self-test subfiles
 
-These are the units of `chapters/prerequisite-self-test.qmd`,
-one exercise or solution div per file
+These are the units of `chapters/prerequisite-self-test.qmd`.
+Each file holds one exercise or solution div
 ([dds#99](https://github.com/Morrison-Lab/dds/issues/99)).
 The page follows the prerequisite self-test of
 [CSCI 201](https://morrison-lab.github.io/csci201/chapters/prerequisite-self-test.html).

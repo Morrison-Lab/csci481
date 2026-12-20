@@ -18,8 +18,8 @@ $$
 $$ {#eq-prereq-jacobian-general}
 
 [Backpropagation](https://morrison-lab.github.io/lds/chapters/backpropagation.html#def-backpropagation) multiplies Jacobians like this one, [layer](https://morrison-lab.github.io/lds/chapters/neural-nets.html#def-layer) by layer.
-Some sources write the [transpose](https://morrison-lab.github.io/lads/linear-algebra-matrices.html#def-matrix-transpose) of this [matrix](https://morrison-lab.github.io/lads/linear-algebra-matrices.html#def-matrix) and call it the Jacobian;
-these notes use the layout above, with one row per output. <!-- check-term-links: allow: row is linked earlier in this solution -->
+Some sources write the [transpose](https://morrison-lab.github.io/lads/linear-algebra-matrices.html#def-matrix-transpose) of this [matrix](https://morrison-lab.github.io/lads/linear-algebra-matrices.html#def-matrix) and call it the Jacobian.
+The course uses the layout above, with one row per output. <!-- check-term-links: allow: row is linked earlier in this solution -->
 
 To review, read [deriving the gradient](https://morrison-lab.github.io/lds/chapters/backpropagation.html#deriving-the-gradient) in lds.
 

@@ -13,6 +13,8 @@ format:
       text: '\counterwithout{exercise}{section}'
 ---
 
+<!-- check-sources-record: allow: an ungraded self-test of prerequisites, not teaching content; the dds notes keep the open-materials record -->
+
 ```{r}
 #| include: false
 # The solutions' Python chunks import numpy; reticulate provisions it.
@@ -213,8 +215,8 @@ maps each part to the material to review. <!-- check-term-links: allow: maps is 
 # Graduate part
 
 These exercises are expected of CSCI 581 students. <!-- check-term-links: allow: expected means required, not an expectation -->
-CSCI 481 students may try them;
-the course teaches what it needs of them when it first uses them.
+CSCI 481 students may try them.
+The course teaches what it needs of them when it first uses them.
 
 {{< include _subfiles/prerequisite-self-test/_jacobian_exr.qmd >}}
 
