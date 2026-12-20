@@ -6,7 +6,7 @@ Spring 2027
 
 Published
 
-Last modified: 2026-12-20 00:40:05 (PST)
+Last modified: 2026-12-20 12:11:32 (PST)
 
 > **NOTE:**
 >
@@ -85,6 +85,7 @@ There are no required textbooks for the course, but several books and notes are 
 
 - [*Deep Learning* (dds)](https://morrison-lab.github.io/dds/), the course notes for CSCI 481.
 - *Deep Learning* ([Goodfellow et al. 2016](#ref-goodfellow2016deep)), the main reference text. The book can be viewed at no cost from [the book’s webpage](https://www.deeplearningbook.org/).
+- [*Understanding Deep Learning*](https://udlbook.github.io/udlbook/), by Simon Prince (MIT Press, 2023), a second reference text. The book can be downloaded at no cost from its webpage.
 
 &nbsp;
 
