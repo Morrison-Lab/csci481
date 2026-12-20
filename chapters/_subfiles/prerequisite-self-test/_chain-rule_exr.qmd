@@ -1,0 +1,12 @@
+::: {#exr-prereq-chain-rule}
+
+#### The chain rule
+
+<!-- h, x and u are a one-off function, its input and an inner function, which no shared macro names. -->
+<!-- check-literal-math-letters: ignore-file -->
+
+Let $h(x) = \lnf{1 + \e{2 x}}$.
+
+Find $h'(0)$.
+
+:::

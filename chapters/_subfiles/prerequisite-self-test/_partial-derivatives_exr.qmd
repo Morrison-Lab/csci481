@@ -1,0 +1,12 @@
+::: {#exr-prereq-partial-derivatives}
+
+#### A gradient in two variables
+
+<!-- f, x and y are a one-off function of two scalar inputs, which no shared macro names. -->
+<!-- check-literal-math-letters: ignore-file -->
+
+Let $f(x, y) = x^2 y + 3 y$.
+
+Find the [gradient](https://morrison-lab.github.io/lds/chapters/linear-regression-derivation.html#def-gradient) $\gradf{f}$ at the point $(x, y) = (1, 2)$. <!-- check-term-links: allow: point means a location in the plane -->
+
+:::

@@ -1,0 +1,13 @@
+::: {#exr-prereq-gradient-step}
+
+#### One step of gradient descent in two dimensions
+
+<!-- f is a one-off objective and w_1, w_2 are the entries of the vector macro \vw. -->
+<!-- check-literal-math-letters: ignore-file -->
+
+[Gradient descent](https://morrison-lab.github.io/vcods/optimization-gradient-descent.html#def-gradient-descent) minimizes $f(\vw) = w_1^2 + 3 w_2^2$,
+starting from $\vw_0 = (1, 1)$ with [learning rate](https://morrison-lab.github.io/lds/chapters/gradient-descent.html#def-learning-rate) $\learnrate = 0.1$.
+
+Find $\vw_1$, the point after one step.
+
+:::

@@ -1,0 +1,11 @@
+::: {#sol-prereq-bernoulli-moments}
+
+<!-- p is a general Bernoulli success probability; the nearest shared macro, \prob, prints pi rather than p. -->
+<!-- check-literal-math-letters: ignore-file -->
+
+$\E{\Rvar} = 1 \cdot 0.2 + 0 \cdot 0.8 = 0.2$.
+In general a [Bernoulli](https://morrison-lab.github.io/pds/random-variables.html#def-bernoulli) variable with success [probability](https://morrison-lab.github.io/pds/probability-basics.html#def-probability) $p$ has mean $p$.
+
+To review, read [expectation, variance, and covariance](https://morrison-lab.github.io/lds/chapters/probability.html#sec-expectation-variance) in lds.
+
+:::

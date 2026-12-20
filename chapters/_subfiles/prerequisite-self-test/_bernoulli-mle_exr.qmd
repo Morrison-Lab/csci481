@@ -1,0 +1,11 @@
+::: {#exr-prereq-bernoulli-mle}
+
+#### A maximum likelihood estimate
+
+<!-- p is the coin's heads probability; the nearest shared macro, \prob, prints pi rather than p. -->
+<!-- check-literal-math-letters: ignore-file -->
+
+Find the value of $p$ that maximizes the [likelihood](https://morrison-lab.github.io/sds/intro-MLEs.html#def-lik) $\Likf{p} = p^2 (1 - p)$ of @exr-prereq-likelihood,
+for $p \in (0, 1)$.
+
+:::

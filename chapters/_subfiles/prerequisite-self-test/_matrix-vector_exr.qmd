@@ -1,0 +1,15 @@
+::: {#exr-prereq-matrix-vector}
+
+#### A matrix times a vector
+
+Let
+
+$$
+\mapmat = \sbmat{1 & 2 \\ 0 & -1 \\ 3 & 1}
+\quad \text{and} \quad
+\vx = \sbmat{2 \\ 1}.
+$$ {#eq-prereq-matrix-vector}
+
+Find $\mapmat \vx$.
+
+:::
