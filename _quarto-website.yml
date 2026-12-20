@@ -23,13 +23,16 @@ project:
     - "!latex-macros/"
 
 website:
-  title: "Quarto Website Template"
-  site-url: https://morrison-lab.github.io/qwt/
-  description: "A template for creating websites with Quarto"
+  title: "CSCI 481/581 Course Logistics"
+  site-url: https://morrison-lab.github.io/csci481/
+  description: "Syllabus and calendar for CSCI 481/581, Deep Learning, at Western Washington University"
   # https://quarto.org/docs/websites/website-llms.html --- use `llms-txt:`, not `llms:` (schema error)
   llms-txt: true
   page-footer:
-    center: "Built with [Quarto](https://quarto.org/)"
+    left:
+      - text: "Douglas Ezra Morrison"
+    right:
+      - text: "Built on Brian Hutchinson's CSCI 481/581 course"
   back-to-top-navigation: true
   # Previous/next links at the foot of each page follow the sidebar's order,
   # so page-navigation does nothing without the sidebar below.
@@ -40,23 +43,17 @@ website:
   # Ctrl/Cmd-F (find in page) and Ctrl/Cmd-S (save). Keep only "/".
   search:
     keyboard-shortcut: ["/"]
-  repo-url: https://github.com/Morrison-Lab/qwt
+  repo-url: https://github.com/Morrison-Lab/csci481
   repo-actions: [edit, issue, source]
   navbar:
     left:
       - text: "Home"
         href: index.qmd
-      - text: "Chapters"
-        menu:
-          - text: "Chapter 1: Introduction"
-            href: chapters/chapter1.qmd
-          - text: "Chapter 2: Advanced Topics"
-            href: chapters/chapter2.qmd
-          - text: "Theorem Examples"
-            href: chapters/theorem-examples.qmd
+      - text: "Lecture Notes"
+        href: https://morrison-lab.github.io/dds/
     right:
       - icon: github
-        href: https://github.com/Morrison-Lab/qwt
+        href: https://github.com/Morrison-Lab/csci481
         aria-label: GitHub
 
   # The sidebar sets the previous/next page links, so keep it in the same
@@ -75,11 +72,6 @@ website:
     contents:
       - text: "Home"
         href: index.qmd
-      - section: "Chapters"
-        contents:
-          - chapters/chapter1.qmd
-          - chapters/chapter2.qmd
-          - chapters/theorem-examples.qmd
 
 callouty-theorem:
   thm:

@@ -27,4 +27,7 @@ exclude = [
   "https://127.0.0.1.*",
   # quarto.org is a trusted site but may be unreachable from CI runners
   "https://quarto.org/.*",
+  # Answers automated requests with 403 while serving readers
+  # (data571 excludes it for the same reason, 2026-12-13).
+  "https://www.acm.org/code-of-ethics",
 ]

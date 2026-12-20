@@ -4,8 +4,16 @@ Project guidance for Claude Code (CLI, IDE, and the GitHub Action). The same con
 
 ## Project context
 
-`qwt` (Quarto Website Template) is a template repository for [Quarto](https://quarto.org/) websites maintained by the Morrison Lab.
-Downstream repos are created from this template via the GitHub "Use this template" button, so changes here propagate to new books.
+`csci481` is the course logistics site for CSCI 481/581, Deep Learning, at Western Washington University:
+the syllabus and the calendar, published at <https://morrison-lab.github.io/csci481/>.
+As of 2026-12-19 the course is stacked: CSCI 481 (undergraduate) and CSCI 581 (graduate) meet together.
+The lecture notes are in [`Morrison-Lab/dds`](https://github.com/Morrison-Lab/dds), and these pages link to them by absolute URL.
+These pages moved here from dds in [dds#100](https://github.com/Morrison-Lab/dds/issues/100).
+data571 and csci201 split their logistics out of their notes repositories the same way.
+Graded material (homework, exams, solutions) lives in the private `Morrison-Lab/dlg`,
+and nothing here may reveal an answer to a graded item.
+The repository was made from the `Morrison-Lab/qwt` template on 2026-12-19, so the layout below is qwt's.
+`filters/rule-table-rows.lua` (PDF only, copied from dds) rules the rows of the calendar's `.ruled-rows` table.
 
 Authoritative style guides:
 
@@ -74,7 +82,10 @@ Mirrors [`.github/copilot-instructions.md`](.github/copilot-instructions.md). Ke
 - **Lists of 3+ items**: use bullet lists rather than comma-separated prose. Always leave a blank line before a markdown bullet list (especially in `.qmd` files).
 - **Code chunks**: HTML output folds code by default: `_quarto-website.yml` sets `code-fold: true` (with `code-tools: true`, so readers can show all code at once), as rme does. Keep the default when the *output* (plot, table) is the point and the code is incidental. Set `#| code-fold: false` on tutorial code, short examples, code that is the main focus, and chunks where the console output is the main content.
 - **R style**: respect `.lintr.R`. Run `lintr::lint_dir()` before declaring R changes done.
-- **Navigation**: `_quarto-website.yml` defines a docked sidebar because `page-navigation: true` builds its previous/next links from the sidebar. Add each new page to both the navbar and the sidebar, in the same order. Keep Home as the first sidebar entry and keep `page-navigation.html` included, which fixes the navbar highlighting that entry would otherwise break (see the README's "Page navigation" section).
+- **Navigation**: `_quarto-website.yml` defines a docked sidebar because `page-navigation: true` builds its previous/next links from the sidebar.
+  Add each new page to both the navbar and the sidebar, in the same order.
+  Keep Home as the first sidebar entry and keep `page-navigation.html` included, which fixes the navbar highlighting that entry would otherwise break:
+  Quarto highlights the first navbar link whose target appears anywhere in the sidebar, so without it "Home" would be highlighted on every page.
 - **Quarto chunks**: prefer chunk options as YAML-style `#|` directives, not as inline `r, opt = val` arguments.
 
 ## Working in this repo
