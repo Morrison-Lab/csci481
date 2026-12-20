@@ -282,6 +282,19 @@ If your grade on the final is higher than the average of your three midterm grad
 I will use your final grade to replace all three of your midterm grades.
 The final exam can only improve your grade.
 
+## CSCI 581 Requirements {.unnumbered #csci-581}
+
+CSCI 581 is the graduate section, so its students do more work than CSCI 481 students:
+
+- Each homework assignment has parts marked "CSCI 581 only".
+  CSCI 581 students must complete them,
+  and those parts count toward the same 5% as the rest of the assignment.
+  CSCI 481 students may try them for practice,
+  but those parts do not count toward a CSCI 481 grade.
+- The graduate part of the [prerequisite self-test](prerequisite-self-test.qmd) is required of CSCI 581 students.
+
+The course grade uses the same weights and letter-grade scale for both sections.
+
 # Deadlines and Late Work Policy {.unnumbered}
 
 Please refer to the course calendar for the most up-to-date deadlines.
