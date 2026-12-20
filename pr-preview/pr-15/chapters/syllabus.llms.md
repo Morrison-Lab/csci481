@@ -6,7 +6,7 @@ Spring 2027
 
 Published
 
-Last modified: 2026-12-19 22:20:39 (PST)
+Last modified: 2026-12-19 22:24:54 (PST)
 
 > **NOTE:**
 >
@@ -72,6 +72,9 @@ On completion of CSCI 481 or CSCI 581, students will demonstrate:
 - An understanding of machine learning fundamentals.
 - A thorough understanding of deep feedforward neural networks.
 - An understanding of deep learning optimization and regularization.
+
+&nbsp;
+
 - An understanding of recurrent and convolutional neural networks.
 - The ability to implement deep learning models using modern toolkits.
 - The ability to conduct deep learning experiments.
