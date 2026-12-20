@@ -18,6 +18,9 @@ timeout = 20
 
 # Exclude template URLs that users should replace
 exclude = [
+  # The self-test's PDF names its own published page, which exists only once
+  # the page's PR (#10) merges; the PR after it removes this line.
+  "https://morrison-lab.github.io/csci481/chapters/prerequisite-self-test.html",
   "https://github.com/YOUR-USERNAME/.*",
   "https://YOUR-USERNAME.github.io/.*",
   "https://your-username.github.io/.*",
