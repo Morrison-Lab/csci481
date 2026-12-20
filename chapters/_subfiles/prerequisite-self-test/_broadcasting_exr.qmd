@@ -1,6 +1,6 @@
 ::: {#exr-prereq-broadcasting}
 
-#### Broadcasting in NumPy
+#### Shape after broadcasting
 
 Consider this Python code.
 
@@ -11,6 +11,6 @@ b = np.array([10, 20, 30])
 c = a + b
 ```
 
-What is the shape of `c`, and what are its entries? <!-- check-term-links: allow: shape is the NumPy array attribute, not the shape rule of matrix products -->
+What is the shape of `c`? <!-- check-term-links: allow: shape is the NumPy array attribute, not the shape rule of matrix products -->
 
 :::

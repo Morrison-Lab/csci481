@@ -3,18 +3,8 @@
 <!-- p is a general Bernoulli success probability; the nearest shared macro, \prob, prints pi rather than p. -->
 <!-- check-literal-math-letters: ignore-file -->
 
-$\E{\Rvar} = 0.2$ and $\var{\Rvar} = 0.16$.
-The mean is $1 \cdot 0.2 + 0 \cdot 0.8 = 0.2$.
-Since $\Rvar^2 = \Rvar$,
-$\E{\Rvar^2} = 0.2$, so
-
-$$
-\var{\Rvar} = \E{\Rvar^2} - \E{\Rvar}^2 = 0.2 - 0.04 = 0.16.
-$$ {#eq-prereq-bernoulli-moments}
-
-In general a [Bernoulli](https://morrison-lab.github.io/pds/random-variables.html#def-bernoulli) variable with success [probability](https://morrison-lab.github.io/pds/probability-basics.html#def-probability) $p$ has mean $p$
-and [variance](https://morrison-lab.github.io/pds/variance-covariance.html#def-variance) $p (1 - p)$.
-Count the exercise as correct only if both values are right.
+$\E{\Rvar} = 1 \cdot 0.2 + 0 \cdot 0.8 = 0.2$.
+In general a [Bernoulli](https://morrison-lab.github.io/pds/random-variables.html#def-bernoulli) variable with success [probability](https://morrison-lab.github.io/pds/probability-basics.html#def-probability) $p$ has mean $p$.
 
 To review, read [expectation, variance, and covariance](https://morrison-lab.github.io/lds/chapters/probability.html#sec-expectation-variance) in lds.
 

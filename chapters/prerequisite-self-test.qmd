@@ -61,7 +61,7 @@ to review if you missed the exercise.
 The code is in Python with NumPy,
 as in the course.
 
-Everyone should work the 14 exercises of the first six parts.
+Everyone should work the 16 exercises of the first six parts.
 The 3 exercises of the graduate part are expected of CSCI 581 students, <!-- check-term-links: allow: expected means required, not an expectation -->
 and CSCI 481 students may try them.
 Score yourself by giving one point for each exercise you got right, <!-- check-term-links: allow: point means a score point -->
@@ -69,13 +69,13 @@ with no partial credit.
 Each solution says what a correct answer includes.
 Your score on the first six parts tells you what to do next:
 
-- If you scored 13 or 14,
+- If you scored 15 or 16,
   you are ready.
-- If you scored 10 to 12,
+- If you scored 12 to 14,
   and missed at most one exercise in each part,
   read the review sections that the solutions of the exercises you missed name, <!-- check-term-links: allow: solutions means answers to the exercises -->
   before the first week.
-- If you scored 9 or less,
+- If you scored 11 or less,
   or you missed two or more exercises in one part,
   send the instructor, Ezra Morrison, a message through the Canvas inbox in the first week,
   and the two of you will plan how you can catch up.
@@ -168,6 +168,14 @@ maps each part to the material to review. <!-- check-term-links: allow: maps is 
 
 :::
 
+{{< include _subfiles/prerequisite-self-test/_bernoulli-variance_exr.qmd >}}
+
+::: {.content-visible when-format="html"}
+
+{{< include _subfiles/prerequisite-self-test/_bernoulli-variance_sol.qmd >}}
+
+:::
+
 {{< include _subfiles/prerequisite-self-test/_likelihood_exr.qmd >}}
 
 ::: {.content-visible when-format="html"}
@@ -201,6 +209,14 @@ maps each part to the material to review. <!-- check-term-links: allow: maps is 
 ::: {.content-visible when-format="html"}
 
 {{< include _subfiles/prerequisite-self-test/_broadcasting_sol.qmd >}}
+
+:::
+
+{{< include _subfiles/prerequisite-self-test/_broadcasting-entries_exr.qmd >}}
+
+::: {.content-visible when-format="html"}
+
+{{< include _subfiles/prerequisite-self-test/_broadcasting-entries_sol.qmd >}}
 
 :::
 
@@ -257,10 +273,10 @@ not a grade.
 | Linear algebra | 1 to 3 | [Vectors and inner products](https://morrison-lab.github.io/lds/chapters/math-prereqs.html#vectors-and-inner-products), [matrices and the matrix product](https://morrison-lab.github.io/lds/chapters/math-prereqs.html#matrices-and-the-matrix-product) |
 | Calculus | 4 to 6 | [Derivatives and gradients](https://morrison-lab.github.io/lds/chapters/math-prereqs.html#sec-gradients) |
 | [Gradient descent](https://morrison-lab.github.io/vcods/optimization-gradient-descent.html#def-gradient-descent) | 7 | [The gradient descent algorithm](https://morrison-lab.github.io/lds/chapters/gradient-descent.html#the-algorithm) |
-| [Probability](https://morrison-lab.github.io/pds/probability-basics.html#def-probability) | 8 to 10 | [Probability foundations](https://morrison-lab.github.io/lds/chapters/probability.html#sec-probability-foundations), [expectation and variance](https://morrison-lab.github.io/lds/chapters/probability.html#sec-expectation-variance), [maximum likelihood](https://morrison-lab.github.io/lds/chapters/logistic-regression-fitting.html#fitting-the-model-by-maximum-likelihood) |
-| [Supervised learning](https://morrison-lab.github.io/lds/chapters/anatomy.html#def-supervised) | 11 and 12 | [Mean squared error](https://morrison-lab.github.io/lds/chapters/anatomy.html#def-mse), [one-hot encoding](https://morrison-lab.github.io/lds/chapters/learning-problems.html#def-one-hot-encoding) |
-| Python and NumPy | 13 and 14 | [Indexing, slicing, and masks](https://morrison-lab.github.io/lds/chapters/programming-primer.html#indexing-slicing-and-masks), [broadcasting](https://morrison-lab.github.io/lds/chapters/programming-primer.html#matrices-broadcasting-and-summaries) |
-| Graduate part | 15 to 17 | [Deriving the gradient](https://morrison-lab.github.io/lds/chapters/backpropagation.html#deriving-the-gradient), [maximum likelihood](https://morrison-lab.github.io/lds/chapters/logistic-regression-fitting.html#fitting-the-model-by-maximum-likelihood), [the logistic regression gradient](https://morrison-lab.github.io/lds/chapters/logistic-regression-fitting.html#the-gradient) |
+| [Probability](https://morrison-lab.github.io/pds/probability-basics.html#def-probability) | 8 to 11 | [Probability foundations](https://morrison-lab.github.io/lds/chapters/probability.html#sec-probability-foundations), [expectation and variance](https://morrison-lab.github.io/lds/chapters/probability.html#sec-expectation-variance), [maximum likelihood](https://morrison-lab.github.io/lds/chapters/logistic-regression-fitting.html#fitting-the-model-by-maximum-likelihood) |
+| [Supervised learning](https://morrison-lab.github.io/lds/chapters/anatomy.html#def-supervised) | 12 and 13 | [Mean squared error](https://morrison-lab.github.io/lds/chapters/anatomy.html#def-mse), [one-hot encoding](https://morrison-lab.github.io/lds/chapters/learning-problems.html#def-one-hot-encoding) |
+| Python and NumPy | 14 to 16 | [Indexing, slicing, and masks](https://morrison-lab.github.io/lds/chapters/programming-primer.html#indexing-slicing-and-masks), [broadcasting](https://morrison-lab.github.io/lds/chapters/programming-primer.html#matrices-broadcasting-and-summaries) |
+| Graduate part | 17 to 19 | [Deriving the gradient](https://morrison-lab.github.io/lds/chapters/backpropagation.html#deriving-the-gradient), [maximum likelihood](https://morrison-lab.github.io/lds/chapters/logistic-regression-fitting.html#fitting-the-model-by-maximum-likelihood), [the logistic regression gradient](https://morrison-lab.github.io/lds/chapters/logistic-regression-fitting.html#the-gradient) |
 
 If you are unsure whether you are ready for the course,
 the exercises you missed matter more than the total: <!-- check-term-links: allow: total means the score total -->
