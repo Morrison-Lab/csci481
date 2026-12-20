@@ -33,6 +33,8 @@ Websites
 : [Course logistics](https://morrison-lab.github.io/csci481/) (this site)
   and [*Deep Learning* (dds)](https://morrison-lab.github.io/dds/), the lecture notes
 
+{{< slidebreak >}}
+
 Term
 : Spring 2027
 
@@ -47,6 +49,8 @@ Place
 
 Office hours
 : TBD, in my office (CF 463) unless otherwise noted
+
+{{< slidebreak >}}
 
 Prerequisites
 : [DATA 371](https://morrison-lab.github.io/swc/course/DATA-371.html)
@@ -89,6 +93,9 @@ On completion of CSCI 481 or CSCI 581, students will demonstrate:
 - An understanding of machine learning fundamentals.
 - A thorough understanding of deep feedforward neural networks.
 - An understanding of deep learning optimization and regularization.
+
+{{< slidebreak >}}
+
 - An understanding of recurrent and convolutional neural networks.
 - The ability to implement deep learning models using modern toolkits.
 - The ability to conduct deep learning experiments.
@@ -104,6 +111,9 @@ but several books and notes are recommended:
   the main reference text.
   The book can be viewed at no cost from
   [the book's webpage](https://www.deeplearningbook.org/).
+
+{{< slidebreak >}}
+
 - *Probabilistic Machine Learning: An Introduction* [@murphy2022pml, ISBN 9780262046824].
   The author offers a free PDF on
   [the book's webpage](https://probml.github.io/pml-book/).
@@ -133,12 +143,16 @@ I will send official class announcements through Canvas Announcements.
 Please set Canvas to notify you of them right away,
 so you do not miss important information.
 
+{{< slidebreak >}}
+
 **Inbound.**
 All course-related correspondence goes through Canvas.
 Nearly all questions or comments from you to me and/or the grader should be posted on
 the official class discussion forum,
 which is Canvas Discussions.
 Anything that should not be posted there, such as a grading question or objection, goes in a Canvas message to me and the grader.
+
+{{< slidebreak >}}
 
 The only class-related matters that should not go through Canvas at all
 are those containing confidential information (e.g., information about your health).
@@ -151,6 +165,8 @@ If something in the course materials seems wrong, ask.
 The course materials include the notes, handouts, assignments,
 and anything I say or show in class, including my slides.
 I will make mistakes, and so will the other authors of the materials.
+
+{{< slidebreak >}}
 
 Do not assume that you are the confused one
 when the material might be wrong.
@@ -189,6 +205,8 @@ and his lecture presentation [@hutchinson2024data471],
 traditional passive lectures produce low sympathetic nervous system arousal and attention---comparable to watching television and sleeping.
 Active problem-solving, formative assessment, and peer discussion raise engagement and learning.
 
+{{< slidebreak >}}
+
 Furthermore, cognitive science shows that "the less effort it takes to learn something, the less durable that learning is" [@brown2014makeitstick].
 This course is intentionally challenging for the right reasons,
 backed by a growth mindset:
@@ -196,6 +214,8 @@ talent and mathematical ability can be developed through focused effort,
 challenges expand your abilities, and mistakes are essential opportunities to grow.
 Research confirms that an instructor's growth-mindset beliefs predict student achievement and motivation
 even after accounting for other faculty characteristics [@canning2019mindset].
+
+{{< slidebreak >}}
 
 Each lecture is built from exercises:
 I pose a question, you work on it alone or in a small group,
@@ -221,6 +241,8 @@ Course grades are letter grades, based on:
 | Five homework self-grades (1% each)          | 5%                                       |
 | Three midterm exams (10%, 30%, 30%)          | 70%                                      |
 | Final exam, if you take it                   | replaces the midterm average, if higher  |
+
+{{< slidebreak >}}
 
 I will assign final letter grades based on the weighted average of assignment scores,
 by the standard scale:
@@ -248,6 +270,8 @@ Accurately self-grading each homework is 1% of your grade (5% cumulative).
 The grader and I will spot-check your self-grading,
 and you are encouraged to ask for help with self-grading during office hours.
 
+{{< slidebreak >}}
+
 Submit your self-graded homework solutions on Canvas one week after I post the solutions.
 Self-grading should include specific, detailed annotations on each sub-problem, marking:
 
@@ -256,6 +280,8 @@ Self-grading should include specific, detailed annotations on each sub-problem, 
 - what a correct answer would have been.
 
 In other words, give yourself the feedback that you think an ideal grader would give.
+
+{{< slidebreak >}}
 
 You are also welcome to opt out of self-grading, in whole or in part.
 If you do not complete your self-grading for an assignment by the corresponding deadline,
@@ -276,6 +302,8 @@ at least two weeks before that exam is given.
 - Any calculator allowed for the SAT is allowed for the exams.
 - Midterms 1, 2, and 3 are worth 10%, 30%, and 30% of the course grade.
 - I hold a review session before each exam.
+
+{{< slidebreak >}}
 
 The final exam is entirely optional.
 If your grade on the final is higher than the average of your three midterm grades, weighted 10 to 30 to 30,
@@ -311,6 +339,8 @@ The grader and I will grade your programs on three criteria, in this order:
 2. clarity;
 3. efficiency.
 
+{{< slidebreak >}}
+
 **Correctness.**
 A correct program produces the correct output for a given input,
 and does not produce unintended side effects.
@@ -340,6 +370,8 @@ found in Appendix D of the Western Washington University Course Catalog.
   Work alone, without help from anyone else and without AI tools or other devices.
   The only aids allowed are the provided note sheet and a calculator,
   as the [Exams](#exams) section describes.
+
+{{< slidebreak >}}
 
 Cheating on an exam will result in failing the course (grade of F),
 and I will file documentation of the incident with the university.
