@@ -111,6 +111,10 @@ but several books and notes are recommended:
   the main reference text.
   The book can be viewed at no cost from
   [the book's webpage](https://www.deeplearningbook.org/).
+- [*Understanding Deep Learning*](https://udlbook.github.io/udlbook/),
+  by Simon Prince (MIT Press, 2023),
+  a second reference text.
+  The book can be downloaded at no cost from its webpage.
 
 {{< slidebreak >}}
 
