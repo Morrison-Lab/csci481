@@ -1,7 +1,8 @@
 ::: {#sol-prereq-gradient-step}
 
 $\vw_1 = (0.8, 0.4)$.
-The [gradient](https://morrison-lab.github.io/lds/chapters/linear-regression-derivation.html#def-gradient) is $\gradf{f}(\vw) = (2 w_1, 6 w_2)$, which is $(2, 6)$ at $\vw_0$.
+The [gradient](https://morrison-lab.github.io/lds/chapters/linear-regression-derivation.html#def-gradient) is $\gradf{f}(\vw) = (2 w_1, 6 w_2)$,
+which is $(2, 6)$ at $\vw_0$.
 The update is
 
 $$

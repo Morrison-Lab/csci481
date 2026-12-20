@@ -1,7 +1,8 @@
 ::: {#sol-prereq-boolean-mask}
 
 `x[x > 0]` holds the positive entries of `x`.
-`x > 0` is a Boolean array that is `True` where an entry is positive,
+`x > 0` is a Boolean array that is `True`
+where an entry is positive,
 and indexing with it keeps those entries, in order:
 
 ```{python}

@@ -2,7 +2,8 @@
 
 $\E{X} = 0.2$ and $\var{X} = 0.16$.
 The mean is $1 \cdot 0.2 + 0 \cdot 0.8 = 0.2$.
-Since $X^2 = X$, $\E{X^2} = 0.2$, so
+Since $X^2 = X$,
+$\E{X^2} = 0.2$, so
 
 $$
 \var{X} = \E{X^2} - \E{X}^2 = 0.2 - 0.04 = 0.16.
