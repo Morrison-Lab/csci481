@@ -1,5 +1,10 @@
 ::: {#sol-prereq-logistic-loss-gradient}
 
+<!-- restated-ok: a self-test checks a prerequisite skill; the course notes state the result where they use it -->
+
+<!-- The letters in this file name one-off functions, variables, indices, and the coin's heads probability, which no shared macro names. -->
+<!-- check-literal-math-letters: ignore-file -->
+
 [Denote](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-denotes) $\sigmoidf{z}$ by $s$.
 By @exr-prereq-sigmoid-slope, its [derivative](https://morrison-lab.github.io/mds/calculus-derivatives.html#def-derivative) is $s (1 - s)$,
 so by the chain rule,

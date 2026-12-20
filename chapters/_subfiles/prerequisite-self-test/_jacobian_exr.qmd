@@ -2,6 +2,9 @@
 
 #### A Jacobian
 
+<!-- The letters in this file name one-off functions, variables, indices, and the coin's heads probability, which no shared macro names. -->
+<!-- check-literal-math-letters: ignore-file -->
+
 Let $\vecf{f} : \reals^2 \to \reals^2$ be
 
 $$

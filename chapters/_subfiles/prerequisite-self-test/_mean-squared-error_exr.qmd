@@ -2,8 +2,8 @@
 
 #### Mean squared error
 
-A [model](https://morrison-lab.github.io/lds/chapters/anatomy.html#def-model) [predicts](https://morrison-lab.github.io/lds/chapters/course-overview.html#def-predicted-value) $\eoutvar = 2 x + 1$.
-Three examples have $(x, \outvar) = (0, 1)$, $(1, 2)$, and $(2, 6)$.
+A [model](https://morrison-lab.github.io/lds/chapters/anatomy.html#def-model) [predicts](https://morrison-lab.github.io/lds/chapters/course-overview.html#def-predicted-value) $\eoutvar = 2 \predvar + 1$.
+Three examples have $(\predvar, \outvar) = (0, 1)$, $(1, 2)$, and $(2, 6)$.
 
 Find the model's [mean squared error](https://morrison-lab.github.io/lds/chapters/anatomy.html#def-mse) on these three examples.
 

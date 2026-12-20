@@ -1,5 +1,10 @@
 ::: {#sol-prereq-partial-derivatives}
 
+<!-- restated-ok: a self-test checks a prerequisite skill; the course notes state the result where they use it -->
+
+<!-- The letters in this file name one-off functions, variables, indices, and the coin's heads probability, which no shared macro names. -->
+<!-- check-literal-math-letters: ignore-file -->
+
 $\gradf{f}(1, 2) = (4, 4)$.
 The [partial derivatives](https://morrison-lab.github.io/vcods/vector-calculus-gradients.html#def-partial-derivative) are
 

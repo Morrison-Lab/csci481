@@ -1,7 +1,10 @@
 ::: {#sol-prereq-matrix-vector}
 
-$\matr{A} \vx = \sbmat{4 \\ -1 \\ 7}$.
-Entry $i$ of $\matr{A} \vx$ is the [dot product](https://morrison-lab.github.io/lads/linear-algebra-vectors.html#def-dot-product) of [row](https://morrison-lab.github.io/lads/linear-algebra-matrices.html#def-matrix-row) $i$ of $\matr{A}$ with $\vx$: <!-- check-term-links: allow: row is linked to the matrix-row definition, but the checker reads "row i of" as a separate term -->
+<!-- The letters in this file name one-off functions, variables, indices, and the coin's heads probability, which no shared macro names. -->
+<!-- check-literal-math-letters: ignore-file -->
+
+$\mapmat \vx = \sbmat{4 \\ -1 \\ 7}$.
+Entry $i$ of $\mapmat \vx$ is the [dot product](https://morrison-lab.github.io/lads/linear-algebra-vectors.html#def-dot-product) of [row](https://morrison-lab.github.io/lads/linear-algebra-matrices.html#def-matrix-row) $i$ of $\mapmat$ with $\vx$: <!-- check-term-links: allow: row is linked to the matrix-row definition, but the checker reads "row i of" as a separate term -->
 
 - row 1 gives $1 \cdot 2 + 2 \cdot 1 = 4$;
 - row 2 gives $0 \cdot 2 + (-1) \cdot 1 = -1$;

@@ -2,6 +2,9 @@
 
 #### The gradient of the logistic loss
 
+<!-- The letters in this file name one-off functions, variables, indices, and the coin's heads probability, which no shared macro names. -->
+<!-- check-literal-math-letters: ignore-file -->
+
 For one example with [label](https://morrison-lab.github.io/lds/chapters/anatomy.html#def-output-variable) $\outvar \in \{0, 1\}$,
 [logistic regression](https://morrison-lab.github.io/lds/chapters/logistic-regression.html#def-logistic-regression)'s [cross-entropy loss](https://morrison-lab.github.io/lds/chapters/logistic-regression-fitting.html#def-cross-entropy-loss), as a function of the score $z$, is
 

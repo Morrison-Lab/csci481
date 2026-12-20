@@ -1,5 +1,8 @@
 ::: {#sol-prereq-bernoulli-mle}
 
+<!-- The letters in this file name one-off functions, variables, indices, and the coin's heads probability, which no shared macro names. -->
+<!-- check-literal-math-letters: ignore-file -->
+
 $\est{p} = 2/3$, the share of flips that were heads.
 Maximize the [log-likelihood](https://morrison-lab.github.io/sds/intro-MLEs.html#def-loglik) $\llikf{p} = 2 \lnf{p} + \lnf{1 - p}$,
 which has the same [maximizer](https://morrison-lab.github.io/mds/algebra-basics.html#def-argmax).

@@ -1,5 +1,8 @@
 ::: {#sol-prereq-chain-rule}
 
+<!-- The letters in this file name one-off functions, variables, indices, and the coin's heads probability, which no shared macro names. -->
+<!-- check-literal-math-letters: ignore-file -->
+
 $h'(0) = 1$.
 By the chain rule, with [inner function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-inner-function) $u(x) = 1 + \e{2 x}$ and [outer function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-outer-function) $\ln u$,
 

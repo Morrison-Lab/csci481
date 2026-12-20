@@ -2,8 +2,8 @@
 
 #### A dot product
 
-Let $\vecf{u} = (3, 4)$ and $\vecf{v} = (1, -2)$.
+Let $\vu = (3, 4)$ and $\vv = (1, -2)$.
 
-Find the [dot product](https://morrison-lab.github.io/lads/linear-algebra-vectors.html#def-dot-product) $\tprod{\vecf{u}}{\vecf{v}}$.
+Find the [dot product](https://morrison-lab.github.io/lads/linear-algebra-vectors.html#def-dot-product) $\tprod{\vu}{\vv}$.
 
 :::

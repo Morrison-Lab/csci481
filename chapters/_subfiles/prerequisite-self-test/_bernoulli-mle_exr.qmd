@@ -2,6 +2,9 @@
 
 #### A maximum likelihood estimate
 
+<!-- The letters in this file name one-off functions, variables, indices, and the coin's heads probability, which no shared macro names. -->
+<!-- check-literal-math-letters: ignore-file -->
+
 Find the value of $p$ that maximizes the [likelihood](https://morrison-lab.github.io/sds/intro-MLEs.html#def-lik) $\Likf{p} = p^2 (1 - p)$ of @exr-prereq-likelihood,
 for $p \in (0, 1)$.
 

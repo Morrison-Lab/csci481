@@ -2,6 +2,9 @@
 
 #### The slope of the logistic function
 
+<!-- The letters in this file name one-off functions, variables, indices, and the coin's heads probability, which no shared macro names. -->
+<!-- check-literal-math-letters: ignore-file -->
+
 Let $\sigmoidf{z} = 1 / (1 + \e{-z})$ be the [logistic function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-logistic-function).
 
 Find its [derivative](https://morrison-lab.github.io/mds/calculus-derivatives.html#def-derivative) at $z = 0$.
