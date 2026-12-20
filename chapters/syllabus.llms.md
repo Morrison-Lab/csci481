@@ -6,7 +6,7 @@ Spring 2027
 
 Published
 
-Last modified: 2026-12-20 00:37:01 (PST)
+Last modified: 2026-12-20 00:40:05 (PST)
 
 > **NOTE:**
 >
@@ -187,6 +187,15 @@ The course has three in-class midterm exams, on the dates the course calendar li
 - I hold a review session before each exam.
 
 The final exam is entirely optional. If your grade on the final is higher than the average of your three midterm grades, weighted 10 to 30 to 30, I will use your final grade to replace all three of your midterm grades. The final exam can only improve your grade.
+
+## CSCI 581 Requirements
+
+CSCI 581 is the graduate section, so its students have two requirements that CSCI 481 students do not:
+
+- Each homework assignment has parts marked “CSCI 581 only”. CSCI 581 students must complete them, and those parts count toward the same 5% as the rest of the assignment. CSCI 481 students may try them for practice, but those parts do not count toward a CSCI 481 grade.
+- The graduate part of the [prerequisite self-test](../chapters/prerequisite-self-test.llms.md) is required of CSCI 581 students.
+
+The course grade uses the same weights and letter-grade scale for both sections.
 
 # Deadlines and Late Work Policy
 

@@ -60,6 +60,13 @@
     "text": "Exams"
   },
   {
+    "objectID": "chapters/syllabus-slides.html#csci-581",
+    "href": "chapters/syllabus-slides.html#csci-581",
+    "title": "WWU CSCI 481/581 (Deep Learning) Syllabus",
+    "section": "CSCI 581 Requirements",
+    "text": "CSCI 581 Requirements"
+  },
+  {
     "objectID": "chapters/syllabus-slides.html#references",
     "href": "chapters/syllabus-slides.html#references",
     "title": "WWU CSCI 481/581 (Deep Learning) Syllabus",
@@ -116,6 +123,17 @@
     "title": "WWU CSCI 481/581 (Deep Learning) Syllabus",
     "section": "Exams",
     "text": "Exams\nThe course has three in-class midterm exams, on the dates the course calendar lists. There is also an optional in-person final exam during finals week, at a time TBD. If a midterm’s date changes, I will announce the change at least two weeks before that exam is given.\n\nI will provide a standardized note sheet for each exam.\nAny calculator allowed for the SAT is allowed for the exams.\nMidterms 1, 2, and 3 are worth 10%, 30%, and 30% of the course grade.\nI hold a review session before each exam.\n\nThe final exam is entirely optional. If your grade on the final is higher than the average of your three midterm grades, weighted 10 to 30 to 30, I will use your final grade to replace all three of your midterm grades. The final exam can only improve your grade.",
+    "crumbs": [
+      "Home",
+      "WWU CSCI 481/581 (Deep Learning) Syllabus"
+    ]
+  },
+  {
+    "objectID": "chapters/syllabus.html#csci-581",
+    "href": "chapters/syllabus.html#csci-581",
+    "title": "WWU CSCI 481/581 (Deep Learning) Syllabus",
+    "section": "CSCI 581 Requirements",
+    "text": "CSCI 581 Requirements\nCSCI 581 is the graduate section, so its students have two requirements that CSCI 481 students do not:\n\nEach homework assignment has parts marked “CSCI 581 only”. CSCI 581 students must complete them, and those parts count toward the same 5% as the rest of the assignment. CSCI 481 students may try them for practice, but those parts do not count toward a CSCI 481 grade.\nThe graduate part of the prerequisite self-test is required of CSCI 581 students.\n\nThe course grade uses the same weights and letter-grade scale for both sections.",
     "crumbs": [
       "Home",
       "WWU CSCI 481/581 (Deep Learning) Syllabus"
