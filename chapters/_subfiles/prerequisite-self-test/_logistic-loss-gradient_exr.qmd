@@ -2,7 +2,7 @@
 
 #### The gradient of the logistic loss
 
-<!-- The letters in this file name one-off functions, variables, indices, and the coin's heads probability, which no shared macro names. -->
+<!-- z is a one-off scalar input to the loss, which no shared macro names. -->
 <!-- check-literal-math-letters: ignore-file -->
 
 For one example with [label](https://morrison-lab.github.io/lds/chapters/anatomy.html#def-output-variable) $\outvar \in \{0, 1\}$,

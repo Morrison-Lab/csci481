@@ -1,6 +1,6 @@
 ::: {#sol-prereq-jacobian}
 
-<!-- The letters in this file name one-off functions, variables, indices, and the coin's heads probability, which no shared macro names. -->
+<!-- i and j index the entries of a one-off function's Jacobian, which no shared macro names. -->
 <!-- check-literal-math-letters: ignore-file -->
 
 At $(1, 2)$, the [Jacobian matrix](https://morrison-lab.github.io/vcods/vector-calculus-derivative-rules.html#def-jacobian-matrix) of $\vecf{f}$ is

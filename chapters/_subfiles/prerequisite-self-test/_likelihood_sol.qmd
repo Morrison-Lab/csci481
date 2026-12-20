@@ -1,6 +1,6 @@
 ::: {#sol-prereq-likelihood}
 
-<!-- The letters in this file name one-off functions, variables, indices, and the coin's heads probability, which no shared macro names. -->
+<!-- p is the coin's heads probability; the nearest shared macro, \prob, prints pi rather than p. -->
 <!-- check-literal-math-letters: ignore-file -->
 
 Heads, heads, tails has [likelihood](https://morrison-lab.github.io/sds/intro-MLEs.html#def-lik) $\Likf{p} = p^2 (1 - p)$.

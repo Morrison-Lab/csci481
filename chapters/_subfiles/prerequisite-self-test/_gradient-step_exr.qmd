@@ -2,7 +2,7 @@
 
 #### One step of gradient descent in two dimensions
 
-<!-- The letters in this file name one-off functions, variables, indices, and the coin's heads probability, which no shared macro names. -->
+<!-- f is a one-off objective and w_1, w_2 are the entries of the vector macro \vw. -->
 <!-- check-literal-math-letters: ignore-file -->
 
 [Gradient descent](https://morrison-lab.github.io/vcods/optimization-gradient-descent.html#def-gradient-descent) minimizes $f(\vw) = w_1^2 + 3 w_2^2$,

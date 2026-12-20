@@ -1,6 +1,6 @@
 ::: {#sol-prereq-gradient-step}
 
-<!-- The letters in this file name one-off functions, variables, indices, and the coin's heads probability, which no shared macro names. -->
+<!-- f is a one-off objective and w_1, w_2 are the entries of the vector macro \vw. -->
 <!-- check-literal-math-letters: ignore-file -->
 
 $\vw_1 = (0.8, 0.4)$.

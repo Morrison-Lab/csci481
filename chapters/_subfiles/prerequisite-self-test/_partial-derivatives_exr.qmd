@@ -2,7 +2,7 @@
 
 #### A gradient in two variables
 
-<!-- The letters in this file name one-off functions, variables, indices, and the coin's heads probability, which no shared macro names. -->
+<!-- f, x and y are a one-off function of two scalar inputs, which no shared macro names. -->
 <!-- check-literal-math-letters: ignore-file -->
 
 Let $f(x, y) = x^2 y + 3 y$.

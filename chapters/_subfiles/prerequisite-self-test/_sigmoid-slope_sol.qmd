@@ -1,6 +1,6 @@
 ::: {#sol-prereq-sigmoid-slope}
 
-<!-- The letters in this file name one-off functions, variables, indices, and the coin's heads probability, which no shared macro names. -->
+<!-- z is a one-off scalar input to the sigmoid, which no shared macro names. -->
 <!-- check-literal-math-letters: ignore-file -->
 
 At $z = 0$, the [logistic function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-logistic-function) has [derivative](https://morrison-lab.github.io/mds/calculus-derivatives.html#def-derivative) $1/4$.

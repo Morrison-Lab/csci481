@@ -2,7 +2,7 @@
 
 <!-- restated-ok: a self-test checks a prerequisite skill; the course notes state the result where they use it -->
 
-<!-- The letters in this file name one-off functions, variables, indices, and the coin's heads probability, which no shared macro names. -->
+<!-- z is a one-off scalar input and s shortens the sigmoid's value, which no shared macro names. -->
 <!-- check-literal-math-letters: ignore-file -->
 
 [Denote](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-denotes) $\sigmoidf{z}$ by $s$.
