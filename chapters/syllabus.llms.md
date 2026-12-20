@@ -6,7 +6,7 @@ Spring 2027
 
 Published
 
-Last modified: 2026-12-19 22:13:39 (PST)
+Last modified: 2026-12-20 00:37:01 (PST)
 
 > **NOTE:**
 >
@@ -23,6 +23,8 @@ Deep Learning
 Websites  
 [Course logistics](https://morrison-lab.github.io/csci481/) (this site) and [*Deep Learning* (dds)](https://morrison-lab.github.io/dds/), the lecture notes
 
+&nbsp;
+
 Term  
 Spring 2027
 
@@ -37,6 +39,8 @@ CF 420
 
 Office hours  
 TBD, in my office (CF 463) unless otherwise noted
+
+&nbsp;
 
 Prerequisites  
 [DATA 371](https://morrison-lab.github.io/swc/course/DATA-371.html) or [DATA 471](https://morrison-lab.github.io/swc/course/DATA-471.html) (Machine Learning). The machine learning these notes assume is covered in [*Machine Learning for Data Science* (lds)](https://morrison-lab.github.io/lds/), and the mathematics, probability, and statistics behind it in [*Math for Data Science* (mds)](https://morrison-lab.github.io/mds/), [*Probability for Data Science* (pds)](https://morrison-lab.github.io/pds/), and [*Statistics for Data Science* (sds)](https://morrison-lab.github.io/sds/).
@@ -68,6 +72,9 @@ On completion of CSCI 481 or CSCI 581, students will demonstrate:
 - An understanding of machine learning fundamentals.
 - A thorough understanding of deep feedforward neural networks.
 - An understanding of deep learning optimization and regularization.
+
+&nbsp;
+
 - An understanding of recurrent and convolutional neural networks.
 - The ability to implement deep learning models using modern toolkits.
 - The ability to conduct deep learning experiments.
@@ -78,6 +85,9 @@ There are no required textbooks for the course, but several books and notes are 
 
 - [*Deep Learning* (dds)](https://morrison-lab.github.io/dds/), the course notes for CSCI 481.
 - *Deep Learning* ([Goodfellow et al. 2016](#ref-goodfellow2016deep)), the main reference text. The book can be viewed at no cost from [the book’s webpage](https://www.deeplearningbook.org/).
+
+&nbsp;
+
 - *Probabilistic Machine Learning: An Introduction* ([Murphy 2022](#ref-murphy2022pml), ISBN 9780262046824). The author offers a free PDF on [the book’s webpage](https://probml.github.io/pml-book/).
 - *Machine Learning with PyTorch and Scikit-Learn* ([Raschka et al. 2022](#ref-raschka2022mlpytorch), ISBN 9781801819312). Code examples and Jupyter notebooks are available from [the book’s GitHub repository](https://github.com/rasbt/machine-learning-book).
 - [*Machine Learning for Data Science* (lds)](https://morrison-lab.github.io/lds/), the notes for the prerequisite machine learning course.
