@@ -1,0 +1,18 @@
+# CSCI 481/581 Course Logistics
+
+Code
+
+Published
+
+Last modified: 2026-12-19 22:20:39 (PST)
+
+# Welcome
+
+You are on the course logistics site for CSCI 481/581, Deep Learning, as taught in Spring Quarter 2027 at [Western Washington University](https://www.wwu.edu/) by [Douglas Ezra Morrison](https://d-morrison.github.io/).
+
+- The [syllabus](chapters/syllabus.llms.md) gives the course policies and grading.
+- The [calendar](chapters/calendar.llms.md) lists each class day’s topic, the homework due dates, and the exam dates.
+- The [prerequisite self-test](chapters/prerequisite-self-test.llms.md) checks the background the course assumes.
+- The lecture notes are on the [Deep Learning notes site](https://morrison-lab.github.io/dds/).
+
+Back to top
