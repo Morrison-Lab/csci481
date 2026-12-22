@@ -3,6 +3,6 @@
 | [Draw of the code](https://morrison-lab.github.io/dds/chapters/generative-models.html#def-reparameterization) | $\vz = \vm + \vs \odot \vnoise$ |
 | Distribution of the noise | $\vnoise \sim \dNf{\vzero, \idmat}$ |
 | [KL divergence](https://morrison-lab.github.io/dds/chapters/generative-models.html#thm-kl-normal) of one entry | $\kldivf{\dNf{\m, \ss}}{\dNf{0, 1}} = \frac{1}{2} \paren{\m\sq + \ss - 1 - \logf{\ss}}$ |
-| [Loss](https://morrison-lab.github.io/dds/chapters/generative-models.html#def-vae) for one input, code of length $k$ | $\text{reconstruction loss} + \sumto{j}{k} \kldivf{\dNf{\m_j, \ss_j}}{\dNf{0, 1}}$ |
+| [Loss](https://morrison-lab.github.io/dds/chapters/generative-models.html#def-vae) for one input | $\text{reconstruction loss} + \sumto{j}{k} \kldivf{\dNf{\m_j, \ss_j}}{\dNf{0, 1}}$ |
 
-: Variational autoencoders. {#tbl-note-vae tbl-colwidths="[42,58]"}
+: Variational autoencoders, with a code of length $k$. {#tbl-note-vae tbl-colwidths="[42,58]"}

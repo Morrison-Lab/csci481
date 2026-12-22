@@ -11,6 +11,6 @@
 | Sinusoidal [positional encoding](https://morrison-lab.github.io/dds/chapters/attention-transformers.html#def-positional-encoding), even entries | $\posencf{p}_{2i} = \sinf{p / 10000^{2i / d}}$ |
 | Sinusoidal positional encoding, odd entries | $\posencf{p}_{2i + 1} = \cosf{p / 10000^{2i / d}}$ |
 | [Transformer block](https://morrison-lab.github.io/dds/chapters/attention-transformers.html#def-transformer-block), attention step | $\matr{H}' = \matr{H} + \multiheadf{\layernormf{\matr{H}}}$ |
-| Transformer block, feedforward step | $\matr{H}' + \ffnf{\layernormf{\matr{H}'}}$ |
+| Transformer block, feedforward step | $\matr{H}'' = \matr{H}' + \ffnf{\layernormf{\matr{H}'}}$ |
 
-: Attention and Transformers. {#tbl-note-attention tbl-colwidths="[42,58]"}
+: Attention and Transformers, with keys of length $d_k$, position $p$, and encodings of length $d$. {#tbl-note-attention tbl-colwidths="[42,58]"}

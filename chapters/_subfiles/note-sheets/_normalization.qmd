@@ -1,12 +1,12 @@
 | | |
 | --- | --- |
-| [Dropout](https://morrison-lab.github.io/dds/chapters/regularization.html#def-dropout) with rate $p$, a kept unit | $\hidval_j / (1 - p)$ |
-| Dropout with rate $p$, a dropped unit | $0$ |
+| [Dropout](https://morrison-lab.github.io/dds/chapters/regularization.html#def-dropout), a kept unit | $\hidval_j / (1 - p)$ |
+| Dropout, a dropped unit | $0$ |
 | [Batch normalization](https://morrison-lab.github.io/dds/chapters/normalization.html#def-batch-norm), minibatch mean | $\smean{z}_j = \avgto{i}{B} z_{ij}$ |
 | Batch normalization, minibatch variance | $\ss_j = \avgto{i}{B} \sqf{z_{ij} - \smean{z}_j}$ |
 | [Layer normalization](https://morrison-lab.github.io/dds/chapters/normalization.html#def-layer-norm), layer mean | $\smean{z}_i = \avgto{j}{D} z_{ij}$ |
 | Layer normalization, layer variance | $\ss_i = \avgto{j}{D} \sqf{z_{ij} - \smean{z}_i}$ |
-| Normalized value | $\g_j \frac{z_{ij} - \smean{z}}{\sqrt{\ss + \smallconst}} + \b_j$ |
+| Normalized value, with either pair | $\g_j \frac{z_{ij} - \smean{z}}{\sqrt{\ss + \smallconst}} + \b_j$ |
 | [Residual connection](https://morrison-lab.github.io/dds/chapters/training-deep-networks.html#def-residual-connection) | $\vx + F(\vx)$ |
 
-: Regularization and normalization. {#tbl-note-normalization tbl-colwidths="[42,58]"}
+: Regularization and normalization, with dropout rate $p$, example $i$, unit $j$. {#tbl-note-normalization tbl-colwidths="[42,58]"}

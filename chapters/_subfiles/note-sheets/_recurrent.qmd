@@ -1,8 +1,9 @@
 | | |
 | --- | --- |
+| Sigmoid (expit) function | $\sigmoidf{a} = \frac{1}{1 + \e{-a}}$ |
 | Hyperbolic tangent | $\tanhf{a} = \frac{\e{a} - \e{-a}}{\e{a} + \e{-a}}$ |
 | [Recurrent layer](https://morrison-lab.github.io/lds/chapters/cnn-rnn.html#def-recurrent-layer) | $\vhidval_t = \tanhf{\matr{W}_x \vx_t + \matr{W}_h \vhidval_{t - 1} + \vecf{b}}$ |
-| Map, separate for each gate and candidate | $\va_t = \matr{W} \vx_t + \matr{U} \vhidval_{t - 1} + \vecf{b} + \vecf{c}$ |
+| Map for each gate or candidate | $\va_t = \matr{W} \vx_t + \matr{U} \vhidval_{t - 1} + \vecf{b} + \vecf{c}$ |
 | [LSTM](https://morrison-lab.github.io/lds/chapters/cnn-rnn.html#def-lstm) forget gate | $\vforgetgate_t = \sigmoidf{\va_t}$ |
 | LSTM input gate | $\vinputgate_t = \sigmoidf{\va_t}$ |
 | LSTM output gate | $\voutputgate_t = \sigmoidf{\va_t}$ |
