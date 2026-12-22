@@ -1,3 +1,6 @@
+<!-- check-literal-math-letters: ignore-file -->
+<!-- The sheet lists the notation of the notes and exams, letters included. -->
+
 | | |
 | --- | --- |
 | Minibatch gradient | $\vg_t = \avgto{i}{B} \gradwrt{\vparam} \loss_i$ |
@@ -10,8 +13,8 @@
 | Correction of the average gradient | $\est{\vecf{m}}_t = \vecf{m}_t / (1 - \b_1^t)$ |
 | Correction of the average squared gradient | $\est{\vecf{u}}_t = \vecf{u}_t / (1 - \b_2^t)$ |
 | Adam's step | $\vparam_t = \vparam_{t - 1} - \learnrate \, \est{\vecf{m}}_t / \paren{\sqrt{\est{\vecf{u}}_t} + \smallconst}$ |
-| [Linear warmup](https://morrison-lab.github.io/dds/chapters/optimization.html#def-warmup), $t < T_w$ | $\learnrate_t = \learnrate (t + 1) / T_w$ |
-| Cosine decay, $t \in [T_w, T)$ | $\learnrate_t = \frac{\learnrate}{2} \paren{1 + \cosf{\pi \, \frac{t - T_w}{T - T_w}}}$ |
+| [Linear warmup](https://morrison-lab.github.io/dds/chapters/optimization.html#def-warmup) | $\learnrate_t = \learnrate (t + 1) / T_w \quad (t < T_w)$ |
+| Cosine decay | $\learnrate_t = \frac{\learnrate}{2} \paren{1 + \cosf{\pi \, \frac{t - T_w}{T - T_w}}} \quad (t \in [T_w, T))$ |
 | [Gradient clipping](https://morrison-lab.github.io/dds/chapters/training-deep-networks.html#def-gradient-clipping) | $\minf{1, \clipthresh / \norm{\vg}} \, \vg$ |
 | [He initialization](https://morrison-lab.github.io/dds/chapters/training-deep-networks.html#def-he-initialization) | $\Var{w} = 2 / n_{\text{in}}$ |
 | [Glorot initialization](https://morrison-lab.github.io/dds/chapters/training-deep-networks.html#def-glorot-initialization) | $\Var{w} = 2 / (n_{\text{in}} + n_{\text{out}})$ |

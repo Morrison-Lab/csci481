@@ -1,3 +1,6 @@
+<!-- check-literal-math-letters: ignore-file -->
+<!-- The sheet lists the notation of the notes and exams, letters included. -->
+
 | | |
 | --- | --- |
 | [Draw of the code](https://morrison-lab.github.io/dds/chapters/generative-models.html#def-reparameterization) | $\vz = \vm + \vs \odot \vnoise$ |

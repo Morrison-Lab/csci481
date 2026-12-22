@@ -1,3 +1,6 @@
+<!-- check-literal-math-letters: ignore-file -->
+<!-- The sheet lists the notation of the notes and exams, letters included. -->
+
 | | |
 | --- | --- |
 | [Sample mean](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-sample-mean) | $\smean{x} = \avgto{i}{n} x_i$ |

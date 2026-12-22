@@ -1,3 +1,6 @@
+<!-- check-literal-math-letters: ignore-file -->
+<!-- The sheet lists the notation of the notes and exams, letters included. -->
+
 | | |
 | --- | --- |
 | Log of an exponential | $\logf{\e{s}} = s$ |

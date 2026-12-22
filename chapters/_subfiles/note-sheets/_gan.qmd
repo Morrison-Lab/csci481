@@ -1,3 +1,6 @@
+<!-- check-literal-math-letters: ignore-file -->
+<!-- The sheet lists the notation of the notes and exams, letters included. -->
+
 | | |
 | --- | --- |
 | [Value](https://morrison-lab.github.io/dds/chapters/generative-models.html#def-gan) | $\ganvalf{\disc}{\gen} = \E{\logf{\discf{\vX}}} + \E{\logf{1 - \discf{\genf{\vZ}}}}$ |

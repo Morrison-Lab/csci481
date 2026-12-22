@@ -1,3 +1,6 @@
+<!-- check-literal-math-letters: ignore-file -->
+<!-- The sheet lists the notation of the notes and exams, letters included. -->
+
 | | |
 | --- | --- |
 | [Output side](https://morrison-lab.github.io/lds/chapters/cnn-rnn.html#thm-output-size) for input side $n$ | $\floor{\frac{n + 2p - k}{s}} + 1$ |
