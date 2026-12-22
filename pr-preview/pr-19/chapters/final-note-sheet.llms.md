@@ -19,8 +19,6 @@ Table 1: Networks and losses.
 |  |  |
 |----|----|
 | Chain rule | $\frac{\partial L}{\partial x} = \frac{\partial L}{\partial u} \, \frac{\partial u}{\partial x}$ |
-| ReLU derivative at positive input | $1$ |
-| ReLU derivative at negative input | $0$ |
 | Gradient at the pre-activation | $\nabla_{\mathord{\smash[b]{\underset{\raise.3ex\hbox{$\scriptstyle\sim$}}{z}}\vphantom{z}}} L= \varphi'(\mathord{\smash[b]{\underset{\raise.3ex\hbox{$\scriptstyle\sim$}}{z}}\vphantom{z}}) \odot \nabla_{\mathord{\smash[b]{\underset{\raise.3ex\hbox{$\scriptstyle\sim$}}{h}}\vphantom{h}}} L$ |
 | Gradient for the weights | $\nabla_{\mathbf{W}} L= \mathopen{}\left(\nabla_{\mathord{\smash[b]{\underset{\raise.3ex\hbox{$\scriptstyle\sim$}}{z}}\vphantom{z}}} L\right)\mathclose{} {\mathord{\smash[b]{\underset{\raise.3ex\hbox{$\scriptstyle\sim$}}{x}}\vphantom{x}}}^{\top}$ |
 | Gradient for the biases | $\nabla_{\mathord{\smash[b]{\underset{\raise.3ex\hbox{$\scriptstyle\sim$}}{b}}\vphantom{b}}} L= \nabla_{\mathord{\smash[b]{\underset{\raise.3ex\hbox{$\scriptstyle\sim$}}{z}}\vphantom{z}}} L$ |
