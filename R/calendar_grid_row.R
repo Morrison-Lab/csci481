@@ -11,6 +11,11 @@ calendar_grid_row <- function(cells, widths) {
         function(text) c(strwrap(text, width - 2), "")
       )
       lines <- unlist(lines)
+      # A longer word would cross the border and garble the whole table.
+      too_wide <- lines[nchar(lines) > width - 2]
+      if (length(too_wide) > 0) {
+        stop("too long for its table column: ", toString(too_wide))
+      }
       lines[-length(lines)]
     },
     cells, widths

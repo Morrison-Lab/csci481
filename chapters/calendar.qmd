@@ -35,6 +35,22 @@ holiday_dates <- vapply(
   character(1)
 )
 class_days <- paste0(calendar$class$days, "s") |> calendar_series()
+no_class <- if (length(holidays) > 0) {
+  paste0("There is no class on ", calendar_series(holiday_dates), ".")
+} else {
+  ""
+}
+finals <- calendar$finals
+exam_slot <- if (finals$exam_time == "TBD") {
+  "Its day and time are still to be set (TBD):"
+} else {
+  paste0("It is on ", finals$exam_time, ".")
+}
+review_slot <- if (finals$review_time == "TBD") {
+  "at a time TBD"
+} else {
+  paste("on", finals$review_time)
+}
 ```
 
 Lecture topics and dates on this calendar may change.
@@ -42,7 +58,7 @@ Lecture topics and dates on this calendar may change.
 Spring quarter runs from `r calendar_date(quarter$start, weekday = TRUE)` to `r calendar_date(quarter$end, weekday = TRUE)`, `r format(as.Date(quarter$end), "%Y")`,
 with finals week from `r calendar_date(quarter$finals_start, weekday = TRUE)` to `r calendar_date(quarter$finals_end, weekday = TRUE)`.
 Class meets on `r class_days`, `r calendar$class$time`, in `r calendar$class$room`.
-There is no class on `r calendar_series(holiday_dates)`.
+`r no_class`
 
 Mondays, Tuesdays, and Wednesdays are lectures from the [lecture notes](https://morrison-lab.github.io/dds/).
 Exam days and Memorial Day are the exceptions.
@@ -66,10 +82,10 @@ Each midterm covers the lectures since the one before it,
 and has an in-class review session on the Friday before the exam.
 
 The final exam is optional.
-Its day and time are still to be set (`r calendar$finals$exam_time`):
+`r exam_slot`
 WWU's [finals schedule](`r calendar$links$finals`) sets each exam's slot
 from the class's start time and meeting days.
-The final's review session will be held during finals week, at a time `r calendar$finals$review_time`.
+The final's review session will be held during finals week, `r review_slot`.
 
 ```{r}
 #| label: calendar-table

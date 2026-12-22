@@ -1,5 +1,7 @@
 # The course calendar. chapters/calendar.qmd draws its table and dates from this file,
-# and Morrison-Lab/dlg can read the homework due dates from the published copy.
+# and Morrison-Lab/dlg can read the due dates from the published copy:
+#   https://morrison-lab.github.io/csci481/chapters/data/calendar.yml
+# Due dates are in `days[].due` (due on that day's `date`) and `finals.due`.
 #
 # `days` holds one row per class day of the weeks before finals week:
 #   date:      YYYY-MM-DD
@@ -12,7 +14,6 @@
 #   due:       what is due that day: {item: homework or self-grade, number: n}
 #   notes:     other things happening that day
 quarter:
-  name: Spring 2027
   start: 2027-03-30
   end: 2027-06-11
   finals_start: 2027-06-07
@@ -22,6 +23,7 @@ class:
   time: "9:00--9:50am"
   room: CF 420
 homework_due_time: "11:59 pm"
+timezone: America/Los_Angeles
 links:
   syl: syllabus.qmd
   co: https://morrison-lab.github.io/dds/chapters/course-overview.html

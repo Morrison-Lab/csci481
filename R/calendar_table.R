@@ -49,8 +49,8 @@ calendar_table <- function(calendar) {
   finals_cell <- c(
     "**Optional final exam**",
     paste0(
-      "Day and time ", finals$exam_time,
-      ", per the [WWU finals schedule][finals]"
+      "Day and time", if (finals$exam_time == "TBD") " " else ": ",
+      finals$exam_time, ", per the [WWU finals schedule][finals]"
     ),
     paste0("Review session: during finals week, time ", finals$review_time),
     due
