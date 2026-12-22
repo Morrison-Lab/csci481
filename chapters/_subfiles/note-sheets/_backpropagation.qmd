@@ -4,8 +4,6 @@
 | | |
 | --- | --- |
 | Chain rule | $\derivf{\loss}{x} = \derivf{\loss}{u} \, \derivf{u}{x}$ |
-| ReLU derivative at positive input | $1$ |
-| ReLU derivative at negative input | $0$ |
 | Gradient at the pre-activation | $\gradwrt{\vz} \loss = \actfn'(\vz) \odot \gradwrt{\vhidval} \loss$ |
 | Gradient for the weights | $\gradwrt{\matr{W}} \loss = \oprod{\paren{\gradwrt{\vz} \loss}}{\vx}$ |
 | Gradient for the biases | $\gradwrt{\vecf{b}} \loss = \gradwrt{\vz} \loss$ |
