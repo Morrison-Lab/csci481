@@ -1,5 +1,6 @@
 <!-- check-literal-math-letters: ignore-file -->
 <!-- The sheet lists the notation of the notes and exams, letters included. -->
+<!-- Each \rule is an invisible strut: it keeps an under-tilde off the row below in the PDF. -->
 
 | | |
 | --- | --- |
@@ -7,7 +8,7 @@
 | Keys <!-- check-macro-expansions: allow --> | $\matr{K} = \matr{X} \matr{W}_K$ |
 | Values <!-- check-macro-expansions: allow --> | $\matr{V} = \matr{X} \matr{W}_V$ |
 | [Scaled dot-product attention](https://morrison-lab.github.io/dds/chapters/attention-transformers.html#def-attention) | $\attentionf{\matr{Q}, \matr{K}, \matr{V}} = \softmaxf{\frac{\matr{Q} \tp{\matr{K}}}{\sqrt{d_k}}} \matr{V}$ |
-| Score of one key | $s_j = \tprod{\vq}{\vecf{k}_j} / \sqrt{d_k}$ |
+| Score of one key | $s_j = \tprod{\vq}{\vecf{k}_j} / \sqrt{d_k} \rule[-6.5pt]{0pt}{0pt}$ |
 | One softmax entry | $\softmaxf{s_1, \dots, s_n}_k = \frac{\e{s_k}}{\sum_j \e{s_j}}$ |
 | Attention weights | $(\attnweight_1, \dots, \attnweight_n) = \softmaxf{s_1, \dots, s_n}$ |
 | Output for one query | $\sumto{j}{n} \attnweight_j \vv_j$ |

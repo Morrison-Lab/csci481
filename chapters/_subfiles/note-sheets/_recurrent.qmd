@@ -1,5 +1,6 @@
 <!-- check-literal-math-letters: ignore-file -->
 <!-- The sheet lists the notation of the notes and exams, letters included. -->
+<!-- Each \rule is an invisible strut: it keeps an under-tilde off the row below in the PDF. -->
 
 | | |
 | --- | --- |
@@ -7,7 +8,7 @@
 | Hyperbolic tangent | $\tanhf{a} = \frac{\e{a} - \e{-a}}{\e{a} + \e{-a}}$ |
 | [Recurrent layer](https://morrison-lab.github.io/lds/chapters/cnn-rnn.html#def-recurrent-layer) <!-- check-macro-expansions: allow --> | $\vhidval_t = \tanhf{\matr{W}_x \vx_t + \hidwt \vhidval_{t - 1} + \vecf{b}}$ |
 | Map for each gate or candidate | $\va_t = \matr{W} \vx_t + \matr{U} \vhidval_{t - 1} + \vecf{b} + \vecf{c}$ |
-| [LSTM](https://morrison-lab.github.io/lds/chapters/cnn-rnn.html#def-lstm) forget gate | $\vforgetgate_t = \sigmoidf{\va_t}$ |
+| [LSTM](https://morrison-lab.github.io/lds/chapters/cnn-rnn.html#def-lstm) forget gate | $\vforgetgate_t = \sigmoidf{\va_t} \rule[-6.5pt]{0pt}{0pt}$ |
 | LSTM input gate | $\vinputgate_t = \sigmoidf{\va_t}$ |
 | LSTM output gate | $\voutputgate_t = \sigmoidf{\va_t}$ |
 | LSTM candidate | $\vcandval_t = \tanhf{\va_t}$ |

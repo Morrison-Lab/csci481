@@ -1,10 +1,11 @@
 <!-- check-literal-math-letters: ignore-file -->
 <!-- The sheet lists the notation of the notes and exams, letters included. -->
+<!-- Each \rule is an invisible strut: it keeps an under-tilde off the row below in the PDF. -->
 
 | | |
 | --- | --- |
 | [Pre-activation](https://morrison-lab.github.io/dds/chapters/feedforward-networks.html#def-pre-activation) | $\vz = \matr{W} \vx + \vecf{b}$ |
-| Hidden layer | $\vhidval = \actfnf{\vz}$ |
+| Hidden layer | $\vhidval = \actfnf{\vz} \rule[-5.5pt]{0pt}{0pt}$ |
 | [ReLU](https://morrison-lab.github.io/dds/chapters/feedforward-networks.html#def-relu) | $\reluf{a} = \maxf{0, a}$ |
 | Sigmoid (expit) function | $\sigmoidf{a} = \frac{1}{1 + \e{-a}}$ |
 | [Softmax](https://morrison-lab.github.io/lds/chapters/multiclass-logistic-regression.html#def-softmax) | $p_k = \frac{\e{s_k}}{\sum_j \e{s_j}}$ |

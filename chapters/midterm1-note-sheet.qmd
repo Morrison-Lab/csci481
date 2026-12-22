@@ -18,7 +18,7 @@ format:
       - file: ../assets/note-sheet-header.tex
       # The whole sheet is one page, so its last table must not move to a second one.
       - text: |
-          \renewcommand{\arraystretch}{1.07}
+          \renewcommand{\arraystretch}{1}
           \AtBeginDocument{\renewcommand{\Needspace}[1]{}}
 ---
 
