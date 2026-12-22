@@ -1,0 +1,5 @@
+| | |
+| --- | --- |
+| [Low-rank adaptation](https://morrison-lab.github.io/dds/chapters/applications.html#def-lora) | $(\matr{W}_0 + \matr{B} \matr{A}) \vx$ |
+
+: Fine-tuning. {#tbl-note-language-model-tuning tbl-colwidths="[42,58]"}

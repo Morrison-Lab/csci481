@@ -1,0 +1,6 @@
+| | |
+| --- | --- |
+| [Sample mean](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-sample-mean) | $\smean{x} = \avgto{i}{n} x_i$ |
+| [Sample standard deviation](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-sample-sd) | $\sqrt{\frac{1}{n - 1} \sumto{i}{n} \sqf{x_i - \smean{x}}}$ |
+
+: Summaries of repeated runs. {#tbl-note-experiments tbl-colwidths="[42,58]"}

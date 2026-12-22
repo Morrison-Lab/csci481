@@ -1,0 +1,12 @@
+| | |
+| --- | --- |
+| Chain rule | $\derivf{\loss}{x} = \derivf{\loss}{u} \, \derivf{u}{x}$ |
+| Derivative of the ReLU for $a > 0$ | $1$ |
+| Derivative of the ReLU for $a < 0$ | $0$ |
+| Gradient at the pre-activation | $\gradwrt{\vz} \loss = f'(\vz) \odot \gradwrt{\vhidval} \loss$ |
+| Gradient for the weights | $\gradwrt{\matr{W}} \loss = \paren{\gradwrt{\vz} \loss} \tp{\vx}$ |
+| Gradient for the biases | $\gradwrt{\vecf{b}} \loss = \gradwrt{\vz} \loss$ |
+| Gradient at the layer's input | $\gradwrt{\vx} \loss = \tp{\matr{W}} \, \gradwrt{\vz} \loss$ |
+| [Softmax with cross-entropy](https://morrison-lab.github.io/dds/chapters/backpropagation.html#thm-ce-logit-grad) | $\derivf{\loss}{s_k} = p_k - \indicp{k = \outvar}$ |
+
+: Backpropagation. {#tbl-note-backpropagation tbl-colwidths="[42,58]"}

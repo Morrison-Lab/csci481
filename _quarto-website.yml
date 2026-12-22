@@ -55,6 +55,16 @@ website:
         href: chapters/calendar.qmd
       - text: "Prerequisite Self-Test"
         href: chapters/prerequisite-self-test.qmd
+      - text: "Note Sheets"
+        menu:
+          - text: "Midterm 1 note sheet"
+            href: chapters/midterm1-note-sheet.qmd
+          - text: "Midterm 2 note sheet"
+            href: chapters/midterm2-note-sheet.qmd
+          - text: "Midterm 3 note sheet"
+            href: chapters/midterm3-note-sheet.qmd
+          - text: "Final exam note sheet"
+            href: chapters/final-note-sheet.qmd
       - text: "Lecture Notes"
         href: https://morrison-lab.github.io/dds/
     right:
@@ -81,6 +91,12 @@ website:
       - chapters/syllabus.qmd
       - chapters/calendar.qmd
       - chapters/prerequisite-self-test.qmd
+      - section: "Note Sheets"
+        contents:
+          - chapters/midterm1-note-sheet.qmd
+          - chapters/midterm2-note-sheet.qmd
+          - chapters/midterm3-note-sheet.qmd
+          - chapters/final-note-sheet.qmd
 
 callouty-theorem:
   thm:

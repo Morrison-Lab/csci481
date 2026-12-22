@@ -1,0 +1,9 @@
+| | |
+| --- | --- |
+| [One forward step](https://morrison-lab.github.io/dds/chapters/generative-models.html#def-forward-process) | $\vx_t = \sqrt{1 - \b_t} \, \vx_{t - 1} + \sqrt{\b_t} \, \vnoise_t$ |
+| Product up to step $t$ | $\cumkeep_t = \prodto{s}{t} (1 - \b_s)$ |
+| [Noisy point drawn from the data point](https://morrison-lab.github.io/dds/chapters/generative-models.html#thm-forward-marginal) | $\vx_t = \sqrt{\cumkeep_t} \, \vx_0 + \sqrt{1 - \cumkeep_t} \, \vnoise$ |
+| [Training loss](https://morrison-lab.github.io/dds/chapters/generative-models.html#def-diffusion-model) | $\normsq{\vnoise - \noisepredf{\vx_t}{t}}$ |
+| One step back, $t > 1$ | $\vx_{t - 1} = \frac{1}{\sqrt{1 - \b_t}} \paren{\vx_t - \frac{\b_t}{\sqrt{1 - \cumkeep_t}} \, \noisepredf{\vx_t}{t}} + \sqrt{\b_t} \, \vz_t$ |
+
+: Diffusion models. {#tbl-note-diffusion tbl-colwidths="[42,58]"}

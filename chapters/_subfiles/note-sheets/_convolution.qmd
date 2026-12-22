@@ -1,0 +1,10 @@
+| | |
+| --- | --- |
+| [Output side](https://morrison-lab.github.io/lds/chapters/cnn-rnn.html#thm-output-size) for input side $n$ | $\floor{\frac{n + 2p - k}{s}} + 1$ |
+| One-dimensional convolution | $z_i = b + \sum_{u=0}^{k-1} w_u \, x_{s i + u}$ |
+| [Two-dimensional convolution](https://morrison-lab.github.io/lds/chapters/cnn-rnn.html#def-convolution) | $z_{ij} = b + \sum_{u=0}^{k-1} \sum_{v=0}^{k-1} w_{uv} \, x_{s i + u, \, s j + v}$ |
+| Max pooling | $z_{ij} = \max_{0 \le u, v < k} x_{s i + u, \, s j + v}$ |
+| Product of the earlier layers' strides | $J_l = s_1 s_2 \cdots s_{l - 1}$ |
+| [Receptive field](https://morrison-lab.github.io/dds/chapters/cnns.html#def-receptive-field) side after $L$ layers | $1 + \sumto{l}{L} (k_l - 1) J_l$ |
+
+: Convolutional networks: kernel size $k$, stride $s$, padding $p$, bias $b$. {#tbl-note-convolution tbl-colwidths="[42,58]"}

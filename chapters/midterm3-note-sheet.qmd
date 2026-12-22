@@ -1,0 +1,40 @@
+---
+title: "Midterm 3 note sheet"
+date: ""
+number-sections: false
+format:
+  html: default
+  pdf:
+    output-file: midterm3-note-sheet.pdf
+    toc: false
+    fontsize: 7pt
+    links-as-notes: false
+    geometry:
+      - top=0.25in
+      - bottom=0.25in
+      - left=0.5in
+      - right=0.5in
+    include-in-header:
+      - file: ../assets/note-sheet-header.tex
+      - text: '\renewcommand{\arraystretch}{1.3}'
+---
+
+<!-- check-sources-record: allow: a formula sheet for an exam; the dds notes it links to keep the open-materials record -->
+
+::: {.content-visible when-format="html"}
+[Download the PDF](midterm3-note-sheet.pdf)
+:::
+
+{{< include ../latex-macros/macros.qmd >}}
+
+{{< include _subfiles/note-sheets/_pretraining.qmd >}}
+
+{{< include _subfiles/note-sheets/_vae.qmd >}}
+
+{{< include _subfiles/note-sheets/_gan.qmd >}}
+
+{{< include _subfiles/note-sheets/_diffusion.qmd >}}
+
+{{< include _subfiles/note-sheets/_experiments.qmd >}}
+
+{{< include _subfiles/note-sheets/_logarithms.qmd >}}

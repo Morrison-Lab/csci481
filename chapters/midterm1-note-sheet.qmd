@@ -1,0 +1,41 @@
+---
+title: "Midterm 1 note sheet"
+date: ""
+number-sections: false
+format:
+  html: default
+  pdf:
+    output-file: midterm1-note-sheet.pdf
+    toc: false
+    fontsize: 7pt
+    links-as-notes: false
+    geometry:
+      - top=0.25in
+      - bottom=0.25in
+      - left=0.5in
+      - right=0.5in
+    include-in-header:
+      - file: ../assets/note-sheet-header.tex
+      # The whole sheet is one page, so its last table must not move to a second one.
+      - text: |
+          \renewcommand{\arraystretch}{1.03}
+          \AtBeginDocument{\renewcommand{\Needspace}[1]{}}
+---
+
+<!-- check-sources-record: allow: a formula sheet for an exam; the dds notes it links to keep the open-materials record -->
+
+::: {.content-visible when-format="html"}
+[Download the PDF](midterm1-note-sheet.pdf)
+:::
+
+{{< include ../latex-macros/macros.qmd >}}
+
+{{< include _subfiles/note-sheets/_networks.qmd >}}
+
+{{< include _subfiles/note-sheets/_backpropagation.qmd >}}
+
+{{< include _subfiles/note-sheets/_optimization.qmd >}}
+
+{{< include _subfiles/note-sheets/_normalization.qmd >}}
+
+{{< include _subfiles/note-sheets/_logarithms.qmd >}}

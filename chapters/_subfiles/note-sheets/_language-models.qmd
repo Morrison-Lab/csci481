@@ -1,0 +1,9 @@
+| | |
+| --- | --- |
+| Probability of a sequence | $\prodto{t}{n} \condPr{w_t}{w_1, \dots, w_{t - 1}}$ |
+| [Bigram estimate](https://morrison-lab.github.io/dds/chapters/language-models.html#def-bigram-model) | $\condPr{w'}{w} = \frac{\text{count}(w \, w')}{\text{count}(w)}$ |
+| [Add-one smoothing](https://morrison-lab.github.io/dds/chapters/language-models.html#def-add-one-smoothing), $V$ distinct tokens | $\condPr{w'}{w} = \frac{\text{count}(w \, w') + 1}{\text{count}(w) + V}$ |
+| [Perplexity](https://morrison-lab.github.io/dds/chapters/language-models.html#def-perplexity) | $\perplexity = \expf{-\avgto{i}{n} \logf{p_i}}$ |
+| Sampling at [temperature](https://morrison-lab.github.io/dds/chapters/language-models.html#def-temperature) $T$ | $\softmaxf{\vz / T}$ |
+
+: Language models. {#tbl-note-language-models tbl-colwidths="[42,58]"}

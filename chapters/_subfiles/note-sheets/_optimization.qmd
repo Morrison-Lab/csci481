@@ -1,0 +1,19 @@
+| | |
+| --- | --- |
+| Minibatch gradient | $\vg_t = \avgto{i}{B} \gradwrt{\vparam} \loss_i$ |
+| Gradient descent | $\vparam_t = \vparam_{t - 1} - \learnrate \vg_t$ |
+| Momentum's velocity | $\vv_t = \b \vv_{t - 1} + \vg_t$ |
+| Momentum's step | $\vparam_t = \vparam_{t - 1} - \learnrate \vv_t$ |
+| [Weight decay](https://morrison-lab.github.io/lds/chapters/regularization.html#def-weight-decay) | $\vparam_t = (1 - \learnrate \regpar) \vparam_{t - 1} - \learnrate \vg_t$ |
+| Adam's average gradient | $\vecf{m}_t = \b_1 \vecf{m}_{t - 1} + (1 - \b_1) \vg_t$ |
+| Adam's average squared gradient | $\vecf{u}_t = \b_2 \vecf{u}_{t - 1} + (1 - \b_2) \vg_t\sq$ |
+| Correction of the average gradient | $\est{\vecf{m}}_t = \vecf{m}_t / (1 - \b_1^t)$ |
+| Correction of the average squared gradient | $\est{\vecf{u}}_t = \vecf{u}_t / (1 - \b_2^t)$ |
+| Adam's step | $\vparam_t = \vparam_{t - 1} - \learnrate \, \est{\vecf{m}}_t / \paren{\sqrt{\est{\vecf{u}}_t} + \smallconst}$ |
+| [Linear warmup](https://morrison-lab.github.io/dds/chapters/optimization.html#def-warmup), $t < T_w$ | $\learnrate_t = \learnrate (t + 1) / T_w$ |
+| Cosine decay, $T_w \le t < T$ | $\learnrate_t = \frac{\learnrate}{2} \paren{1 + \cosf{\pi \, \frac{t - T_w}{T - T_w}}}$ |
+| [Gradient clipping](https://morrison-lab.github.io/dds/chapters/training-deep-networks.html#def-gradient-clipping) | $\minf{1, \clipthresh / \norm{\vg}} \, \vg$ |
+| [He initialization](https://morrison-lab.github.io/dds/chapters/training-deep-networks.html#def-he-initialization) | $\Var{w} = 2 / n_{\text{in}}$ |
+| [Glorot initialization](https://morrison-lab.github.io/dds/chapters/training-deep-networks.html#def-glorot-initialization) | $\Var{w} = 2 / (n_{\text{in}} + n_{\text{out}})$ |
+
+: Optimization. {#tbl-note-optimization tbl-colwidths="[42,58]"}
