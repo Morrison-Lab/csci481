@@ -39,19 +39,12 @@ Table 4: Diffusion models.
 
 |  |  |
 |----|----|
-| [Sample mean](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-sample-mean) | ${\bar{x}} = \frac{1}{n}\sum_{i=1}^{n} x_i$ |
-| [Sample standard deviation](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-sample-sd) | $\sqrt{\frac{1}{n - 1} \sum_{i=1}^{n} {\mathopen{}\left(x_i - {\bar{x}}\right)\mathclose{}}^{2}}$ |
-
-Table 5: Summaries of repeated runs.
-
-|  |  |
-|----|----|
 | Log of an exponential | ${\operatorname{log}\mathopen{}\left\{\text{e}^{s}\right\}\mathclose{}} = s$ |
 | Log of a product | ${\operatorname{log}\mathopen{}\left\{a b\right\}\mathclose{}} = {\operatorname{log}\mathopen{}\left\{a\right\}\mathclose{}} + {\operatorname{log}\mathopen{}\left\{b\right\}\mathclose{}}$ |
 | Log of a quotient | ${\operatorname{log}\mathopen{}\left\{a / b\right\}\mathclose{}} = {\operatorname{log}\mathopen{}\left\{a\right\}\mathclose{}} - {\operatorname{log}\mathopen{}\left\{b\right\}\mathclose{}}$ |
 | Log of a power | ${\operatorname{log}\mathopen{}\left\{a^k\right\}\mathclose{}} = k {\operatorname{log}\mathopen{}\left\{a\right\}\mathclose{}}$ |
 | Exponential of a negative | $\text{e}^{-s} = 1 / \text{e}^{s}$ |
 
-Table 6: Logarithms (natural) and exponentials, for $a, b > 0$.
+Table 5: Logarithms (natural) and exponentials, for $a, b > 0$.
 
 Back to top
