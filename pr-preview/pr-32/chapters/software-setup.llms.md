@@ -6,9 +6,9 @@ Install Python and PyTorch before the first lab session
 
 Published
 
-Last modified: 2026-12-22 22:30:42 (PST)
+Last modified: 2026-12-23 07:41:01 (PST)
 
-The homework is in Python and uses [PyTorch](https://pytorch.org/). Finish the steps on this page before the first lab session, on Friday, April 2, 2027. Start a few days early, so that there is time to get help if a step fails.
+The homework is in Python and uses [PyTorch](https://pytorch.org/). The packages on this page also run the code in the [course notes](https://morrison-lab.github.io/dds/). Finish the steps on this page before the first lab session, on Friday, April 2, 2027. Start a few days early, so that there is time to get help if a step fails.
 
 # Choose a computer
 
