@@ -197,7 +197,8 @@ Please contact me if you have questions, concerns, or suggestions.
 Homework is written in Python, using [PyTorch](https://pytorch.org/).
 The [software setup](software-setup.qmd) page explains how to install both.
 Finish it before the first lab session, on Friday, April 2.
-CF 420 has computers you can use, so bringing a laptop is optional.
+CF 420 has computers you can use,
+so bringing a laptop is optional.
 Expect to implement core methods yourself, first with NumPy and then with PyTorch's building blocks,
 before reaching for higher-level libraries.
 
@@ -352,15 +353,16 @@ Hand in each homework on Canvas, as these files:
   including the numbers and figures your code produced;
 - the code you wrote or changed, as Python files (`.py`) or Jupyter notebooks (`.ipynb`).
 
-You may type your answers, or write them by hand and scan them.
 Do not hand in data sets or trained models.
 
 {{< slidebreak >}}
 
 You can hand in a homework more than once before its deadline.
-I will grade the last version, so include every file each time.
+I will grade the last version,
+so include every file each time.
 
-I recommend that you keep your code under version control with Git while you work,
+I recommend that you keep your code under version control with Git
+while you work,
 but you do not hand in a repository.
 For an introduction, see the
 [Git and GitHub](https://morrison-lab.github.io/psc/chapters/github.html) chapter of the

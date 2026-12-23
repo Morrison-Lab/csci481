@@ -14,7 +14,8 @@ resources:
 The homework is in Python and uses [PyTorch](https://pytorch.org/).
 Finish the steps on this page before the first lab session, on Friday, April 2, 2027.
 Start a few days early,
-so that there is time to get help if a step fails.
+so that there is time to get help
+if a step fails.
 
 # Choose a computer
 
@@ -30,7 +31,8 @@ Your own computer needs one of these systems:
 - macOS 14 or later on an Apple processor (M1 or later).
 - Linux.
 
-PyTorch no longer supports Macs with Intel processors.
+PyTorch 2.16.0, the version this course uses,
+[has no installation files](https://pypi.org/project/torch/2.16.0/#files) for Macs with Intel processors.
 If your computer does not fit the list,
 use a department lab computer.
 
@@ -40,8 +42,10 @@ the homework is written to run on an ordinary processor.
 # Install Python
 
 Use Python 3.12, 3.13, or 3.14.
-To see which version you have, open a terminal
-(PowerShell on Windows, and Terminal on macOS and Linux) and run the command for your system:
+To see which version you have,
+open a terminal
+(PowerShell on Windows, and Terminal on macOS and Linux)
+and run the command for your system:
 
 ::: {.panel-tabset group="os"}
 
@@ -68,9 +72,18 @@ python3 --version
 The department's lab computers
 [have Python 3.13](https://support.cs.wwu.edu/home/survival_guide/resources/lab_software/lab_images.html).
 On your own Windows or macOS computer,
-install Python 3.14 from [python.org](https://www.python.org/downloads/) if you have none of these three versions.
-Then open a new terminal and check the version again.
+install Python 3.14 from [python.org](https://www.python.org/downloads/)
+if you have none of these three versions.
+Then open a new terminal
+and check the version again.
+If it still shows another version,
+write `py -3.14` (Windows) or `python3.14` (macOS) in place of the first word of each command
+until you have turned on the environment that the next section makes.
+
 On Ubuntu or Debian, also run `sudo apt install python3-venv`.
+If your Linux system has only an older Python,
+install [uv](https://docs.astral.sh/uv/getting-started/installation/),
+which can download a newer one.
 
 # Make a virtual environment
 
@@ -81,10 +94,12 @@ First, make a folder for the course, such as `csci481`.
 On a Windows lab computer, make it on the `H:` drive,
 which is [your own storage](https://support.cs.wwu.edu/home/survival_guide/day_to_day/Accounts_Passwords_and_Profile_Storage.html)
 and follows you to the other lab computers.
+An environment made on Windows does not work on the department's Linux lab computers,
+so use a separate folder there.
 
 Next, download these two files into that folder:
 
-- [`requirements.txt`](setup/requirements.txt){download="requirements.txt"} lists the packages and the versions the course uses.
+- [`requirements.txt`](setup/requirements.txt){download="requirements.txt"} lists the course's packages and their versions.
 - [`check_setup.py`](setup/check_setup.py){download="check_setup.py"} checks that they work.
 
 Then, in the terminal, use `cd` to move into the folder,
@@ -100,7 +115,8 @@ python -m venv .venv
 ```
 
 If PowerShell says that running scripts is disabled,
-run the following command once, and then run the `Activate.ps1` command again:
+run the following command once,
+and then run the `Activate.ps1` command again:
 
 ```powershell
 Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
@@ -120,6 +136,9 @@ python3 -m venv .venv
 source .venv/bin/activate
 ```
 
+If you installed uv,
+run `uv venv --seed --python 3.13` in place of the first command.
+
 :::
 
 The prompt now starts with `(.venv)`.
@@ -127,7 +146,8 @@ Turn the environment on again each time you open a new terminal for the course.
 
 # Install the packages
 
-With the environment on, run the command for your system:
+With the environment on,
+run the command for your system:
 
 ::: {.panel-tabset group="os"}
 
@@ -170,9 +190,12 @@ and then the line `Your setup works.`
 
 If you get an error instead:
 
-- `ModuleNotFoundError` means that the environment is off or the packages are not installed.
-  Turn the environment on, and install the packages again.
-- `No matching distribution found for torch` means that PyTorch does not support your version of Python or your computer.
+- `ModuleNotFoundError` means that the environment is off
+  or the packages are not installed.
+  Turn the environment on,
+  and install the packages again.
+- `No matching distribution found` means that a package does not support your version of Python
+  or your computer.
   Check that both are among the ones this page lists.
 - For any other error, post the command and the whole error message on Canvas Discussions,
   or bring your computer to the first lab session.
@@ -180,8 +203,11 @@ If you get an error instead:
 # If you want a GPU
 
 A GPU is optional.
-[Google Colab](https://colab.research.google.com/) runs Python notebooks in a web browser, with PyTorch already installed,
+[Google Colab](https://colab.research.google.com/) runs Python notebooks in a web browser,
+with PyTorch already installed,
 and its free plan sometimes includes a GPU.
 Its package versions can differ from the ones on this page.
 Colab's computer is temporary,
-so save your files to Google Drive or download them before you close the notebook.
+so save your files to Google Drive
+or download them
+before you close the notebook.

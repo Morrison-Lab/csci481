@@ -65,6 +65,8 @@ jobs:
 
       - name: Linux steps
         if: runner.os == 'Linux'
+        # Named so that pipefail is on, and tee cannot hide a failed check.
+        shell: bash
         run: |
           python3 --version
           python3 -m venv .venv
