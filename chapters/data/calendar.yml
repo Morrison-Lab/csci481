@@ -61,6 +61,7 @@ days:
   - date: 2027-04-02
     kind: lab
     homework: [1]
+    notes: ["Prerequisites quiz (ungraded, first 15 minutes)"]
   # Week 2
   - date: 2027-04-05
     kind: lecture
