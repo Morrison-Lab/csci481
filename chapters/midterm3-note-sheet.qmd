@@ -35,6 +35,4 @@ format:
 
 {{< include _subfiles/note-sheets/_diffusion.qmd >}}
 
-{{< include _subfiles/note-sheets/_experiments.qmd >}}
-
 {{< include _subfiles/note-sheets/_logarithms.qmd >}}
