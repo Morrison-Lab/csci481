@@ -1,0 +1,209 @@
+# The course calendar. chapters/calendar.qmd draws its table and dates from this file,
+# and Morrison-Lab/dlg can read the due dates from the published copy:
+#   https://morrison-lab.github.io/csci481/chapters/data/calendar.yml
+# Due dates are in `days[].due` (due on that day's `date`) and `finals.due`.
+#
+# `days` holds one row per class day of the weeks before finals week:
+#   date:      YYYY-MM-DD
+#   kind:      lecture, lab, review, exam or holiday
+#   topics:    lecture only; one entry per paragraph, with links as [text][key]
+#   homework:  lab only; the homework numbers worked on that day
+#   exam:      review and exam only; the midterm number
+#   covers:    exam only; what the midterm covers
+#   name:      holiday only
+#   due:       what is due that day: {item: homework or self-grade, number: n}
+#   notes:     other things happening that day
+quarter:
+  start: 2027-03-30
+  end: 2027-06-11
+  finals_start: 2027-06-07
+  finals_end: 2027-06-11
+class:
+  days: [Monday, Tuesday, Wednesday, Friday]
+  time: "9:00--9:50am"
+  room: CF 420
+homework_due_time: "11:59 pm"
+timezone: America/Los_Angeles
+links:
+  syl: syllabus.qmd
+  co: https://morrison-lab.github.io/dds/chapters/course-overview.html
+  ml: https://morrison-lab.github.io/dds/chapters/ml-review.html
+  pt: https://morrison-lab.github.io/dds/chapters/pytorch-basics.html
+  ff: https://morrison-lab.github.io/dds/chapters/feedforward-networks.html
+  bp: https://morrison-lab.github.io/dds/chapters/backpropagation.html
+  opt: https://morrison-lab.github.io/dds/chapters/optimization.html
+  reg: https://morrison-lab.github.io/dds/chapters/regularization.html
+  norm: https://morrison-lab.github.io/dds/chapters/normalization.html
+  c: https://morrison-lab.github.io/dds/chapters/cnns.html
+  r: https://morrison-lab.github.io/dds/chapters/rnns.html
+  lm: https://morrison-lab.github.io/dds/chapters/language-models.html
+  ao: https://morrison-lab.github.io/dds/chapters/attention-overview.html
+  at: https://morrison-lab.github.io/dds/chapters/attention-transformers.html
+  gm: https://morrison-lab.github.io/dds/chapters/generative-models.html
+  tdn: https://morrison-lab.github.io/dds/chapters/training-deep-networks.html
+  exp: https://morrison-lab.github.io/dds/chapters/dl-experiments.html
+  app: https://morrison-lab.github.io/dds/chapters/applications.html
+  eth: https://morrison-lab.github.io/dds/chapters/ethics.html
+  lds: https://morrison-lab.github.io/lds/
+  finals: https://registrar.wwu.edu/calendars/finals
+days:
+  # Week 1
+  - date: 2027-03-30
+    kind: lecture
+    topics:
+      - "[Syllabus][syl]"
+      - "[Course overview][co]"
+  - date: 2027-03-31
+    kind: lecture
+    topics:
+      - "[Machine learning review][ml] (from [lds][lds])"
+      - "[Tensors][pt] (begun)"
+  - date: 2027-04-02
+    kind: lab
+    homework: [1]
+    notes: ["Prerequisites quiz (ungraded, first 15 minutes)"]
+  # Week 2
+  - date: 2027-04-05
+    kind: lecture
+    topics: ["[Tensors and automatic differentiation][pt]"]
+  - date: 2027-04-06
+    kind: lecture
+    topics: ["[Feedforward networks][ff]: layers and activations"]
+  - date: 2027-04-07
+    kind: lecture
+    topics: ["[Feedforward networks][ff]: output units, losses, representational power"]
+  - date: 2027-04-09
+    kind: lab
+    homework: [1]
+  # Week 3
+  - date: 2027-04-12
+    kind: lecture
+    topics: ["[Backpropagation][bp]"]
+  - date: 2027-04-13
+    kind: lecture
+    topics: ["[Optimization][opt]: minibatch stochastic gradient descent, momentum"]
+  - date: 2027-04-14
+    kind: lecture
+    topics: ["[Optimization][opt]: Adam, learning-rate schedules and warmup, initialization"]
+  - date: 2027-04-16
+    kind: lab
+    homework: [2]
+    due:
+      - {item: homework, number: 1}
+  # Week 4
+  - date: 2027-04-19
+    kind: lecture
+    topics: ["[Regularization][reg]: weight decay, early stopping"]
+  - date: 2027-04-20
+    kind: lecture
+    topics: ["[Regularization][reg]: dropout, data augmentation"]
+  - date: 2027-04-21
+    kind: lecture
+    topics: ["[Normalization][norm]: batch and layer normalization; [residual connections][tdn]"]
+  - date: 2027-04-23
+    kind: review
+    exam: 1
+    due:
+      - {item: self-grade, number: 1}
+  # Week 5
+  - date: 2027-04-26
+    kind: exam
+    exam: 1
+    covers: weeks 1 to 4, from the course overview through normalization and residual connections
+  - date: 2027-04-27
+    kind: lecture
+    topics: ["[Convolutional networks][c]: convolution arithmetic"]
+  - date: 2027-04-28
+    kind: lecture
+    topics: ["[Convolutional networks][c]: pooling, classic architectures"]
+  - date: 2027-04-30
+    kind: lab
+    homework: [2]
+  # Week 6
+  - date: 2027-05-03
+    kind: lecture
+    topics: ["[Convolutional networks][c]: transfer learning"]
+  - date: 2027-05-04
+    kind: lecture
+    topics: ["[Sequence models][r]: embeddings, recurrent networks"]
+  - date: 2027-05-05
+    kind: lecture
+    topics: ["[Sequence models][r]: LSTMs and GRUs"]
+  - date: 2027-05-07
+    kind: lab
+    homework: [3]
+    due:
+      - {item: homework, number: 2}
+  # Week 7
+  - date: 2027-05-10
+    kind: lecture
+    topics: ["[Language models][lm]: counting, recurrent models, sampling"]
+  - date: 2027-05-11
+    kind: lecture
+    topics: ["[Attention][ao]: encoder-decoder attention"]
+  - date: 2027-05-12
+    kind: lecture
+    topics: ["[Transformers][at]: self-attention, positional encoding"]
+  - date: 2027-05-14
+    kind: review
+    exam: 2
+    due:
+      - {item: self-grade, number: 2}
+  # Week 8
+  - date: 2027-05-17
+    kind: exam
+    exam: 2
+    covers: >-
+      convolutional networks, sequence models, language modeling, attention,
+      and Transformers' self-attention and positional encoding
+  - date: 2027-05-18
+    kind: lecture
+    topics: ["[Transformers][at]: pretraining"]
+  - date: 2027-05-19
+    kind: lecture
+    topics: ["[Generative models][gm]: autoencoders and variational autoencoders"]
+  - date: 2027-05-21
+    kind: lab
+    homework: [3, 4]
+    due:
+      - {item: homework, number: 3}
+  # Week 9
+  - date: 2027-05-24
+    kind: lecture
+    topics: ["[Generative models][gm]: generative adversarial networks"]
+  - date: 2027-05-25
+    kind: lecture
+    topics: ["[Generative models][gm]: diffusion"]
+  - date: 2027-05-26
+    kind: lecture
+    topics: ["[Running deep learning][exp] experiments: hyperparameter types, sweeps, compute budgets, reproducibility"]
+  - date: 2027-05-28
+    kind: review
+    exam: 3
+    due:
+      - {item: homework, number: 4}
+      - {item: self-grade, number: 3}
+  # Week 10
+  - date: 2027-05-31
+    kind: holiday
+    name: Memorial Day
+  - date: 2027-06-01
+    kind: exam
+    exam: 3
+    covers: the lectures from Transformer pretraining through running deep learning experiments
+  - date: 2027-06-02
+    kind: lecture
+    topics: ["[Applications][app] and current topics: large language models, fine-tuning, speech and vision; [ethics][eth]"]
+  - date: 2027-06-04
+    kind: lab
+    homework: [5]
+    due:
+      - {item: homework, number: 5}
+      - {item: self-grade, number: 4}
+    notes: [Course evaluations]
+# Finals week. `date` on a `due` entry gives its day, since no class meets.
+finals:
+  exam_time: TBD
+  review_time: TBD
+  due:
+    - {item: self-grade, number: 5, date: 2027-06-11}
