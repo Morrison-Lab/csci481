@@ -6,7 +6,7 @@ Spring 2027
 
 Published
 
-Last modified: 2026-12-22 22:23:58 (PST)
+Last modified: 2026-12-22 22:30:42 (PST)
 
 > **NOTE:**
 >
@@ -206,10 +206,10 @@ Please refer to the course calendar for the most up-to-date deadlines. I accept 
 
 Hand in each homework on Canvas, as these files:
 
-- one PDF with your answers to every exercise, including the numbers and figures your code produced;
+- one PDF with your answers, including the numbers and figures your code produced;
 - the code you wrote or changed, as Python files (`.py`) or Jupyter notebooks (`.ipynb`).
 
-You may type your answers, or write them by hand and scan them. Do not hand in data sets or trained models.
+Do not hand in data sets or trained models.
 
 You can hand in a homework more than once before its deadline. I will grade the last version, so include every file each time.
 
