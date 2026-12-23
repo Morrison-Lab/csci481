@@ -67,10 +67,10 @@ days:
     topics: ["[Tensors and automatic differentiation][pt]"]
   - date: 2027-04-06
     kind: lecture
-    topics: ["[Feedforward networks][ff]: layers and activations"]
+    topics: ["[Feedforward networks][ff]: layers, activations, representational power"]
   - date: 2027-04-07
     kind: lecture
-    topics: ["[Feedforward networks][ff]: output units, losses, representational power"]
+    topics: ["[Feedforward networks][ff]: output units, losses, training"]
   - date: 2027-04-09
     kind: lab
     homework: [1]
