@@ -5,11 +5,13 @@ import platform
 import lightning
 import matplotlib
 import numpy
+import pandas
+import sklearn
 import torch
 import torchvision
 
 print("Python", platform.python_version())
-for package in (torch, torchvision, lightning, numpy, matplotlib):
+for package in (torch, torchvision, lightning, numpy, matplotlib, pandas, sklearn):
     print(package.__name__, package.__version__)
 
 # The derivative of x^2 is 2x, so its value at x = 3 is 6.
