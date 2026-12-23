@@ -41,7 +41,7 @@ the homework is written to run on an ordinary processor.
 
 Use Python 3.12, 3.13, or 3.14.
 To see which version you have, open a terminal
-(PowerShell on Windows, Terminal on macOS or Linux) and run the command for your system:
+(PowerShell on Windows, and Terminal on macOS and Linux) and run the command for your system:
 
 ::: {.panel-tabset group="os"}
 
@@ -100,7 +100,7 @@ python -m venv .venv
 ```
 
 If PowerShell says that running scripts is disabled,
-run the following command once, and then the second command above again:
+run the following command once, and then run the `Activate.ps1` command again:
 
 ```powershell
 Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
@@ -173,7 +173,7 @@ If you get an error instead:
 - `ModuleNotFoundError` means that the environment is off or the packages are not installed.
   Turn the environment on, and install the packages again.
 - `No matching distribution found for torch` means that PyTorch does not support your version of Python or your computer.
-  Compare them with the lists above.
+  Check that both are among the ones this page lists.
 - For any other error, post the command and the whole error message on Canvas Discussions,
   or bring your computer to the first lab session.
 
