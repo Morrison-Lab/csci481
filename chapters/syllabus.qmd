@@ -349,7 +349,7 @@ and we may be able to reschedule it for an earlier day and time.
 
 Hand in each homework on Canvas, as these files:
 
-- one PDF with your answers to every exercise,
+- one PDF with your answers,
   including the numbers and figures your code produced;
 - the code you wrote or changed, as Python files (`.py`) or Jupyter notebooks (`.ipynb`).
 
