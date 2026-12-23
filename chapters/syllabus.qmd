@@ -330,6 +330,8 @@ so it asks more of its students in two places:
 - CSCI 581 students are expected to work the graduate part of the [prerequisite self-test](prerequisite-self-test.qmd) in the first week.
   Like the rest of the self-test, it is not graded or handed in.
 
+{{< slidebreak >}}
+
 The course grade uses the same weights and letter-grade scale for both sections.
 
 # Deadlines and Late Work Policy {.unnumbered}
