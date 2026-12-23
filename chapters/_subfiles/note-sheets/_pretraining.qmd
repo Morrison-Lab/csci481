@@ -4,6 +4,6 @@
 | | |
 | --- | --- |
 | Next-token loss | $-\avgto{i}{n} \logf{p_i}$ |
-| Masked-token loss | $-\frac{1}{\abs{M}} \sum_{i \in M} \logf{p_i}$ |
+| Masked-token loss | $-\avgon{M} \logf{p_i}$ |
 
 : Pretraining, with $p_i$ the probability of the correct token at position $i$, for $n$ positions or a set $M$ of hidden positions. {#tbl-note-pretraining tbl-colwidths="[42,58]"}
