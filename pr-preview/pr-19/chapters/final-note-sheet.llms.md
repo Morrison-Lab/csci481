@@ -120,7 +120,7 @@ Table 8: Attention and Transformers, with keys of length $d_k$, position $p$, a
 |  |  |
 |----|----|
 | Next-token loss | $-\frac{1}{n}\sum_{i=1}^{n} {\operatorname{log}\mathopen{}\left\{p_i\right\}\mathclose{}}$ |
-| Masked-token loss | $-\frac{1}{\mathopen{}\left|M\right|\mathclose{}} \sum_{i \in M} {\operatorname{log}\mathopen{}\left\{p_i\right\}\mathclose{}}$ |
+| Masked-token loss | $-\frac{1}{\mathopen{}\left|M\right|\mathclose{}}\sum_{i\in M} {\operatorname{log}\mathopen{}\left\{p_i\right\}\mathclose{}}$ |
 
 Table 9: Pretraining, with $p_i$ the probability of the correct token at position $i$, for $n$ positions or a set $M$ of hidden positions.
 
