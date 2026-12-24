@@ -1,0 +1,58 @@
+---
+title: "Final exam note sheet"
+date: ""
+number-sections: false
+format:
+  html: default
+  pdf:
+    output-file: final-note-sheet.pdf
+    toc: false
+    fontsize: 7pt
+    links-as-notes: false
+    geometry:
+      - top=0.25in
+      - bottom=0.25in
+      - left=0.5in
+      - right=0.5in
+    include-in-header:
+      - file: ../assets/note-sheet-header.tex
+      - text: '\renewcommand{\arraystretch}{1.2}'
+---
+
+<!-- check-sources-record: allow: a formula sheet for an exam; the dds notes it links to keep the open-materials record -->
+
+::: {.content-visible when-format="html"}
+[Download the PDF](final-note-sheet.pdf)
+:::
+
+{{< include ../latex-macros/macros.qmd >}}
+
+{{< include _subfiles/note-sheets/_networks.qmd >}}
+
+{{< include _subfiles/note-sheets/_backpropagation.qmd >}}
+
+{{< include _subfiles/note-sheets/_optimization.qmd >}}
+
+{{< include _subfiles/note-sheets/_normalization.qmd >}}
+
+{{< include _subfiles/note-sheets/_convolution.qmd >}}
+
+{{< include _subfiles/note-sheets/_recurrent.qmd >}}
+
+{{< include _subfiles/note-sheets/_language-models.qmd >}}
+
+{{< include _subfiles/note-sheets/_attention.qmd >}}
+
+{{< include _subfiles/note-sheets/_pretraining.qmd >}}
+
+{{< include _subfiles/note-sheets/_vae.qmd >}}
+
+{{< include _subfiles/note-sheets/_gan.qmd >}}
+
+{{< include _subfiles/note-sheets/_diffusion.qmd >}}
+
+{{< include _subfiles/note-sheets/_experiments.qmd >}}
+
+{{< include _subfiles/note-sheets/_language-model-tuning.qmd >}}
+
+{{< include _subfiles/note-sheets/_logarithms.qmd >}}

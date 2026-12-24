@@ -1,0 +1,15 @@
+<!-- check-literal-math-letters: ignore-file -->
+<!-- The sheet lists the notation of the notes and exams, letters included. -->
+
+| | |
+| --- | --- |
+| Kept unit under [dropout](https://morrison-lab.github.io/dds/chapters/regularization.html#def-dropout) | $\hidval_j / (1 - p)$ |
+| Dropped unit under dropout | $0$ |
+| Minibatch mean in [batch normalization](https://morrison-lab.github.io/dds/chapters/normalization.html#def-batch-norm) | $\samplemean{z}{j} = \avgto{i}{B} z_{ij}$ |
+| Minibatch variance in batch normalization | $\ss_j = \avgto{i}{B} \sqf{z_{ij} - \samplemean{z}{j}}$ |
+| Layer mean in [layer normalization](https://morrison-lab.github.io/dds/chapters/normalization.html#def-layer-norm) | $\samplemean{z}{i} = \avgto{j}{D} z_{ij}$ |
+| Layer variance in layer normalization | $\ss_i = \avgto{j}{D} \sqf{z_{ij} - \samplemean{z}{i}}$ |
+| Normalized value with either pair | $\g_j \frac{z_{ij} - \smean{z}}{\sqrt{\ss + \smallconst}} + \b_j$ |
+| [Residual connection](https://morrison-lab.github.io/dds/chapters/training-deep-networks.html#def-residual-connection) | $\vx + F(\vx)$ |
+
+: Regularization and normalization, with dropout rate $p$, example $i$, unit $j$. {#tbl-note-normalization tbl-colwidths="[42,58]"}

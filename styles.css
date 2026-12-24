@@ -359,3 +359,18 @@ pre.sourceCode:not(.number-lines) > code > span::before {
 :is(h1, h2, h3, h4, h5, h6, div, section, figure, table, span)[id] {
   scroll-margin-top: 30vh;
 }
+
+/* When a callout's title bar holds a link, qwx's a11y.js makes the arrow the
+   button, and moves `aria-expanded` and `data-bs-toggle` from the bar to it.
+   Quarto's own rules look for them on the bar, so a folded callout showed the
+   same arrow as an open one. These repeat Quarto's rules for the new place. */
+.callout.callout-style-default > .callout-header:has(> .callout-btn-toggle[aria-expanded]) {
+  padding-top: 0;
+  margin-bottom: 0;
+  align-items: center;
+  cursor: pointer;
+}
+
+.callout.callout-style-default > .callout-header > .callout-btn-toggle[aria-expanded="false"] .callout-toggle::before {
+  transform: rotate(-90deg);
+}
