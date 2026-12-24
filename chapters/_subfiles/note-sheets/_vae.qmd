@@ -1,0 +1,12 @@
+<!-- check-literal-math-letters: ignore-file -->
+<!-- The sheet lists the notation of the notes and exams, letters included. -->
+<!-- Each \rule is an invisible strut: it keeps an under-tilde off the row below in the PDF. -->
+
+| | |
+| --- | --- |
+| [Draw of the code](https://morrison-lab.github.io/dds/chapters/generative-models.html#def-reparameterization) | $\vz = \vm + \vs \odot \vnoise \rule[-6.5pt]{0pt}{0pt}$ |
+| Distribution of the noise | $\vnoise \sim \dNf{\vzero, \idmat}$ |
+| [KL divergence](https://morrison-lab.github.io/dds/chapters/generative-models.html#thm-kl-normal) of one entry | $\kldivf{\dNf{\m, \ss}}{\dNf{0, 1}} = \frac{1}{2} \paren{\m\sq + \ss - 1 - \logf{\ss}}$ |
+| [Loss](https://morrison-lab.github.io/dds/chapters/generative-models.html#def-vae) for one input | $\text{reconstruction loss} + \sumto{j}{k} \kldivf{\dNf{\m_j, \ss_j}}{\dNf{0, 1}}$ |
+
+: Variational autoencoders, with a code of length $k$. {#tbl-note-vae tbl-colwidths="[42,58]"}

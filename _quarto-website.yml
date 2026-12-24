@@ -51,6 +51,8 @@ website:
         href: index.qmd
       - text: "Syllabus"
         href: chapters/syllabus.qmd
+      - text: "Software Setup"
+        href: chapters/software-setup.qmd
       - text: "Calendar"
         href: chapters/calendar.qmd
       - text: "Prerequisite Self-Test"
@@ -79,6 +81,7 @@ website:
       - text: "Home"
         href: index.qmd
       - chapters/syllabus.qmd
+      - chapters/software-setup.qmd
       - chapters/calendar.qmd
       - chapters/prerequisite-self-test.qmd
 

@@ -1,0 +1,14 @@
+<!-- check-literal-math-letters: ignore-file -->
+<!-- The sheet lists the notation of the notes and exams, letters included. -->
+<!-- Each \rule is an invisible strut: it keeps an under-tilde off the row below in the PDF. -->
+
+| | |
+| --- | --- |
+| Chain rule | $\derivf{\loss}{x} = \derivf{\loss}{u} \, \derivf{u}{x}$ |
+| Gradient at the pre-activation | $\gradwrt{\vz} \loss = \actfn'(\vz) \odot \gradwrt{\vhidval} \loss \rule[-7pt]{0pt}{0pt}$ |
+| Gradient for the weights | $\gradwrt{\matr{W}} \loss = \oprod{\paren{\gradwrt{\vz} \loss}}{\vx} \rule[-7pt]{0pt}{0pt}$ |
+| Gradient for the biases | $\gradwrt{\vecf{b}} \loss = \gradwrt{\vz} \loss \rule[-7pt]{0pt}{0pt}$ |
+| Gradient at the layer's input | $\gradwrt{\vx} \loss = \tp{\matr{W}} \, \gradwrt{\vz} \loss \rule[-7pt]{0pt}{0pt}$ |
+| [Softmax with cross-entropy](https://morrison-lab.github.io/dds/chapters/backpropagation.html#thm-ce-logit-grad) | $\derivf{\loss}{s_k} = p_k - \indicp{k = \outvar}$ |
+
+: Backpropagation. {#tbl-note-backpropagation tbl-colwidths="[42,58]"}

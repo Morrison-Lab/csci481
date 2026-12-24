@@ -1,0 +1,22 @@
+<!-- check-literal-math-letters: ignore-file -->
+<!-- The sheet lists the notation of the notes and exams, letters included. -->
+<!-- Each \rule is an invisible strut: it keeps an under-tilde off the row below in the PDF. -->
+
+| | |
+| --- | --- |
+| Sigmoid (expit) function | $\sigmoidf{a} = \frac{1}{1 + \e{-a}}$ |
+| Hyperbolic tangent | $\tanhf{a} = \frac{\e{a} - \e{-a}}{\e{a} + \e{-a}}$ |
+| [Recurrent layer](https://morrison-lab.github.io/lds/chapters/cnn-rnn.html#def-recurrent-layer) <!-- check-macro-expansions: allow --> | $\vhidval_t = \tanhf{\matr{W}_x \vx_t + \hidwt \vhidval_{t - 1} + \vecf{b}}$ |
+| Map for each gate or candidate | $\va_t = \matr{W} \vx_t + \matr{U} \vhidval_{t - 1} + \vecf{b} + \vecf{c}$ |
+| [LSTM](https://morrison-lab.github.io/lds/chapters/cnn-rnn.html#def-lstm) forget gate | $\vforgetgate_t = \sigmoidf{\va_t} \rule[-6.5pt]{0pt}{0pt}$ |
+| LSTM input gate | $\vinputgate_t = \sigmoidf{\va_t}$ |
+| LSTM output gate | $\voutputgate_t = \sigmoidf{\va_t}$ |
+| LSTM candidate | $\vcandval_t = \tanhf{\va_t}$ |
+| LSTM cell state | $\vcellval_t = \vforgetgate_t \odot \vcellval_{t - 1} + \vinputgate_t \odot \vcandval_t$ |
+| LSTM hidden state | $\vhidval_t = \voutputgate_t \odot \tanhf{\vcellval_t}$ |
+| [GRU](https://morrison-lab.github.io/dds/chapters/rnns.html#def-gru) update gate | $\vupdategate_t = \sigmoidf{\va_t}$ |
+| GRU reset gate | $\vresetgate_t = \sigmoidf{\va_t}$ |
+| GRU candidate | $\vcandval_t = \tanhf{\matr{W} \vx_t + \vecf{b} + \vresetgate_t \odot \paren{\matr{U} \vhidval_{t - 1} + \vecf{c}}}$ |
+| GRU hidden state | $\vhidval_t = \vupdategate_t \odot \vhidval_{t - 1} + \devof{1}{\vupdategate_t} \odot \vcandval_t$ |
+
+: Recurrent networks. {#tbl-note-recurrent tbl-colwidths="[42,58]"}
