@@ -69,7 +69,7 @@ days:
   - date: 2027-04-02
     kind: lab
     topics: [software setup questions, "[tensors][pt]"]
-    notes: ["Prepare for Monday's quiz with the [prerequisite self-test][self]"]
+    notes: ["Prepare for the April 5 quiz with the [prerequisite self-test][self]"]
   # Week 2
   # The quiz leaves 35 minutes on April 5, for the rest of the tensors page.
   # If time runs short, leave the data for the soft rule as reading (dds#142).
