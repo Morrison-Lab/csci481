@@ -16,6 +16,7 @@ Each table of the note sheets is one file in `chapters/_subfiles/note-sheets/`, 
 so check a changed table against all of dlg's exams before merging it.
 The repository was made from the `Morrison-Lab/qwt` template on 2026-12-19, so the layout below is qwt's.
 `filters/rule-table-rows.lua` (PDF only, copied from dds) rules the rows of the calendar's `.ruled-rows` table.
+`filters/link-pages-to-site.lua` (PDF only) points a handout's links to other pages and files at the published site.
 
 Authoritative style guides:
 
