@@ -62,7 +62,7 @@ days:
   - date: 2027-04-02
     kind: lab
     homework: [1]
-    notes: ["Prepare for Monday's quiz with the [prerequisite self-test][self]"]
+    notes: ["Prepare for the April 5 quiz with the [prerequisite self-test][self]"]
   # Week 2
   - date: 2027-04-05
     kind: lecture

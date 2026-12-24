@@ -37,12 +37,12 @@ and nobody sees your answers.
 A prerequisites quiz on the same background takes the first 15 minutes of class on Monday, April 5, 2027.
 You take the quiz on paper, without notes or a calculator,
 and it does not count toward your grade.
-Work this self-test before then,
+Work this self-test before April 5,
 and use the weekend to review what you missed.
 The quiz also covers two topics that this self-test leaves out:
 
-- [softmax and its cross-entropy loss](https://morrison-lab.github.io/lds/chapters/multiclass-logistic-regression.html#sec-multiclass)
-- [overfitting](https://morrison-lab.github.io/lds/chapters/bias-variance.html#def-overfitting)
+- [softmax and its cross-entropy loss](@lds:sec-multiclass)
+- [overfitting](@lds:def-overfitting)
 
 ::: {.content-visible when-format="html"}
 Work each exercise on paper,
