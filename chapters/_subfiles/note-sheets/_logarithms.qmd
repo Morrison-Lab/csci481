@@ -1,0 +1,12 @@
+<!-- check-literal-math-letters: ignore-file -->
+<!-- The sheet lists the notation of the notes and exams, letters included. -->
+
+| | |
+| --- | --- |
+| Log of an exponential | $\logf{\e{s}} = s$ |
+| Log of a product | $\logf{a b} = \logf{a} + \logf{b}$ |
+| Log of a quotient | $\logf{a / b} = \logf{a} - \logf{b}$ |
+| Log of a power | $\logf{a^k} = k \logf{a}$ |
+| Exponential of a negative | $\e{-s} = 1 / \e{s}$ |
+
+: Logarithms (natural) and exponentials, for $a, b > 0$. {#tbl-note-logarithms tbl-colwidths="[42,58]"}

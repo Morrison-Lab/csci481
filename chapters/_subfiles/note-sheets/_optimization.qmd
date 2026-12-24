@@ -1,0 +1,23 @@
+<!-- check-literal-math-letters: ignore-file -->
+<!-- The sheet lists the notation of the notes and exams, letters included. -->
+<!-- Each \rule is an invisible strut: it keeps an under-tilde off the row below in the PDF. -->
+
+| | |
+| --- | --- |
+| Minibatch gradient | $\vg_t = \avgto{i}{B} \gradwrt{\vparam} \loss_i \rule[-6.5pt]{0pt}{0pt}$ |
+| Gradient descent | $\vparam_t = \vparam_{t - 1} - \learnrate \vg_t$ |
+| Momentum's velocity | $\vv_t = \b \vv_{t - 1} + \vg_t$ |
+| Momentum's step | $\vparam_t = \vparam_{t - 1} - \learnrate \vv_t$ |
+| [Weight decay](https://morrison-lab.github.io/lds/chapters/regularization.html#def-weight-decay) | $\vparam_t = (1 - \learnrate \regpar) \vparam_{t - 1} - \learnrate \vg_t \rule[-6.5pt]{0pt}{0pt}$ |
+| Adam's average gradient | $\vecf{m}_t = \b_1 \vecf{m}_{t - 1} + (1 - \b_1) \vg_t \rule[-6.5pt]{0pt}{0pt}$ |
+| Adam's average squared gradient | $\vecf{u}_t = \b_2 \vecf{u}_{t - 1} + (1 - \b_2) \vg_t\sq$ |
+| Correction of the average gradient | $\est{\vecf{m}}_t = \vecf{m}_t / (1 - \b_1^t)$ |
+| Correction of the average squared gradient | $\est{\vecf{u}}_t = \vecf{u}_t / (1 - \b_2^t)$ |
+| Adam's step | $\vparam_t = \vparam_{t - 1} - \learnrate \, \est{\vecf{m}}_t / \paren{\sqrt{\est{\vecf{u}}_t} + \smallconst}$ |
+| [Linear warmup](https://morrison-lab.github.io/dds/chapters/optimization.html#def-warmup) | $\learnrate_t = \learnrate (t + 1) / T_w \quad (t < T_w)$ |
+| Cosine decay | $\learnrate_t = \frac{\learnrate}{2} \paren{1 + \cosf{\pi \, \frac{t - T_w}{T - T_w}}} \quad (t \in [T_w, T))$ |
+| [Gradient clipping](https://morrison-lab.github.io/dds/chapters/training-deep-networks.html#def-gradient-clipping) | $\minf{1, \clipthresh / \norm{\vg}} \, \vg \rule[-6.5pt]{0pt}{0pt}$ |
+| [He initialization](https://morrison-lab.github.io/dds/chapters/training-deep-networks.html#def-he-initialization) | $\Var{w} = 2 / n_{\text{in}}$ |
+| [Glorot initialization](https://morrison-lab.github.io/dds/chapters/training-deep-networks.html#def-glorot-initialization) | $\Var{w} = 2 / (n_{\text{in}} + n_{\text{out}})$ |
+
+: Optimization, with $T_w$ warmup updates out of $T$. {#tbl-note-optimization tbl-colwidths="[42,58]"}

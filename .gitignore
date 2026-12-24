@@ -54,6 +54,7 @@ MANIFEST
 
 # TeX (LaTeX intermediate files)
 *.tex
+!assets/note-sheet-header.tex
 *.aux
 *.log
 *.toc
