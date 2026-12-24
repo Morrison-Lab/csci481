@@ -6,7 +6,7 @@
 -- because students get the PDF without the file.
 -- So this filter rewrites each relative link
 -- as the full address of its page or file under `handout-site-url`,
--- which _quarto-website.yml sets to the website's `site-url`.
+-- which _quarto.yml sets to the website's address.
 -- Other links (https:, mailto:, and #anchors on the same page) stay as written.
 --
 -- Listed for the `pdf` format only, in _quarto.yml,
@@ -46,15 +46,17 @@ local function link_to_site(el)
   if target:match('^%a[%w+.-]*:') or target:match('^//') then
     return nil
   end
-  local path, anchor = target:match('^([^#]+)(.*)$')
+  local path, suffix = target:match('^([^?#]+)(.*)$')
   if not path then
     return nil
   end
   if not site_url then
     error('link-pages-to-site.lua: handout-site-url is not set, for ' .. el.target)
   end
-  local page = join(page_dir(), path):gsub('%.qmd$', '.html')
-  el.target = site_url .. page .. anchor
+  -- A path that starts with "/" is relative to the project root.
+  local dir = path:match('^/') and '' or page_dir()
+  local page = join(dir, path):gsub('%.qmd$', '.html')
+  el.target = site_url .. page .. suffix
   return el
 end
 

@@ -37,6 +37,13 @@ filters:
   - revealjs-level1-slide-breaks.lua
   - revealjs-html-links.lua
 
+# filters/link-pages-to-site.lua points each PDF handout's links to other pages
+# and files at this address. Keep it the same as `website: site-url:` in
+# _quarto-website.yml: Quarto passes no `website:` setting to filters. Don't
+# share the value through a YAML anchor there, because the qwx extension's
+# cross-page-refs.lua reads that line as plain text.
+handout-site-url: https://morrison-lab.github.io/csci481/
+
 format:
   pdf:
     filters:
