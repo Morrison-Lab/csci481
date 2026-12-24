@@ -22,6 +22,6 @@ The derivative is the [predicted probability](https://morrison-lab.github.io/sds
 so it is small when the [prediction](https://morrison-lab.github.io/lds/chapters/course-overview.html#def-prediction) is close to the label.
 Count the exercise as correct if each step follows from the one before.
 
-To review, read [the gradient](https://morrison-lab.github.io/lds/chapters/logistic-regression-fitting.html#the-gradient) of the [logistic regression](https://morrison-lab.github.io/lds/chapters/logistic-regression.html#def-logistic-regression) [loss](https://morrison-lab.github.io/sds/model-validation.html#def-observation-loss) in lds.
+To review, read [the gradient](https://morrison-lab.github.io/lds/chapters/logistic-regression-cross-entropy-gradient.html#the-gradient) of the [logistic regression](https://morrison-lab.github.io/lds/chapters/logistic-regression.html#def-logistic-regression) [loss](https://morrison-lab.github.io/sds/model-validation.html#def-observation-loss) in lds.
 
 :::
