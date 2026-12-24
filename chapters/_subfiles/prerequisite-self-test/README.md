@@ -7,7 +7,7 @@ The page follows the prerequisite self-test of
 [CSCI 201](https://morrison-lab.github.io/csci201/chapters/prerequisite-self-test.html).
 
 The self-test is ungraded, so its answers are public.
-Keep its items different from the week-1 prerequisites quiz and from every graded item,
+Keep its items different from the prerequisites quiz and from every graded item,
 which cover some of the same topics,
 so that publishing these answers gives none of them away.
 

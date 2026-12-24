@@ -45,6 +45,7 @@ links:
   app: https://morrison-lab.github.io/dds/chapters/applications.html
   eth: https://morrison-lab.github.io/dds/chapters/ethics.html
   lds: https://morrison-lab.github.io/lds/
+  self: prerequisite-self-test.qmd
   finals: https://registrar.wwu.edu/calendars/finals
 days:
   # Week 1
@@ -61,11 +62,12 @@ days:
   - date: 2027-04-02
     kind: lab
     homework: [1]
-    notes: ["Prerequisites quiz (ungraded, first 15 minutes)"]
+    notes: ["Prepare for Monday's quiz with the [prerequisite self-test][self]"]
   # Week 2
   - date: 2027-04-05
     kind: lecture
     topics: ["[Tensors and automatic differentiation][pt]"]
+    notes: ["Prerequisites quiz (ungraded, first 15 minutes)"]
   - date: 2027-04-06
     kind: lecture
     topics: ["[Feedforward networks][ff]: layers and activations"]
