@@ -16,7 +16,7 @@ Check the background that CSCI 481 and CSCI 581 assume
 
 Published
 
-Last modified: 2026-12-23 16:05:12 (PST)
+Last modified: 2026-12-23 16:18:46 (PST)
 
 This self-test checks the background that the course assumes from its first week: the [machine learning](https://morrison-lab.github.io/lds/chapters/course-overview.html#def-machine-learning), and the math and programming behind it, from DATA 371 or DATA 471 for CSCI 481, and from DATA 571 for CSCI 581. The WWU catalog lists these courses as the prerequisites for [CSCI 481](https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202720&subj_code_in=CSCI&crse_numb_in=481) and [CSCI 581](https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202720&subj_code_in=CSCI&crse_numb_in=581). It is not graded, and nobody sees your answers.
 
@@ -453,7 +453,7 @@ These exercises are expected of CSCI 581 students. CSCI 481 students may try the
 >
 > The derivative is the [predicted probability](https://morrison-lab.github.io/sds/classification.html#def-predicted-probability) minus the [label](https://morrison-lab.github.io/lds/chapters/anatomy.html#def-output-variable), so it is small when the [prediction](https://morrison-lab.github.io/lds/chapters/course-overview.html#def-prediction) is close to the label. Count the exercise as correct if each step follows from the one before.
 >
-> To review, read [the gradient](https://morrison-lab.github.io/lds/chapters/logistic-regression-fitting.html#the-gradient) of the [logistic regression](https://morrison-lab.github.io/lds/chapters/logistic-regression.html#def-logistic-regression) [loss](https://morrison-lab.github.io/sds/model-validation.html#def-observation-loss) in lds.
+> To review, read [the gradient](https://morrison-lab.github.io/lds/chapters/logistic-regression-cross-entropy-gradient.html#the-gradient) of the [logistic regression](https://morrison-lab.github.io/lds/chapters/logistic-regression.html#def-logistic-regression) [loss](https://morrison-lab.github.io/sds/model-validation.html#def-observation-loss) in lds.
 
 # Scoring guide
 
@@ -467,7 +467,7 @@ Each part of the self-test has a row here, with its exercises and where to revie
 | [Probability](https://morrison-lab.github.io/pds/probability-basics.html#def-probability) | 8 to 11 | [Probability foundations](https://morrison-lab.github.io/lds/chapters/probability.html#sec-probability-foundations), [expectation and variance](https://morrison-lab.github.io/lds/chapters/probability.html#sec-expectation-variance), [maximum likelihood](https://morrison-lab.github.io/lds/chapters/logistic-regression-fitting.html#fitting-the-model-by-maximum-likelihood) |
 | [Supervised learning](https://morrison-lab.github.io/lds/chapters/anatomy.html#def-supervised) | 12 and 13 | [Mean squared error](https://morrison-lab.github.io/lds/chapters/anatomy.html#def-mse), [one-hot encoding](https://morrison-lab.github.io/lds/chapters/learning-problems.html#def-one-hot-encoding) |
 | Python and NumPy | 14 to 16 | [Indexing, slicing, and masks](https://morrison-lab.github.io/lds/chapters/programming-primer.html#indexing-slicing-and-masks), [broadcasting](https://morrison-lab.github.io/lds/chapters/programming-primer.html#matrices-broadcasting-and-summaries) |
-| Graduate part | 17 to 19 | [Deriving the gradient](https://morrison-lab.github.io/lds/chapters/backpropagation.html#deriving-the-gradient), [maximum likelihood](https://morrison-lab.github.io/lds/chapters/logistic-regression-fitting.html#fitting-the-model-by-maximum-likelihood), [the logistic regression gradient](https://morrison-lab.github.io/lds/chapters/logistic-regression-fitting.html#the-gradient) |
+| Graduate part | 17 to 19 | [Deriving the gradient](https://morrison-lab.github.io/lds/chapters/backpropagation.html#deriving-the-gradient), [maximum likelihood](https://morrison-lab.github.io/lds/chapters/logistic-regression-fitting.html#fitting-the-model-by-maximum-likelihood), [the logistic regression gradient](https://morrison-lab.github.io/lds/chapters/logistic-regression-cross-entropy-gradient.html#the-gradient) |
 
 If you are unsure whether you are ready for the course, the exercises you missed matter more than the total: a miss in calculus (exercises 4 to 6) or in gradient descent (exercise 7) is the one to fix first, because [training](https://morrison-lab.github.io/lds/chapters/anatomy.html#def-training) a [network](https://morrison-lab.github.io/lds/chapters/neural-nets.html#def-neural-network) is gradient descent on a [loss](https://morrison-lab.github.io/sds/model-validation.html#def-observation-loss) whose gradient the chain rule computes.
 
