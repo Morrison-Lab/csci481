@@ -48,9 +48,6 @@ format:
       # Listed by path: see tools/install-extensions.py.
       - _extensions/coatless-quarto/custom-callout/customcallout.lua
       - _extensions/coatless-quarto/custom-callout/fa.lua
-      # Links to other pages and files go to the published site.
-      # Runs before rule-table-rows.lua, which turns tables into raw LaTeX.
-      - filters/link-pages-to-site.lua
       # Tables in a .ruled-rows div (the calendar) get a rule between rows.
       - filters/rule-table-rows.lua
     include-in-header:

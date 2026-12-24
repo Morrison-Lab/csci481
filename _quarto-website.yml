@@ -24,7 +24,7 @@ project:
 
 website:
   title: "CSCI 481/581 Course Logistics"
-  site-url: &site-url https://morrison-lab.github.io/csci481/
+  site-url: https://morrison-lab.github.io/csci481/
   description: "Syllabus and calendar for CSCI 481/581, Deep Learning, at Western Washington University"
   # https://quarto.org/docs/websites/website-llms.html --- use `llms-txt:`, not `llms:` (schema error)
   llms-txt: true
@@ -84,11 +84,6 @@ website:
       - chapters/software-setup.qmd
       - chapters/calendar.qmd
       - chapters/prerequisite-self-test.qmd
-
-# filters/link-pages-to-site.lua points each PDF handout's links to other pages
-# and files at this address, the website's own site-url.
-# (The value is set again here because Quarto passes `website:` to no filter.)
-handout-site-url: *site-url
 
 callouty-theorem:
   thm:
