@@ -10,7 +10,7 @@ calendar_table <- function(calendar) {
   border <- paste0("+", paste(dashes, collapse = "+"), "+")
   colons <- paste0(":", strrep("=", widths - 1))
   header_border <- paste0("+", paste(colons, collapse = "+"), "+")
-  header <- calendar_grid_row(c(list(""), as.list(columns)), widths)
+  header <- calendar_grid_row(c(list("Week"), as.list(columns)), widths)
 
   dates <- calendar_day_dates(calendar)
   first <- as.Date(calendar$quarter$start)
