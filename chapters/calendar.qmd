@@ -61,9 +61,9 @@ Class meets on `r class_days`, `r calendar$class$time`, in `r calendar$class$roo
 `r no_class`
 
 Mondays, Tuesdays, and Wednesdays are lectures from the [lecture notes](https://morrison-lab.github.io/dds/).
-Exam days, the Wednesday review for Midterm 3, and Memorial Day are the exceptions.
+Midterms, their review sessions, and Memorial Day are the exceptions.
 Fridays are lab sessions, for working on the homework in class,
-except on the three Fridays that hold a midterm or its review.
+except on a Friday that holds a midterm or its review.
 
 Homework is due at `r calendar$homework_due_time` on its due date, always a Friday.
 Each self-grade is due one week after that homework's solutions are posted.
