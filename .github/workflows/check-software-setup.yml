@@ -1,0 +1,77 @@
+# Runs the commands of chapters/software-setup.qmd on the three systems it
+# covers, so students are never handed steps that no longer install.
+# Keep the commands here the same as the page's. The monthly run catches a
+# package that stops installing while the page stays unchanged.
+name: Check software setup
+
+on:
+  pull_request:
+    paths:
+      - 'chapters/setup/**'
+      - 'chapters/software-setup.qmd'
+      - '.github/workflows/check-software-setup.yml'
+  schedule:
+    - cron: '0 15 1 * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  setup:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest, windows-latest]
+        python: ['3.12', '3.13', '3.14']
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 30
+    defaults:
+      run:
+        working-directory: chapters/setup
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0  # v7.1.0
+        with:
+          python-version: ${{ matrix.python }}
+
+      - name: Windows steps
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $PSNativeCommandUseErrorActionPreference = $true
+          python --version
+          python -m venv .venv
+          .venv\Scripts\Activate.ps1
+          python -m pip install -r requirements.txt
+          python check_setup.py
+
+      - name: macOS steps
+        if: runner.os == 'macOS'
+        run: |
+          python3 --version
+          python3 -m venv .venv
+          source .venv/bin/activate
+          python -m pip install -r requirements.txt
+          python check_setup.py
+
+      - name: Linux steps
+        if: runner.os == 'Linux'
+        # Named so that pipefail is on, and tee cannot hide a failed check.
+        shell: bash
+        run: |
+          python3 --version
+          python3 -m venv .venv
+          source .venv/bin/activate
+          python -m pip install -r requirements.txt --extra-index-url https://download.pytorch.org/whl/cpu
+          python check_setup.py | tee check.log
+          # The page says this command gets PyTorch without GPU support.
+          grep -F '+cpu' check.log
