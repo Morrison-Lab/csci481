@@ -6,7 +6,7 @@ Spring 2027
 
 Published
 
-Last modified: 2026-12-24 20:41:55 (PST)
+Last modified: 2026-12-24 20:47:38 (PST)
 
 Lecture topics and dates on this calendar may change.
 
@@ -21,8 +21,8 @@ Homework is due at 11:59 pm on its due date, always a Friday. Each self-grade is
 The three midterms are in class:
 
 - Midterm 1, Monday, April 26: weeks 1 to 4, from the course overview through normalization and residual connections.
-- Midterm 2, Monday, May 17: convolutional networks, sequence models, language modeling, attention, and Transformers’ self-attention and positional encoding.
-- Midterm 3, Friday, May 28: the lectures from Transformer pretraining through diffusion models.
+- Midterm 2, Monday, May 17: convolutional networks, sequence models, language modeling, attention, and Transformers’ self-attention, positional encoding, and causal masks.
+- Midterm 3, Friday, May 28: the lectures from multi-head attention through diffusion models.
 
 Each midterm covers the lectures since the one before it, and has an in-class review session on the last class day before the exam.
 
