@@ -2,22 +2,42 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://morrison-lab.github.io/csci481/index.html</loc>
-    <lastmod>2026-12-22T18:27:09.375Z</lastmod>
+    <lastmod>2026-12-25T01:57:26.662Z</lastmod>
   </url>
   <url>
-    <loc>https://morrison-lab.github.io/csci481/chapters/prerequisite-self-test.html</loc>
-    <lastmod>2026-12-22T18:27:09.374Z</lastmod>
+    <loc>https://morrison-lab.github.io/csci481/chapters/software-setup.html</loc>
+    <lastmod>2026-12-25T01:57:26.662Z</lastmod>
+  </url>
+  <url>
+    <loc>https://morrison-lab.github.io/csci481/chapters/midterm3-note-sheet.html</loc>
+    <lastmod>2026-12-25T01:57:26.661Z</lastmod>
+  </url>
+  <url>
+    <loc>https://morrison-lab.github.io/csci481/chapters/midterm1-note-sheet.html</loc>
+    <lastmod>2026-12-25T01:57:26.661Z</lastmod>
   </url>
   <url>
     <loc>https://morrison-lab.github.io/csci481/chapters/calendar.html</loc>
-    <lastmod>2026-12-22T18:27:09.374Z</lastmod>
+    <lastmod>2026-12-25T01:57:26.661Z</lastmod>
+  </url>
+  <url>
+    <loc>https://morrison-lab.github.io/csci481/chapters/final-note-sheet.html</loc>
+    <lastmod>2026-12-25T01:57:26.661Z</lastmod>
+  </url>
+  <url>
+    <loc>https://morrison-lab.github.io/csci481/chapters/midterm2-note-sheet.html</loc>
+    <lastmod>2026-12-25T01:57:26.661Z</lastmod>
+  </url>
+  <url>
+    <loc>https://morrison-lab.github.io/csci481/chapters/prerequisite-self-test.html</loc>
+    <lastmod>2026-12-25T01:57:26.661Z</lastmod>
   </url>
   <url>
     <loc>https://morrison-lab.github.io/csci481/chapters/syllabus-slides.html</loc>
-    <lastmod>2026-12-22T18:27:09.374Z</lastmod>
+    <lastmod>2026-12-25T01:57:26.662Z</lastmod>
   </url>
   <url>
     <loc>https://morrison-lab.github.io/csci481/chapters/syllabus.html</loc>
-    <lastmod>2026-12-22T18:27:09.374Z</lastmod>
+    <lastmod>2026-12-25T01:57:26.662Z</lastmod>
   </url>
 </urlset>

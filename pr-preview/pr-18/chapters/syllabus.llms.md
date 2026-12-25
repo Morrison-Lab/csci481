@@ -6,7 +6,7 @@ Spring 2027
 
 Published
 
-Last modified: 2026-12-22 10:27:09 (PST)
+Last modified: 2026-12-24 17:57:26 (PST)
 
 > **NOTE:**
 >
@@ -43,10 +43,10 @@ TBD, in my office (CF 463) unless otherwise noted
 &nbsp;
 
 Prerequisites  
-[DATA 371](https://morrison-lab.github.io/swc/course/DATA-371.html) or [DATA 471](https://morrison-lab.github.io/swc/course/DATA-471.html) (Machine Learning). The machine learning these notes assume is covered in [*Machine Learning for Data Science* (lds)](https://morrison-lab.github.io/lds/), and the mathematics, probability, and statistics behind it in [*Math for Data Science* (mds)](https://morrison-lab.github.io/mds/), [*Probability for Data Science* (pds)](https://morrison-lab.github.io/pds/), and [*Statistics for Data Science* (sds)](https://morrison-lab.github.io/sds/).
+For CSCI 481, [DATA 371](https://morrison-lab.github.io/swc/course/DATA-371.html) or [DATA 471](https://morrison-lab.github.io/swc/course/DATA-471.html) (Machine Learning). For CSCI 581, [DATA 571](https://morrison-lab.github.io/swc/course/DATA-571.html) (Machine Learning). The machine learning these notes assume is covered in [*Machine Learning for Data Science* (lds)](https://morrison-lab.github.io/lds/), and the mathematics, probability, and statistics behind it in [*Math for Data Science* (mds)](https://morrison-lab.github.io/mds/), [*Probability for Data Science* (pds)](https://morrison-lab.github.io/pds/), and [*Statistics for Data Science* (sds)](https://morrison-lab.github.io/sds/).
 
 CRNs (course reference numbers)  
-23277
+23277 for CSCI 481, and 23912 for CSCI 581
 
 # Contact Information
 
@@ -123,7 +123,7 @@ The health and safety of everyone in the class is a top priority. In short: if y
 
 # Software
 
-Homework is written in Python, using [PyTorch](https://pytorch.org/). You will install PyTorch in a Python virtual environment. Expect to implement core methods yourself, first with NumPy and then with PyTorch’s building blocks, before reaching for higher-level libraries.
+Homework is written in Python, using [PyTorch](https://pytorch.org/). The [software setup](../chapters/software-setup.llms.md) page explains how to install both. Finish it before the first lab session, on Friday, April 2. CF 420 has computers you can use, so bringing a laptop is optional. Expect to implement core methods yourself, first with NumPy and then with PyTorch’s building blocks, before reaching for higher-level libraries.
 
 # Student-Centered Teaching
 
@@ -183,7 +183,7 @@ All questions and objections to grading must be submitted in writing, as a priva
 The course has three in-class midterm exams, on the dates the course calendar lists. There is also an optional in-person final exam during finals week, at a time TBD. If a midterm’s date changes, I will announce the change at least two weeks before that exam is given.
 
 - I will provide a standardized note sheet for each exam.
-- Any calculator allowed for the SAT is allowed for the exams. Bring one with an exponential key and a natural-logarithm key.
+- Any scientific or graphing calculator allowed on the SAT is allowed for the exams.
 - Midterms 1, 2, and 3 are worth 10%, 30%, and 30% of the course grade.
 - I hold a review session before each exam.
 
@@ -191,10 +191,10 @@ The final exam is entirely optional. If your grade on the final is higher than t
 
 ## CSCI 581 Requirements
 
-CSCI 581 is the graduate section, so its students have two requirements that CSCI 481 students do not:
+CSCI 581 is the graduate section, so it asks more of its students in two places:
 
 - Each homework assignment has parts marked “CSCI 581 only”. CSCI 581 students must complete them, and those parts count toward the same 5% as the rest of the assignment. CSCI 481 students may try them for practice, but those parts do not count toward a CSCI 481 grade.
-- The graduate part of the [prerequisite self-test](../chapters/prerequisite-self-test.llms.md) is required of CSCI 581 students.
+- CSCI 581 students are expected to work the graduate part of the [prerequisite self-test](../chapters/prerequisite-self-test.llms.md) in the first week. Like the rest of the self-test, it is not graded or handed in.
 
 The course grade uses the same weights and letter-grade scale for both sections.
 
@@ -204,7 +204,16 @@ Please refer to the course calendar for the most up-to-date deadlines. I accept 
 
 # Submitting Your Work
 
-You will develop and store homework code in Git version control repositories. Specifically, we will use private GitHub repositories under a course GitHub organization (TBD). If you do not yet have a GitHub account, please create one. Be sure to push your final version before the assignment deadline: I will pull the current default branch of the repository at the due time. For an introduction to Git and GitHub, see the [Git and GitHub](https://morrison-lab.github.io/psc/chapters/github.html) chapter of the [*Principles of Scientific Computing* (psc)](https://morrison-lab.github.io/psc/) notes.
+Hand in each homework on Canvas, as these files:
+
+- one PDF with your answers, including the numbers and figures your code produced;
+- the code you wrote or changed, as Python files (`.py`) or Jupyter notebooks (`.ipynb`).
+
+Do not hand in data sets or trained models.
+
+You can hand in a homework more than once before its deadline. I will grade the last version, so include every file each time.
+
+I recommend that you keep your code under version control with Git while you work, but you do not hand in a repository. For an introduction, see the [Git and GitHub](https://morrison-lab.github.io/psc/chapters/github.html) chapter of the [*Principles of Scientific Computing* (psc)](https://morrison-lab.github.io/psc/) notes.
 
 # Program Guidelines
 
