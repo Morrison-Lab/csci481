@@ -7,8 +7,9 @@ calendar_cell <- function(day) {
   main <- switch(day$kind,
     lecture = unlist(day$topics),
     lab = {
-      homework <- paste("Homework", unlist(day$homework))
-      paste("Lab session:", calendar_series(homework))
+      homework <- paste("Homework", unlist(day$homework), recycle0 = TRUE)
+      activities <- c(homework, unlist(day$topics))
+      paste("Lab session:", calendar_series(activities))
     },
     review = paste0("**Midterm ", day$exam, " review**"),
     exam = paste0("**Midterm ", day$exam, "**"),

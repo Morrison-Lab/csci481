@@ -65,6 +65,8 @@ Midterms, their review sessions, and Memorial Day are the exceptions.
 Fridays are lab sessions, for working on the homework in class,
 except on a Friday that holds a midterm or its review.
 
+The first lab session is for software setup questions and the start of the tensors lecture, not homework.
+
 Homework is due at `r calendar$homework_due_time` on its due date, always a Friday.
 Each self-grade is due one week after that homework's solutions are posted.
 The self-grade dates below assume the solutions go up at the deadline.
