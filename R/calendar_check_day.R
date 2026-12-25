@@ -17,7 +17,7 @@ calendar_check_day <- function(day) {
   if (day$kind == "lab" && !any(activities %in% names(day))) {
     stop(day$date, " is missing: homework or topics")
   }
-  allowed <- c("date", "kind", "due", "notes", required, activities)
+  allowed <- c("date", "kind", "released", "due", "notes", required, activities)
   unknown <- setdiff(names(day), allowed)
   if (length(unknown) > 0) {
     stop(day$date, " has unknown fields: ", toString(unknown))

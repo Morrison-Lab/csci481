@@ -15,12 +15,13 @@ calendar_cell <- function(day) {
     exam = paste0("**Midterm ", day$exam, "**"),
     holiday = paste0("**No class: ", day$name, "**")
   )
+  released <- vapply(day$released, calendar_released_text, character(1))
   due <- vapply(day$due, calendar_due_text, character(1))
   notes <- vapply(
     day$notes,
     function(note) paste0("**", note, "**"),
     character(1)
   )
-  c(main, due, notes)
+  c(main, released, due, notes)
 }
 # nolint end

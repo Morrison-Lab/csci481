@@ -7,6 +7,8 @@ calendar_check <- function(calendar) {
   calendar_check_dates(calendar)
   lapply(calendar$days, calendar_check_day)
   calendar_check_due(calendar)
+  calendar_check_released(calendar)
+  calendar_check_labs(calendar)
   calendar_check_reviews(calendar)
   calendar_check_links(calendar)
   invisible(calendar)
