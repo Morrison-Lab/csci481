@@ -6,8 +6,10 @@
 # `days` holds one row per class day of the weeks before finals week:
 #   date:      YYYY-MM-DD
 #   kind:      lecture, lab, review, exam or holiday
-#   topics:    lecture only; one entry per paragraph, with links as [text][key]
+#   topics:    lecture; one entry per paragraph, with links as [text][key]
+#              lab; anything besides homework, listed after it
 #   homework:  lab only; the homework numbers worked on that day
+#              (a lab needs homework, topics, or both)
 #   exam:      review and exam only; the midterm number
 #   covers:    exam only; what the midterm covers
 #   name:      holiday only
@@ -49,6 +51,12 @@ links:
   finals: https://registrar.wwu.edu/calendars/finals
 days:
   # Week 1
+  # If time runs short, leave these exercises as reading:
+  #   course overview: loading the digits, how many pairs, better than guessing,
+  #     how many learned features, and why 2012 (dds#155)
+  #   machine learning review: comparing three cutoffs (dds#138)
+  #   tensors: scaling each image, tensors and NumPy arrays, and devices (dds#142)
+  # The lab on April 2 takes the notes' Tensors section, about 40 minutes.
   - date: 2027-03-30
     kind: lecture
     topics:
@@ -58,15 +66,16 @@ days:
     kind: lecture
     topics:
       - "[Machine learning review][ml] (from [lds][lds])"
-      - "[Tensors][pt] (begun)"
   - date: 2027-04-02
     kind: lab
-    homework: [1]
+    topics: [software setup questions, "[tensors][pt]"]
     notes: ["Prepare for the April 5 quiz with the [prerequisite self-test][self]"]
   # Week 2
+  # The quiz leaves 35 minutes on April 5, for the rest of the tensors page.
+  # If time runs short, leave the data for the soft rule as reading (dds#142).
   - date: 2027-04-05
     kind: lecture
-    topics: ["[Tensors and automatic differentiation][pt]"]
+    topics: ["[Automatic differentiation and training a model][pt]"]
     notes: ["Prerequisites quiz (ungraded, first 15 minutes)"]
   - date: 2027-04-06
     kind: lecture
