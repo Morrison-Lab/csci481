@@ -325,7 +325,7 @@ The final exam can only improve your grade.
 CSCI 581 is the graduate section,
 so it asks more of its students in two places:
 
-- Homeworks 2 to 5 have parts marked "CSCI 581 only".
+- Homework 2 through Homework 5 have parts marked "CSCI 581 only".
   CSCI 581 students must complete them,
   and those parts count toward the same 5% as the rest of the assignment.
   CSCI 481 students may try them for practice,
