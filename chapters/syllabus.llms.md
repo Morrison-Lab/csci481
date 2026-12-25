@@ -6,7 +6,7 @@ Spring 2027
 
 Published
 
-Last modified: 2026-12-25 12:31:46 (PST)
+Last modified: 2026-12-25 12:35:51 (PST)
 
 > **NOTE:**
 >
@@ -180,7 +180,7 @@ All questions and objections to grading must be submitted in writing, as a priva
 
 ## Exams
 
-The course has three in-class midterm exams, on the dates the course calendar lists. There is also an optional in-person final exam during finals week, at a time TBD. If a midterm’s date changes, I will announce the change at least two weeks before that exam is given.
+The course has three in-class midterm exams, on the dates the course calendar lists. There is also an optional in-person final exam during finals week, at the day and time the course calendar lists. If a midterm’s date changes, I will announce the change at least two weeks before that exam is given.
 
 - I will provide a standardized note sheet for each exam.
 - Any scientific or graphing calculator allowed on the SAT is allowed for the exams.
@@ -193,7 +193,7 @@ The final exam is entirely optional. If your grade on the final is higher than t
 
 CSCI 581 is the graduate section, so it asks more of its students in two places:
 
-- Each homework assignment has parts marked “CSCI 581 only”. CSCI 581 students must complete them, and those parts count toward the same 5% as the rest of the assignment. CSCI 481 students may try them for practice, but those parts do not count toward a CSCI 481 grade.
+- Homework 2 through Homework 5 have parts marked “CSCI 581 only”. CSCI 581 students must complete them, and those parts count toward the same 5% as the rest of the assignment. CSCI 481 students may try them for practice, but those parts do not count toward a CSCI 481 grade.
 - CSCI 581 students are expected to work the graduate part of the [prerequisite self-test](../chapters/prerequisite-self-test.llms.md) in the first week. Like the rest of the self-test, it is not graded or handed in.
 
 The course grade uses the same weights and letter-grade scale for both sections.

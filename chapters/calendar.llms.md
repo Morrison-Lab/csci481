@@ -6,7 +6,7 @@ Spring 2027
 
 Published
 
-Last modified: 2026-12-25 12:31:46 (PST)
+Last modified: 2026-12-25 12:35:51 (PST)
 
 Lecture topics and dates on this calendar may change.
 
@@ -30,7 +30,7 @@ Each midterm covers the lectures since the one before it, and has an in-class re
 
 An ungraded practice exam, with its key, goes up on Canvas one week before each midterm. It covers the same lectures as the midterm, so some of its questions are on topics we reach in class after it goes up.
 
-The final exam is optional. Its day and time are still to be set (TBD): WWU’s [finals schedule](https://registrar.wwu.edu/calendars/finals) sets each exam’s slot from the class’s start time and meeting days. The final’s review session will be held during finals week, at a time TBD.
+The final exam is optional. It is on Wednesday, June 9, 8:00–10:00am. WWU’s [finals schedule](https://registrar.wwu.edu/calendars/finals) sets each exam’s slot from the class’s start time and meeting days. The final’s review session will be held during finals week, at a time TBD.
 
 [TABLE]
 
