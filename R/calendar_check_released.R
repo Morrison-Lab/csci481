@@ -4,20 +4,10 @@
 #' Stop unless each homework and practice exam is released once, in time
 #' @noRd
 calendar_check_released <- function(calendar) {
-  released <- lapply(calendar$days, `[[`, "released") |>
-    unlist(recursive = FALSE)
-  complete <- vapply(
-    released,
-    function(entry) setequal(names(entry), c("item", "number")),
-    logical(1)
-  )
-  if (!all(complete)) {
-    stop("every `released` entry needs `item` and `number`, and nothing else")
+  if (!is.null(calendar$finals$released)) {
+    stop("`finals` cannot hold `released`; the table would not show it")
   }
-  items <- vapply(released, `[[`, character(1), "item")
-  if (!all(items %in% c("homework", "practice exam"))) {
-    stop("every `released` item must be `homework` or `practice exam`")
-  }
+  calendar_check_entries(calendar, "released", c("homework", "practice exam"))
 
   homework <- calendar_item_dates(calendar, "released", "homework")
   homework_due <- calendar_item_dates(calendar, "due", "homework")

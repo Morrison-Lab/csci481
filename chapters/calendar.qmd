@@ -61,11 +61,11 @@ Class meets on `r class_days`, `r calendar$class$time`, in `r calendar$class$roo
 `r no_class`
 
 Mondays, Tuesdays, and Wednesdays are lectures from the [lecture notes](https://morrison-lab.github.io/dds/).
-Midterms, their review sessions, and Memorial Day are the exceptions.
+Midterms, their review sessions, Memorial Day, and week 10's lab session are the exceptions.
 Fridays are lab sessions, for working on the homework in class,
-except on a Friday that holds a midterm or its review.
-In week 10, the lab session is on Wednesday and Friday is a lecture,
-which leaves time to use what you learn in the lab before Homework 5 is due.
+except on a Friday that holds a midterm or its review, and in week 10.
+Week 10 has its lab session on Wednesday and a lecture on Friday,
+so that the lab comes two days before Homework 5 is due.
 
 The first lab session is for software setup questions and the start of the tensors lecture, not homework.
 
@@ -74,10 +74,10 @@ Homework is due at `r calendar$homework_due_time` on its due date, always a Frid
 Each self-grade is due one week after that homework's solutions are posted.
 The self-grade dates below assume the solutions go up at the deadline.
 
-Homework 5 is due in finals preparation week, the week before finals.
+Homework 5 and the Homework 4 self-grade are due in finals preparation week, the week before finals.
 [WWU's syllabus guidelines](https://teachinghandbook.wwu.edu/syllabus-considerations/syllabus-guidelines)
 bar new graded work due that week from being introduced after week 5,
-so take this calendar as your notice of Homework 5.
+so take this calendar as your notice of both.
 
 The three midterms are in class:
 

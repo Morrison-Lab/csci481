@@ -14,7 +14,7 @@ by [Douglas Ezra Morrison](https://d-morrison.github.io/).
 
 - The [syllabus](chapters/syllabus.qmd) gives the course policies and grading.
 - The [software setup](chapters/software-setup.qmd) page explains how to install Python and PyTorch before the first lab session.
-- The [calendar](chapters/calendar.qmd) lists each class day's topic, the homework due dates, and the exam dates.
+- The [calendar](chapters/calendar.qmd) lists each class day's topic, the homework release and due dates, and the exam dates.
 - The [prerequisite self-test](chapters/prerequisite-self-test.qmd) checks the background the course assumes.
 - The note sheets for [Midterm 1](chapters/midterm1-note-sheet.qmd), [Midterm 2](chapters/midterm2-note-sheet.qmd),
   [Midterm 3](chapters/midterm3-note-sheet.qmd), and the [final exam](chapters/final-note-sheet.qmd) are handed out with those exams.
