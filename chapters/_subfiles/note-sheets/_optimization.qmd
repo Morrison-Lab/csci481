@@ -17,7 +17,7 @@
 | [Linear warmup](https://morrison-lab.github.io/dds/chapters/optimization.html#def-warmup) | $\learnrate_t = \learnrate (t + 1) / T_w \quad (t < T_w)$ |
 | Cosine decay | $\learnrate_t = \frac{\learnrate}{2} \paren{1 + \cosf{\pi \, \frac{t - T_w}{T - T_w}}} \quad (t \in [T_w, T))$ |
 | [Gradient clipping](https://morrison-lab.github.io/dds/chapters/training-deep-networks.html#def-gradient-clipping) | $\minf{1, \clipthresh / \norm{\vg}} \, \vg \rule[-6.5pt]{0pt}{0pt}$ |
-| [He initialization](https://morrison-lab.github.io/dds/chapters/training-deep-networks.html#def-he-initialization) | $\Var{w} = 2 / n_{\text{in}}$ |
-| [Glorot initialization](https://morrison-lab.github.io/dds/chapters/training-deep-networks.html#def-glorot-initialization) | $\Var{w} = 2 / (n_{\text{in}} + n_{\text{out}})$ |
+| [He initialization](https://morrison-lab.github.io/dds/chapters/training-deep-networks.html#def-he-initialization) | $\Var{\nnwt} = 2 / n_{\text{in}}$ |
+| [Glorot initialization](https://morrison-lab.github.io/dds/chapters/training-deep-networks.html#def-glorot-initialization) | $\Var{\nnwt} = 2 / (n_{\text{in}} + n_{\text{out}})$ |
 
 : Optimization, with $T_w$ warmup updates out of $T$. {#tbl-note-optimization tbl-colwidths="[42,58]"}

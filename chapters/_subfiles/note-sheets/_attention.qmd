@@ -4,9 +4,9 @@
 
 | | |
 | --- | --- |
-| Queries <!-- check-macro-expansions: allow --> | $\matr{Q} = \matr{X} \matr{W}_Q$ |
-| Keys <!-- check-macro-expansions: allow --> | $\matr{K} = \matr{X} \matr{W}_K$ |
-| Values <!-- check-macro-expansions: allow --> | $\matr{V} = \matr{X} \matr{W}_V$ |
+| Queries <!-- check-macro-expansions: allow --> | $\matr{Q} = \matr{X} \mnnwt_Q$ |
+| Keys <!-- check-macro-expansions: allow --> | $\matr{K} = \matr{X} \mnnwt_K$ |
+| Values <!-- check-macro-expansions: allow --> | $\matr{V} = \matr{X} \mnnwt_V$ |
 | [Scaled dot-product attention](https://morrison-lab.github.io/dds/chapters/attention-transformers.html#def-attention) | $\attentionf{\matr{Q}, \matr{K}, \matr{V}} = \softmaxf{\frac{\matr{Q} \tp{\matr{K}}}{\sqrt{d_k}}} \matr{V}$ |
 | Score of one key | $s_j = \tprod{\vq}{\vecf{k}_j} / \sqrt{d_k} \rule[-6.5pt]{0pt}{0pt}$ |
 | One softmax entry | $\softmaxf{s_1, \dots, s_n}_k = \frac{\e{s_k}}{\sum_j \e{s_j}}$ |
