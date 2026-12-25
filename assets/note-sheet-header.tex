@@ -10,3 +10,7 @@
 \posttitle{\par\end{center}\vspace{-6em}}
 \usepackage{caption}
 \captionsetup[table]{font=bf,skip=0pt,position=top}
+% unicode-math's \mathbf prints nothing for Greek capitals, such as the bold
+% Omega of a weight matrix. \symbfup is the same upright bold and has them
+% (dds's tools/build_math_macros.py does the same).
+\AtBeginDocument{\let\mathbf\symbfup}
