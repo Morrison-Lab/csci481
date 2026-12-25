@@ -6,7 +6,7 @@ Spring 2027
 
 Published
 
-Last modified: 2026-12-24 22:08:39 (PST)
+Last modified: 2026-12-25 12:31:46 (PST)
 
 Lecture topics and dates on this calendar may change.
 
