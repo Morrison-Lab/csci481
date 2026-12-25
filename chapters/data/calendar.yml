@@ -14,7 +14,7 @@
 #   covers:    exam only; what the midterm covers
 #   name:      holiday only
 #   due:       what is due that day: {item: homework or self-grade, number: n}
-#   notes:     other things happening that day
+#   notes:     other things to do or happening that day; links as in topics
 quarter:
   start: 2027-03-30
   end: 2027-06-11
@@ -28,6 +28,7 @@ homework_due_time: "11:59 pm"
 timezone: America/Los_Angeles
 links:
   syl: syllabus.qmd
+  setup: software-setup.qmd
   co: https://morrison-lab.github.io/dds/chapters/course-overview.html
   ml: https://morrison-lab.github.io/dds/chapters/ml-review.html
   pt: https://morrison-lab.github.io/dds/chapters/pytorch-basics.html
@@ -62,6 +63,7 @@ days:
     topics:
       - "[Syllabus][syl]"
       - "[Course overview][co]"
+    notes: ["Finish the [software setup][setup] page before Friday's lab session"]
   - date: 2027-03-31
     kind: lecture
     topics:
