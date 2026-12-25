@@ -302,7 +302,8 @@ as a private Canvas message to both me and the grader (see the [Communication](#
 
 The course has three in-class midterm exams,
 on the dates the course calendar lists.
-There is also an optional in-person final exam during finals week, at a time TBD.
+There is also an optional in-person final exam during finals week,
+at the day and time the course calendar lists.
 If a midterm's date changes, I will announce the change
 at least two weeks before that exam is given.
 
