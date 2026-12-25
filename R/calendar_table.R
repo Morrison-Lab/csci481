@@ -52,7 +52,11 @@ calendar_table <- function(calendar) {
       "Day and time", if (finals$exam_time == "TBD") " " else ": ",
       finals$exam_time, ", per the [WWU finals schedule][finals]"
     ),
-    paste0("Review session: during finals week, time ", finals$review_time),
+    paste0(
+      "Review session: ",
+      if (finals$review_time == "TBD") "during finals week, time ",
+      finals$review_time
+    ),
     due
   )
   span <- sum(widths[-1]) + length(columns) - 1
