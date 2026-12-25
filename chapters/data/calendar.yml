@@ -154,7 +154,7 @@ days:
     topics: ["[Attention][ao]: encoder-decoder attention"]
   - date: 2027-05-12
     kind: lecture
-    topics: ["[Transformers][at]: self-attention, positional encoding"]
+    topics: ["[Transformers][at]: self-attention, positional encoding, causal masks"]
   - date: 2027-05-14
     kind: review
     exam: 2
@@ -166,10 +166,10 @@ days:
     exam: 2
     covers: >-
       convolutional networks, sequence models, language modeling, attention,
-      and Transformers' self-attention and positional encoding
+      and Transformers' self-attention, positional encoding, and causal masks
   - date: 2027-05-18
     kind: lecture
-    topics: ["[Transformers][at]: pretraining"]
+    topics: ["[Transformers][at]: multi-head attention, Transformer blocks, pretraining"]
   - date: 2027-05-19
     kind: lecture
     topics: ["[Generative models][gm]: autoencoders and variational autoencoders"]
@@ -191,7 +191,7 @@ days:
   - date: 2027-05-28
     kind: exam
     exam: 3
-    covers: the lectures from Transformer pretraining through diffusion models
+    covers: the lectures from multi-head attention through diffusion models
     due:
       - {item: homework, number: 4}
       - {item: self-grade, number: 3}
