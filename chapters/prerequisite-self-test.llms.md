@@ -16,9 +16,14 @@ Check the background that CSCI 481 and CSCI 581 assume
 
 Published
 
-Last modified: 2026-12-24 06:20:44 (PST)
+Last modified: 2026-12-24 16:34:26 (PST)
 
 This self-test checks the background that the course assumes from its first week: the [machine learning](https://morrison-lab.github.io/lds/chapters/course-overview.html#def-machine-learning), and the math and programming behind it, from DATA 371 or DATA 471 for CSCI 481, and from DATA 571 for CSCI 581. The WWU catalog lists these courses as the prerequisites for [CSCI 481](https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202720&subj_code_in=CSCI&crse_numb_in=481) and [CSCI 581](https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202720&subj_code_in=CSCI&crse_numb_in=581). It is not graded, and nobody sees your answers.
+
+A prerequisites quiz on the same background takes the first 15 minutes of class on Monday, April 5, 2027. You take the quiz on paper, without notes or a calculator, and it does not count toward your grade. Work this self-test before April 5, and use the weekend to review what you missed. The quiz also covers two topics that this self-test leaves out:
+
+- [softmax and its cross-entropy loss](https://morrison-lab.github.io/lds/chapters/multiclass-logistic-regression.html#sec-multiclass)
+- [overfitting](https://morrison-lab.github.io/lds/chapters/bias-variance.html#def-overfitting)
 
 Work each exercise on paper, without notes or a calculator, before you open its solution. To work on paper, download the [exercises as a PDF](prerequisite-self-test-exercises.pdf), which has no solutions.
 
