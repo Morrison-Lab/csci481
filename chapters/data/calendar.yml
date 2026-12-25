@@ -180,10 +180,10 @@ days:
       convolutional networks, sequence models, language modeling, attention,
       and Transformers' self-attention and positional encoding
   - date: 2027-05-18
-    released:
-      - {item: homework, number: 4}
     kind: lecture
     topics: ["[Transformers][at]: pretraining"]
+    released:
+      - {item: homework, number: 4}
   - date: 2027-05-19
     kind: lecture
     topics: ["[Generative models][gm]: autoencoders and variational autoencoders"]

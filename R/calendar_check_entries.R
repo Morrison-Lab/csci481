@@ -5,7 +5,8 @@
 #' @noRd
 calendar_check_entries <- function(calendar, field, items) {
   for (entry in calendar_entries(calendar, field)) {
-    if (!setequal(names(entry), c("item", "number", "date"))) {
+    fields <- sort(names(entry))
+    if (!identical(fields, c("date", "item", "number"))) {
       stop(
         "every `", field, "` entry needs `item` and `number` ",
         "(in finals, `date` too), and nothing else"
