@@ -16,7 +16,7 @@
 #   released:  what goes up on Canvas that day: {item: homework or practice exam, number: n},
 #              where a practice exam takes its midterm's number and comes with its key
 #   due:       what is due that day: {item: homework or self-grade, number: n}
-#   notes:     other things happening that day
+#   notes:     other things to do or happening that day; links as in topics
 quarter:
   start: 2027-03-30
   end: 2027-06-11
@@ -30,6 +30,7 @@ homework_due_time: "11:59 pm"
 timezone: America/Los_Angeles
 links:
   syl: syllabus.qmd
+  setup: software-setup.qmd
   co: https://morrison-lab.github.io/dds/chapters/course-overview.html
   ml: https://morrison-lab.github.io/dds/chapters/ml-review.html
   pt: https://morrison-lab.github.io/dds/chapters/pytorch-basics.html
@@ -64,6 +65,7 @@ days:
     topics:
       - "[Syllabus][syl]"
       - "[Course overview][co]"
+    notes: ["Finish the [software setup][setup] page before Friday's lab session"]
   - date: 2027-03-31
     kind: lecture
     topics:
@@ -166,7 +168,7 @@ days:
     topics: ["[Attention][ao]: encoder-decoder attention"]
   - date: 2027-05-12
     kind: lecture
-    topics: ["[Transformers][at]: self-attention, positional encoding"]
+    topics: ["[Transformers][at]: self-attention, positional encoding, causal masks"]
   - date: 2027-05-14
     kind: review
     exam: 2
@@ -178,10 +180,10 @@ days:
     exam: 2
     covers: >-
       convolutional networks, sequence models, language modeling, attention,
-      and Transformers' self-attention and positional encoding
+      and Transformers' self-attention, positional encoding, and causal masks
   - date: 2027-05-18
     kind: lecture
-    topics: ["[Transformers][at]: pretraining"]
+    topics: ["[Transformers][at]: multi-head attention, Transformer blocks, pretraining"]
     released:
       - {item: homework, number: 4}
   - date: 2027-05-19
@@ -209,7 +211,7 @@ days:
   - date: 2027-05-28
     kind: exam
     exam: 3
-    covers: the lectures from Transformer pretraining through diffusion models
+    covers: the lectures from multi-head attention through diffusion models
     due:
       - {item: homework, number: 4}
       - {item: self-grade, number: 3}
