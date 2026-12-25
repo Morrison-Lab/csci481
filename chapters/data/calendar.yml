@@ -13,6 +13,8 @@
 #   exam:      review and exam only; the midterm number
 #   covers:    exam only; what the midterm covers
 #   name:      holiday only
+#   released:  what goes up on Canvas that day: {item: homework or practice exam, number: n},
+#              where a practice exam takes its midterm's number and comes with its key
 #   due:       what is due that day: {item: homework or self-grade, number: n}
 #   notes:     other things to do or happening that day; links as in topics
 quarter:
@@ -78,6 +80,8 @@ days:
   - date: 2027-04-05
     kind: lecture
     topics: ["[Automatic differentiation and training a model][pt]"]
+    released:
+      - {item: homework, number: 1}
     notes: ["Prerequisites quiz (ungraded, first 15 minutes)"]
   - date: 2027-04-06
     kind: lecture
@@ -101,12 +105,16 @@ days:
   - date: 2027-04-16
     kind: lab
     homework: [2]
+    released:
+      - {item: homework, number: 2}
     due:
       - {item: homework, number: 1}
   # Week 4
   - date: 2027-04-19
     kind: lecture
     topics: ["[Regularization][reg]: weight decay, early stopping"]
+    released:
+      - {item: practice exam, number: 1}
   - date: 2027-04-20
     kind: lecture
     topics: ["[Regularization][reg]: dropout, data augmentation"]
@@ -145,12 +153,16 @@ days:
   - date: 2027-05-07
     kind: lab
     homework: [3]
+    released:
+      - {item: homework, number: 3}
     due:
       - {item: homework, number: 2}
   # Week 7
   - date: 2027-05-10
     kind: lecture
     topics: ["[Language models][lm]: counting, recurrent models, sampling"]
+    released:
+      - {item: practice exam, number: 2}
   - date: 2027-05-11
     kind: lecture
     topics: ["[Attention][ao]: encoder-decoder attention"]
@@ -172,12 +184,16 @@ days:
   - date: 2027-05-18
     kind: lecture
     topics: ["[Transformers][at]: multi-head attention, Transformer blocks, pretraining"]
+    released:
+      - {item: homework, number: 4}
   - date: 2027-05-19
     kind: lecture
     topics: ["[Generative models][gm]: autoencoders and variational autoencoders"]
   - date: 2027-05-21
     kind: lab
     homework: [3, 4]
+    released:
+      - {item: practice exam, number: 3}
     due:
       - {item: homework, number: 3}
   # Week 9
@@ -187,6 +203,8 @@ days:
   - date: 2027-05-25
     kind: lecture
     topics: ["[Generative models][gm]: diffusion"]
+    released:
+      - {item: homework, number: 5}
   - date: 2027-05-26
     kind: review
     exam: 3
@@ -198,6 +216,8 @@ days:
       - {item: homework, number: 4}
       - {item: self-grade, number: 3}
   # Week 10
+  # The lab session is on Wednesday, not Friday,
+  # so that Homework 5 has one before the day it is due.
   - date: 2027-05-31
     kind: holiday
     name: Memorial Day
@@ -205,11 +225,11 @@ days:
     kind: lecture
     topics: ["[Running deep learning][exp] experiments: hyperparameter types, sweeps, compute budgets, reproducibility"]
   - date: 2027-06-02
-    kind: lecture
-    topics: ["[Applications][app] and current topics: large language models, fine-tuning, speech and vision; [ethics][eth]"]
-  - date: 2027-06-04
     kind: lab
     homework: [5]
+  - date: 2027-06-04
+    kind: lecture
+    topics: ["[Applications][app] and current topics: large language models, fine-tuning, speech and vision; [ethics][eth]"]
     due:
       - {item: homework, number: 5}
       - {item: self-grade, number: 4}
