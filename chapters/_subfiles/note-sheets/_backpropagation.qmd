@@ -11,4 +11,4 @@
 | Gradient at the layer's input | $\gradwrt{\vx} \loss = \tp{\mnnwt} \, \gradwrt{\vz} \loss \rule[-7pt]{0pt}{0pt}$ |
 | [Softmax with cross-entropy](https://morrison-lab.github.io/dds/chapters/backpropagation.html#thm-ce-logit-grad) | $\derivf{\loss}{s_k} = p_k - \indicp{k = \outvar}$ |
 
-: Backpropagation. {#tbl-note-backpropagation tbl-colwidths="[42,58]"}
+: Backpropagation, where $\actfn'$ is the derivative of $\actfn$ and $\odot$ multiplies entry by entry. {#tbl-note-backpropagation tbl-colwidths="[42,58]"}

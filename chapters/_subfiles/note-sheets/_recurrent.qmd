@@ -19,4 +19,4 @@
 | GRU candidate | $\vcandval_t = \tanhf{\matr{W} \vx_t + \vecf{b} + \vresetgate_t \odot \paren{\matr{U} \vhidval_{t - 1} + \vecf{c}}}$ |
 | GRU hidden state | $\vhidval_t = \vupdategate_t \odot \vhidval_{t - 1} + \devof{1}{\vupdategate_t} \odot \vcandval_t$ |
 
-: Recurrent networks. {#tbl-note-recurrent tbl-colwidths="[42,58]"}
+: Recurrent networks, where $\odot$ multiplies entry by entry. {#tbl-note-recurrent tbl-colwidths="[42,58]"}
