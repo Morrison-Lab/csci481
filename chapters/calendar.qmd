@@ -96,6 +96,7 @@ It covers the same lectures as the midterm,
 so some of its questions are on topics we reach in class after it goes up.
 
 The final exam is optional.
+It covers the whole course, including the lectures after Midterm 3.
 `r exam_slot`
 WWU's [finals schedule](`r calendar$links$finals`) sets each exam's slot
 from the class's start time and meeting days.
