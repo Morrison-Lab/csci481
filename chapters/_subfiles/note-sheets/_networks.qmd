@@ -4,7 +4,7 @@
 
 | | |
 | --- | --- |
-| [Pre-activation](https://morrison-lab.github.io/dds/chapters/feedforward-networks.html#def-pre-activation) | $\vz = \matr{W} \vx + \vecf{b}$ |
+| [Pre-activation](https://morrison-lab.github.io/dds/chapters/feedforward-networks.html#def-pre-activation) | $\vz = \mnnwt \vx + \vnnint \rule[-6.5pt]{0pt}{0pt}$ |
 | Hidden layer | $\vhidval = \actfnf{\vz} \rule[-5.5pt]{0pt}{0pt}$ |
 | [ReLU](https://morrison-lab.github.io/dds/chapters/feedforward-networks.html#def-relu) | $\reluf{a} = \maxf{0, a}$ |
 | Sigmoid (expit) function | $\sigmoidf{a} = \frac{1}{1 + \e{-a}}$ |
@@ -12,4 +12,4 @@
 | Squared-error loss | $\loss = \sqf{\eoutvar - \outvar}$ |
 | [Cross-entropy loss](https://morrison-lab.github.io/lds/chapters/logistic-regression-fitting.html#def-cross-entropy-loss) | $\loss = -\logf{p_{\outvar}}$ |
 
-: Networks and losses. {#tbl-note-networks tbl-colwidths="[42,58]"}
+: Networks and losses, with weight matrix $\mnnwt$ and bias vector $\vnnint \rule[-6.5pt]{0pt}{0pt}$. {#tbl-note-networks tbl-colwidths="[42,58]"}
