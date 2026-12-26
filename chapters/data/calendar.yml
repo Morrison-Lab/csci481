@@ -243,6 +243,6 @@ days:
 # Finals week. `date` on a `due` entry gives its day, since no class meets.
 finals:
   exam_time: "Wednesday, June 9, 8:00--10:00am"  # from links.finals, for a 9:00am class that meets on a Tuesday
-  review_time: TBD
+  review_time: "Tuesday, June 8, 9:00--9:50am (room TBD)"  # the day before the final, at the usual class time
   due:
     - {item: self-grade, number: 5, date: 2027-06-11}
