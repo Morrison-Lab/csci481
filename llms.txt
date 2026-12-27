@@ -1,0 +1,15 @@
+# CSCI 481/581 Course Logistics
+
+> Syllabus and calendar for CSCI 481/581, Deep Learning, at Western Washington University
+
+## Pages
+
+- [CSCI 481/581 Course Logistics](https://morrison-lab.github.io/csci481/index.llms.md)
+- [Software Setup](https://morrison-lab.github.io/csci481/chapters/software-setup.llms.md)
+- [Midterm 3 note sheet](https://morrison-lab.github.io/csci481/chapters/midterm3-note-sheet.llms.md)
+- [Midterm 1 note sheet](https://morrison-lab.github.io/csci481/chapters/midterm1-note-sheet.llms.md)
+- [Calendar](https://morrison-lab.github.io/csci481/chapters/calendar.llms.md)
+- [Final exam note sheet](https://morrison-lab.github.io/csci481/chapters/final-note-sheet.llms.md)
+- [Midterm 2 note sheet](https://morrison-lab.github.io/csci481/chapters/midterm2-note-sheet.llms.md)
+- [Prerequisite Self-Test](https://morrison-lab.github.io/csci481/chapters/prerequisite-self-test.llms.md)
+- [WWU CSCI 481/581 (Deep Learning) Syllabus](https://morrison-lab.github.io/csci481/chapters/syllabus.llms.md)
