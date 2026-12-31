@@ -212,7 +212,7 @@ Please contact me if you have questions, concerns, or suggestions.
 Homework is written in Python, using [PyTorch](https://pytorch.org/).
 The [software setup](software-setup.qmd) page explains how to install both.
 Finish it before the first lab session, on `r calendar_first_lab(calendar) |> calendar_date(weekday = TRUE)`.
-`r calendar$class$room` has computers you can use,
+CF 420 has computers you can use,
 so bringing a laptop is optional.
 Expect to implement core methods yourself, first with NumPy and then with PyTorch's building blocks,
 before reaching for higher-level libraries.
@@ -258,12 +258,18 @@ Please bring this card to class each day.
 
 Course grades are letter grades, based on:
 
+::: {#tbl-grade-weights}
+
 | Category | Weight |
 |:---------------------------------------------|:-----------------------------------------|
 | Five homework assignments (`r grading$homework`% each) | `r calendar_total_weight(calendar, "homework")`% |
 | Five homework self-grades (`r grading[["self-grade"]]`% each) | `r calendar_total_weight(calendar, "self-grade")`% |
 | Three midterm exams (`r paste0(midterm_weights, "%") |> toString()`) | `r sum(midterm_weights)`% |
 | Final exam, if you take it | replaces the midterm average, if higher |
+
+Weight of each category in the course grade.
+
+:::
 
 {{< slidebreak >}}
 

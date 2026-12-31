@@ -116,9 +116,10 @@ days:
   - date: 2027-04-14
     kind: lecture
     topics: ["[Optimization][opt]: Adam, learning-rate schedules and warmup, initialization"]
-  # Start the April 16 lab with the first two sections of the data loading page,
-  # which define the dataset and the data loader that Homework 2 uses.
-  # Leave its last section, One training function, as reading.
+  # Start the April 16 lab with the data loading page,
+  # through its section "Minibatches of examples":
+  # that part defines the dataset and the data loader that Homework 2 uses.
+  # Leave the next section, "One training function", as reading.
   - date: 2027-04-16
     kind: lab
     homework: [2]
