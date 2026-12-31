@@ -8,9 +8,24 @@ format:
   pdf:
     output-file: syllabus-handout.pdf
     toc: false
+# Re-run on every render: the page reads data/calendar.yml and R/,
+# which Quarto's freeze cache does not watch.
+execute:
+  freeze: false
 ---
 
 <!-- check-sources-record: allow: course policies, not teaching content; the dds notes keep the open-materials record -->
+
+<!-- The class time, room, first lab date and grading weights live in data/calendar.yml; edit them there. -->
+
+{{< include _subfiles/_read-calendar.qmd >}}
+
+```{r}
+#| label: setup
+#| include: false
+grading <- calendar$grading
+midterm_weights <- grading$midterms
+```
 
 ::: callout-note
 You are reading the Spring 2027 syllabus.
@@ -42,10 +57,10 @@ Credits
 : 4
 
 Time
-: Monday, Tuesday, Wednesday, and Friday, 9:00--9:50am
+: `r calendar_series(calendar$class$days)`, `r calendar$class$time`
 
 Place
-: CF 420
+: `r calendar$class$room`
 
 Office hours
 : TBD, in my office (CF 463) unless otherwise noted
@@ -196,8 +211,8 @@ Please contact me if you have questions, concerns, or suggestions.
 
 Homework is written in Python, using [PyTorch](https://pytorch.org/).
 The [software setup](software-setup.qmd) page explains how to install both.
-Finish it before the first lab session, on Friday, April 2.
-CF 420 has computers you can use,
+Finish it before the first lab session, on `r calendar_first_lab(calendar) |> calendar_date(weekday = TRUE)`.
+`r calendar$class$room` has computers you can use,
 so bringing a laptop is optional.
 Expect to implement core methods yourself, first with NumPy and then with PyTorch's building blocks,
 before reaching for higher-level libraries.
@@ -243,12 +258,12 @@ Please bring this card to class each day.
 
 Course grades are letter grades, based on:
 
-| Category                                     | Weight                                   |
+| Category | Weight |
 |:---------------------------------------------|:-----------------------------------------|
-| Five homework assignments (5% each)          | 25%                                      |
-| Five homework self-grades (1% each)          | 5%                                       |
-| Three midterm exams (10%, 30%, 30%)          | 70%                                      |
-| Final exam, if you take it                   | replaces the midterm average, if higher  |
+| Five homework assignments (`r grading$homework`% each) | `r calendar_total_weight(calendar, "homework")`% |
+| Five homework self-grades (`r grading[["self-grade"]]`% each) | `r calendar_total_weight(calendar, "self-grade")`% |
+| Three midterm exams (`r paste0(midterm_weights, "%") |> toString()`) | `r sum(midterm_weights)`% |
+| Final exam, if you take it | replaces the midterm average, if higher |
 
 {{< slidebreak >}}
 
@@ -267,14 +282,14 @@ by the standard scale:
 
 The course has five graded homework assignments,
 as well as additional ungraded exercises and readings.
-Each homework assignment is worth 5% of your final grade (25% cumulative).
+Each homework assignment is worth `r grading$homework`% of your final grade (`r calendar_total_weight(calendar, "homework")`% cumulative).
 Due dates are on the course calendar.
 
 ## Homework Grading {.unnumbered}
 
 I will post solutions after each homework submission deadline.
 You are encouraged to self-grade your homework assignments using the posted solutions.
-Accurately self-grading each homework is 1% of your grade (5% cumulative).
+Accurately self-grading each homework is `r grading[["self-grade"]]`% of your grade (`r calendar_total_weight(calendar, "self-grade")`% cumulative).
 The grader and I will spot-check your self-grading,
 and you are encouraged to ask for help with self-grading during office hours.
 
@@ -311,13 +326,13 @@ at least two weeks before that exam is given.
 
 - I will provide a standardized note sheet for each exam.
 - Any scientific or graphing calculator allowed on the SAT is allowed for the exams.
-- Midterms 1, 2, and 3 are worth 10%, 30%, and 30% of the course grade.
+- Midterms 1, 2, and 3 are worth `r paste0(midterm_weights, "%") |> calendar_series()` of the course grade.
 - I hold a review session before each exam.
 
 {{< slidebreak >}}
 
 The final exam is entirely optional.
-If your grade on the final is higher than the average of your three midterm grades, weighted 10 to 30 to 30,
+If your grade on the final is higher than the average of your three midterm grades, weighted `r paste(midterm_weights, collapse = " to ")`,
 I will use your final grade to replace all three of your midterm grades.
 The final exam can only improve your grade.
 
@@ -328,7 +343,7 @@ so it asks more of its students in two places:
 
 - Homework 2 through Homework 5 have parts marked "CSCI 581 only".
   CSCI 581 students must complete them,
-  and those parts count toward the same 5% as the rest of the assignment.
+  and those parts count toward the same `r grading$homework`% as the rest of the assignment.
   CSCI 481 students may try them for practice,
   but those parts do not count toward a CSCI 481 grade.
 - CSCI 581 students are expected to work the graduate part of the [prerequisite self-test](prerequisite-self-test.qmd) in the first week.

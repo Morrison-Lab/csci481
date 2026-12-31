@@ -1,4 +1,6 @@
 # The course calendar. chapters/calendar.qmd draws its table and dates from this file,
+# chapters/syllabus.qmd its class time, room, first lab date and grading weights,
+# chapters/software-setup.qmd its first lab date,
 # and Morrison-Lab/dlg can read the due dates from the published copy:
 #   https://morrison-lab.github.io/csci481/chapters/data/calendar.yml
 # Due dates are in `days[].due` (due on that day's `date`) and `finals.due`.
@@ -6,7 +8,7 @@
 # `days` holds one row per class day of the weeks before finals week:
 #   date:      YYYY-MM-DD
 #   kind:      lecture, lab, review, exam or holiday
-#   topics:    lecture; one entry per paragraph, with links as [text][key]
+#   topics:    lecture; one entry per paragraph, each with a link to its page as [text][key]
 #              lab; anything besides homework, listed after it
 #   homework:  lab only; the homework numbers worked on that day
 #              (a lab needs homework, topics, or both)
@@ -27,6 +29,11 @@ class:
   time: "9:00--9:50am"
   room: CF 420
 homework_due_time: "11:59 pm"
+# Percent of the course grade. The render stops unless all of them add up to 100.
+grading:
+  homework: 5  # each
+  self-grade: 1  # each
+  midterms: [10, 30, 30]  # in midterm order
 timezone: America/Los_Angeles
 links:
   syl: syllabus.qmd
@@ -37,6 +44,7 @@ links:
   ff: https://morrison-lab.github.io/dds/chapters/feedforward-networks.html
   bp: https://morrison-lab.github.io/dds/chapters/backpropagation.html
   opt: https://morrison-lab.github.io/dds/chapters/optimization.html
+  dl: https://morrison-lab.github.io/dds/chapters/data-loading.html
   reg: https://morrison-lab.github.io/dds/chapters/regularization.html
   norm: https://morrison-lab.github.io/dds/chapters/normalization.html
   c: https://morrison-lab.github.io/dds/chapters/cnns.html
@@ -108,9 +116,13 @@ days:
   - date: 2027-04-14
     kind: lecture
     topics: ["[Optimization][opt]: Adam, learning-rate schedules and warmup, initialization"]
+  # Start the April 16 lab with the first two sections of the data loading page,
+  # which define the dataset and the data loader that Homework 2 uses.
+  # Leave its last section, One training function, as reading.
   - date: 2027-04-16
     kind: lab
     homework: [2]
+    topics: ["[loading data in minibatches][dl]"]
     released:
       - {item: homework, number: 2}
     due:

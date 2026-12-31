@@ -11,6 +11,8 @@ calendar_check <- function(calendar) {
   calendar_check_labs(calendar)
   calendar_check_reviews(calendar)
   calendar_check_links(calendar)
+  calendar_check_topics(calendar)
+  calendar_check_grading(calendar)
   invisible(calendar)
 }
 # nolint end

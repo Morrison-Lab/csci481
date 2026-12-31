@@ -26,8 +26,9 @@ Authoritative style guides:
 ## Repository layout
 
 - `index.qmd`, `chapters/`, `appendix-*.qmd` --- Quarto source pages
-- `chapters/data/calendar.yml` --- the course calendar: every class day's date, kind, topics, and released and due items.
-  Edit dates there;
+- `chapters/data/calendar.yml` --- the course calendar: every class day's date, kind, topics, and released and due items,
+  with the class time and room and the grading weights.
+  Edit them there;
   `chapters/calendar.qmd` draws its table and dates from that file, with the `R/calendar_*.R` functions.
   The file is published with the site, so `dlg` can read the due dates
 - `references.qmd` --- standalone reference page; excluded from the default website

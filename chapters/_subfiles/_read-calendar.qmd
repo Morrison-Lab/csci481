@@ -1,0 +1,10 @@
+```{r}
+#| label: read-calendar
+#| include: false
+# Each page that includes this needs `execute: freeze: false`,
+# since Quarto's freeze cache does not watch data/calendar.yml or R/.
+for (script in list.files("../R", pattern = "^calendar_", full.names = TRUE)) {
+  source(script)
+}
+calendar <- calendar_read("data/calendar.yml")
+```
