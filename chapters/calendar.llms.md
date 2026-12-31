@@ -6,7 +6,7 @@ Spring 2027
 
 Published
 
-Last modified: 2026-12-30 11:15:52 (PST)
+Last modified: 2026-12-31 14:23:41 (PST)
 
 Lecture topics and dates on this calendar may change.
 
@@ -14,7 +14,7 @@ Spring quarter runs from Tuesday, March 30 to Friday, June 11, 2027, with finals
 
 Mondays, Tuesdays, and Wednesdays are lectures from the [lecture notes](https://morrison-lab.github.io/dds/). Midterms, their review sessions, Memorial Day, and week 10’s lab session are the exceptions. Fridays are lab sessions, for working on the homework in class, except on a Friday that holds a midterm or its review, and in week 10. Week 10 has its lab session on Wednesday and a lecture on Friday, so that the lab comes two days before Homework 5 is due.
 
-The first lab session is for software setup questions and the start of the tensors lecture, not homework.
+The first lab session is for software setup questions and the start of the tensors lecture, not homework. Week 3’s lab session starts with the lecture on loading data, which Homework 2 uses.
 
 Each homework goes up on Canvas on the date this calendar gives for its release. Homework is due at 11:59 pm on its due date, always a Friday. Each self-grade is due one week after that homework’s solutions are posted. The self-grade dates below assume the solutions go up at the deadline.
 

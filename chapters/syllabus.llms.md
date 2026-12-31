@@ -6,7 +6,7 @@ Spring 2027
 
 Published
 
-Last modified: 2026-12-30 11:15:52 (PST)
+Last modified: 2026-12-31 14:23:41 (PST)
 
 > **NOTE:**
 >
@@ -147,6 +147,8 @@ Course grades are letter grades, based on:
 | Five homework self-grades (1% each) | 5% |
 | Three midterm exams (10%, 30%, 30%) | 70% |
 | Final exam, if you take it | replaces the midterm average, if higher |
+
+Table 1: Weight of each category in the course grade.
 
 I will assign final letter grades based on the weighted average of assignment scores, by the standard scale:
 
