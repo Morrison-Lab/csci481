@@ -1,0 +1,43 @@
+# repo-only: only this repository has the course's calendar.yml.
+# Checks that every lecture page of the dds notes is on the course calendar,
+# and that the calendar links to no dds page that is gone.
+# The weekly run catches a chapter that dds adds or renames.
+name: Check calendar chapters
+
+on:
+  schedule:
+    - cron: '0 9 * * 1'
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - 'chapters/data/calendar.yml'
+      - 'tools/check_calendar_chapters.py'
+      - 'tools/test_check_calendar_chapters.py'
+      - '.github/workflows/check-calendar-chapters.yml'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Install PyYAML
+        run: |
+          python3 -m venv "$RUNNER_TEMP/calendar"
+          "$RUNNER_TEMP/calendar/bin/pip" install --quiet pyyaml==6.0.5
+
+      - name: Self-test the checker
+        run: '"$RUNNER_TEMP/calendar/bin/python" tools/test_check_calendar_chapters.py'
+
+      - name: Compare the calendar with the dds chapters
+        run: '"$RUNNER_TEMP/calendar/bin/python" tools/check_calendar_chapters.py'

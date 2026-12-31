@@ -30,7 +30,10 @@ Authoritative style guides:
   with the class time and room and the grading weights.
   Edit them there;
   `chapters/calendar.qmd` draws its table and dates from that file, with the `R/calendar_*.R` functions.
-  The file is published with the site, so `dlg` can read the due dates
+  The file is published with the site, so `dlg` can read the due dates.
+  `tools/check_calendar_chapters.py` checks that every dds lecture page is linked from a class day's topics.
+  It runs weekly and on each PR that changes the calendar:
+  when dds adds or renames a chapter, update the calendar's links and topics
 - `references.qmd` --- standalone reference page; excluded from the default website
   render (`!references.qmd` in `_quarto-website.yml`), so it isn't part of the
   normal site build
